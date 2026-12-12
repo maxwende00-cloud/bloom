@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Wunschliste</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4EFE6; font-family: Inter, sans-serif; color: #2E4636; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <div style="padding: 28px 20px 0; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end">
+      <div>
+        <div style="font-size: 13px; color: #5B6B60; font-weight: 500">4 Pflanzen gemerkt</div>
+        <h1 style="margin: 2px 0 0; font-family: Fraunces, serif; font-weight: 600; font-size: 34px; letter-spacing: -0.5px">Wunschliste</h1>
+      </div>
+      <button aria-label="Wunsch hinzufügen" style="width: 44px; height: 44px; border-radius: 22px; border: 0; background: #2E4636; color: #F4EFE6; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    </div>
+    <div style="background: #FBF8F2; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; gap: 12px; align-items: center">
+        <div style="width: 52px; height: 60px; border-radius: 26px 26px 10px 10px; background: #D9E3D3; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E4636" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <div style="flex-grow: 1">
+          <div style="font-family: Fraunces, serif; font-size: 17px; font-weight: 600">Strelitzie</div>
+          <div style="font-family: Fraunces, serif; font-style: italic; font-size: 12px; color: #5B6B60">Strelitzia nicolai</div>
+        </div>
+        <div style="text-align: right"><div style="font-size: 12px; color: #7D5F12; font-weight: 600">Priorität 1</div><div style="font-size: 12px; color: #5B6B60">bis 35 €</div></div>
+      </div>
+      <div style="background: #E3EDE0; color: #2E4636; border-radius: 10px; padding: 8px 10px; font-size: 12px; font-weight: 500">Passt zu dir: ähnliche Pflege wie deine Monstera</div>
+    </div>
+    <div style="background: #FBF8F2; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; gap: 12px; align-items: center">
+        <div style="width: 52px; height: 60px; border-radius: 26px 26px 10px 10px; background: #DCE6EC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E4636" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <div style="flex-grow: 1">
+          <div style="font-family: Fraunces, serif; font-size: 17px; font-weight: 600">Alocasia</div>
+          <div style="font-family: Fraunces, serif; font-style: italic; font-size: 12px; color: #5B6B60">Alocasia zebrina</div>
+        </div>
+        <div style="text-align: right"><div style="font-size: 12px; color: #7D5F12; font-weight: 600">Priorität 2</div><div style="font-size: 12px; color: #5B6B60">bis 25 €</div></div>
+      </div>
+      <div style="background: #F6E6DC; color: #8A3F1E; border-radius: 10px; padding: 8px 10px; font-size: 12px; font-weight: 500">Braucht mehr Luftfeuchte als dein Wohnzimmer hat. Bad wäre besser.</div>
+    </div>
+    <div style="background: #FBF8F2; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; gap: 12px; align-items: center">
+        <div style="width: 52px; height: 60px; border-radius: 26px 26px 10px 10px; background: #EFE3CC; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E4636" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <div style="flex-grow: 1">
+          <div style="font-family: Fraunces, serif; font-size: 17px; font-weight: 600">Hoya</div>
+          <div style="font-family: Fraunces, serif; font-style: italic; font-size: 12px; color: #5B6B60">Hoya carnosa</div>
+        </div>
+        <div style="text-align: right"><div style="font-size: 12px; color: #7D5F12; font-weight: 600">Priorität 3</div><div style="font-size: 12px; color: #5B6B60">bis 12 €</div></div>
+      </div>
+      <div style="background: #E3EDE0; color: #2E4636; border-radius: 10px; padding: 8px 10px; font-size: 12px; font-weight: 500">Passt zu dir: verträgt trockene Heizungsluft</div>
+    </div>
+    <div style="font-size: 12px; color: #5B6B60; line-height: 1.4">Gekauft? Wische nach rechts, dann zieht die Pflanze ins Regal und deine Notiz wird der erste Tagebucheintrag.</div>
+  </div>
+  <nav style="display: flex; justify-content: space-around; background: #FBF8F2; padding: 10px 8px 22px; border-top: 1px solid #E6DFD2">
+    <a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 500; color: #5B6B60; min-width: 60px">
+      <span style="padding: 4px 16px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>Heute</a>
+    <a href="Regal.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 500; color: #5B6B60; min-width: 60px">
+      <span style="padding: 4px 16px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg></span>Regal</a>
+    <a href="Wunschliste.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 600; color: #2E4636; min-width: 60px">
+      <span style="background: #D9E3D3; border-radius: 999px; padding: 4px 16px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>Wünsche</a>
+    <a href="Urlaub.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 500; color: #5B6B60; min-width: 60px">
+      <span style="padding: 4px 16px; display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Profil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

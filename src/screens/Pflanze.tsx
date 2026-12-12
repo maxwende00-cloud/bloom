@@ -1,0 +1,192 @@
+import { useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { Pencil, PawPrint, Trash2, TriangleAlert } from 'lucide-react'
+import { DoodleBook, DoodleCamera, DoodleDrop, DoodleLeaf, DoodlePlus } from '../components/Doodle'
+import BackButton from '../components/BackButton'
+import WaterActions from '../components/WaterActions'
+import FertCard from '../components/FertCard'
+import DiaryTimeline from '../components/DiaryTimeline'
+import { useToast } from '../components/Toast'
+import { db, potMaterialLabel } from '../db/db'
+import { entriesOf } from '../db/diary'
+import { milestones } from '../lib/diary'
+import { deletePlant } from '../db/repo'
+import { markWatered, statusOf, undo } from '../db/watering'
+import { getSpecies } from '../data/species'
+import { sinceText } from '../lib/format'
+import { dueHeading, todayIso } from '../lib/dates'
+import { intervalFormula, seasonOutlook } from '../lib/explain'
+import { usePhotoUrl } from '../lib/usePhotoUrl'
+import Latin from '../components/Latin'
+
+
+export default function Pflanze() {
+  const { id = '' } = useParams()
+  const navigate = useNavigate()
+  const toast = useToast()
+  const [confirmDelete, setConfirmDelete] = useState(false)
+  const today = todayIso()
+
+  const data = useLiveQuery(async () => {
+    const plant = await db.plants.get(id)
+    const room = plant ? await db.rooms.get(plant.roomId) : undefined
+    const entries = await entriesOf(id)
+    return { plant, room, entries }
+  }, [id])
+  const photoUrl = usePhotoUrl(data?.plant?.photo)
+
+  if (!data) return null
+  const { plant, room, entries } = data
+  if (!plant) {
+    return (
+      <>
+        <div className="top-bar"><BackButton fallback="/regal" /></div>
+        <p className="muted center">Diese Pflanze gibt es nicht mehr. <Link to="/regal" className="link">Zum Regal</Link></p>
+      </>
+    )
+  }
+  const s = getSpecies(plant.speciesId)
+  const marks = milestones(plant.acquiredOn, entries, today)
+  const status = statusOf(plant, today)
+
+  async function remove() {
+    await deletePlant(id)
+    navigate('/regal', { replace: true })
+  }
+
+  async function wateredEarly() {
+    if (!plant) return
+    const token = await markWatered([plant.id], { early: true })
+    toast(`${plant.nickname} gegossen, Abstand wird kürzer`, () => undo(token))
+  }
+
+  let nextTitle = ''
+  if (status) {
+    if (status.reason === 'unknown') nextTitle = 'Fingerprobe machen'
+    else if (status.daysUntil < 0) nextTitle = `Seit ${status.daysUntil === -1 ? 'gestern' : `${-status.daysUntil} Tagen`} fällig`
+    else if (status.daysUntil === 0) nextTitle = status.action === 'check' ? 'Heute prüfen' : 'Heute'
+    else nextTitle = dueHeading(status.dueOn, today)
+  }
+
+  return (
+    <article className="species-detail">
+      <div className={`hero${photoUrl ? ' hero--photo' : ''}`}>
+        {photoUrl && <img src={photoUrl} alt={`Foto von ${plant.nickname}`} />}
+        <div className="hero__back"><BackButton fallback="/regal" /></div>
+        <Link to={`/pflanze/${plant.id}/bearbeiten`} className="icon-button hero__edit" aria-label="Bearbeiten">
+          <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
+        </Link>
+        {!photoUrl && <DoodleLeaf size={72} strokeWidth={1.25} aria-hidden="true" />}
+      </div>
+
+      <header>
+        <h1 className="species-detail__name">{plant.nickname}</h1>
+        <div className="latin-name latin-name--lg">
+          {s && <><Latin name={s.nameLatin} />{' · '}</>}{sinceText(plant.acquiredOn)}
+        </div>
+      </header>
+
+      {plant.isExample && (
+        <p className="example-note">
+          <strong>Beispielpflanze.</strong> Probier hier alles aus: gießen, düngen, Tagebuch, bearbeiten. Wenn du sie nicht mehr brauchst, lösch sie ganz unten; sie kommt nicht wieder.
+        </p>
+      )}
+
+      <div className="chip-row">
+        <span className="chip">{room?.name ?? 'Ohne Raum'}</span>
+        <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>
+        {!plant.pot.drainage && (
+          <span className="chip chip--warn"><TriangleAlert size={14} aria-hidden="true" /> Kein Abzugsloch</span>
+        )}
+        {s?.toxicToPets && (
+          <span className="chip chip--warn"><PawPrint size={14} aria-hidden="true" /> Giftig für Haustiere</span>
+        )}
+      </div>
+
+      {s && status && (
+        <section className="card">
+          <div className="next-water">
+            <div>
+              <div className="next-water__label">Nächstes Gießen</div>
+              <div className="next-water__title">{nextTitle}</div>
+            </div>
+            {status.isDue && status.action === 'water' && <WaterActions plant={plant} species={s} status={status} />}
+          </div>
+
+          {status.isDue && status.action === 'check' && <WaterActions plant={plant} species={s} status={status} layout="wide" />}
+
+          <div className="dryness">
+            <DoodleDrop size={22} strokeWidth={1.75} aria-hidden="true" />
+            <div>
+              <div className="dryness__title">{s.drynessShort}</div>
+              <div className="dryness__rule">{s.waterRule}</div>
+            </div>
+          </div>
+
+          <div className="why">
+            {status.reason === 'unknown' ? (
+              <>Noch kein Gießen erfasst. Mach die Fingerprobe und tippe dann auf „Trocken, gegossen“ oder „Noch feucht“. Danach rechnet Blattwerk mit etwa {status.interval.days} Tagen.</>
+            ) : (
+              <>
+                <strong>Warum alle {status.interval.days} Tage?</strong> {intervalFormula(status, plant.lastWateredOn ?? today)}.{' '}
+                {status.reason === 'snoozed' && 'Beim letzten Prüfen war die Erde noch feucht, darum fragt Blattwerk bald nochmal. '}
+                {seasonOutlook(s, today)}
+              </>
+            )}
+          </div>
+
+          {!status.isDue && status.reason !== 'unknown' && (
+            <button type="button" className="button button--outline" onClick={wateredEarly}>
+              Erde schon trocken, jetzt gegossen
+            </button>
+          )}
+          <Link to={`/lexikon/${s.id}`} className="button button--ghost">
+            <DoodleBook size={16} aria-hidden="true" /> Pflege im Lexikon: {s.nameDe}
+          </Link>
+        </section>
+      )}
+
+      {s && <FertCard plant={plant} species={s} today={today} />}
+
+      <div className="diary-actions">
+        <Link to={`/pflanze/${plant.id}/eintrag?typ=photo`} className="button button--outline">
+          <DoodleCamera size={16} aria-hidden="true" /> Foto
+        </Link>
+        <Link to={`/pflanze/${plant.id}/eintrag`} className="button button--outline">
+          <DoodlePlus size={16} aria-hidden="true" /> Tagebuch
+        </Link>
+      </div>
+
+      <section>
+        <div className="section-head">
+          <h2 className="section-label">Tagebuch</h2>
+          {entries.length > 0 && (
+            <Link to={`/pflanze/${plant.id}/tagebuch`} className="link small">{entries.length === 1 ? 'Ganzes Tagebuch' : `Alle ${entries.length} Einträge`}</Link>
+          )}
+        </div>
+        {entries.length + marks.length > 0 ? (
+          <DiaryTimeline entries={entries} milestones={marks} limit={4} />
+        ) : (
+          <p className="muted small">Noch keine Einträge. Gießen und Düngen trägt Blattwerk automatisch ein; Fotos und Notizen kannst du selbst festhalten.</p>
+        )}
+      </section>
+
+      <div className="danger-zone">
+        {confirmDelete ? (
+          <>
+            <span>{plant.nickname} wirklich löschen? Das lässt sich nicht rückgängig machen.</span>
+            <div className="danger-zone__buttons">
+              <button type="button" className="button button--ghost" onClick={() => setConfirmDelete(false)}>Abbrechen</button>
+              <button type="button" className="button button--danger" onClick={remove}>Löschen</button>
+            </div>
+          </>
+        ) : (
+          <button type="button" className="button button--ghost" onClick={() => setConfirmDelete(true)}>
+            <Trash2 size={16} aria-hidden="true" /> Pflanze löschen
+          </button>
+        )}
+      </div>
+    </article>
+  )
+}

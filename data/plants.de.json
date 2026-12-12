@@ -1,0 +1,50 @@
+{
+ "_comment": "Shared German labels for data/plants.json. Plant-specific German text lives in each plant's \"de\" block in plants.json.",
+ "dryness_check": {
+  "moist": { "short": "Immer feucht", "rule": "Gleichmäßig feucht halten, nie austrocknen lassen" },
+  "top_2cm": { "short": "Obere 2–3 cm trocken", "rule": "Gießen, wenn die oberen 2–3 cm trocken sind (Fingerprobe)" },
+  "top_third": { "short": "Oberes Drittel trocken", "rule": "Gießen, wenn das obere Viertel bis Drittel des Topfes trocken ist" },
+  "dry_between": { "short": "Zwischendurch abtrocknen", "rule": "Erde zwischen dem Gießen abtrocknen lassen" },
+  "dry_fully": { "short": "Ganz durchtrocknen", "rule": "Erst gießen, wenn die Erde ganz trocken ist" }
+ },
+ "humidity": {
+  "low": "niedrig",
+  "low to medium": "niedrig bis mittel",
+  "medium": "mittel",
+  "high": "hoch",
+  "high (60 %+)": "hoch (60 %+)",
+  "high (60-80 %)": "hoch (60–80 %)"
+ },
+ "growth_rate": {
+  "slow": "langsam",
+  "medium": "mittel",
+  "rapid": "schnell"
+ },
+ "general_rules": {
+  "finger_test": "Finger etwa 2,5 cm tief in die Erde stecken; nur gießen, wenn es dort trocken ist.",
+  "fertilize": "Nur während des Wachstums düngen, bei den meisten Pflanzen von Frühling bis Herbst, als Faustregel alle 1–2 Monate nach Packungsangabe; zu viel Dünger verbrennt die Blätter.",
+  "pots": "Kleine Töpfe und Tontöpfe nehmen Wasser schneller auf als große Töpfe und Plastiktöpfe.",
+  "repot": "Zu Beginn des Wachstums (meist Frühling) umtopfen, eine Topfgröße größer; ein zu großer Topf hält Wasser und begünstigt Wurzelfäule.",
+  "tap_water": "Leitungswasser mindestens 24 Stunden stehen lassen, damit Chlor und Fluorid entweichen, die braune Spitzen verursachen können."
+ },
+ "pests": {
+  "aphids": "Blattläuse",
+  "mealybugs": "Wollläuse",
+  "scale": "Schildläuse",
+  "spider mites": "Spinnmilben",
+  "mites": "Milben",
+  "thrips": "Thripse",
+  "whiteflies": "Weiße Fliegen",
+  "fungus gnats": "Trauermücken",
+  "gnats": "Mücken",
+  "vine weevils": "Dickmaulrüssler",
+  "black weevil": "Rüsselkäfer",
+  "yucca moth borers": "Larven der Yuccamotte",
+  "slugs": "Nacktschnecken",
+  "snails": "Schnecken",
+  "leaf nematodes": "Blattälchen",
+  "ants": "Ameisen",
+  "cyclamen mites": "Cyclamenmilben",
+  "glasshouse leafhoppers": "Gewächshauszikaden"
+ }
+}

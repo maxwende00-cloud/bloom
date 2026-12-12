@@ -1,0 +1,42 @@
+/* Blattwerk design tokens — "Botanisches Journal" */
+:root {
+  /* Palette "Kraftpapier": sage-olive, cream, apricot, dusty blue, terracotta */
+  --papier: #F3EAD3;      /* app background: warm cream */
+  --karte: #FBF6E9;       /* cards, sheets */
+  --moos: #3A4429;        /* primary text, nav, primary buttons (dark olive) */
+  --moos-2: #5F6249;      /* secondary text */
+  --salbei: #8E9E6A;      /* sage-olive: chips, healthy state, summary card */
+  --salbei-hell: #DFE3C6; /* plant image tint */
+  --senf: #F2B865;        /* apricot: due today, call to action (text on it: --tinte) */
+  --senf-text: #855510;   /* accent-coloured text on light backgrounds */
+  --wasser: #8DB9D3;      /* dusty blue: watering progress */
+  --wasser-text: #33607C;
+  --wasser-hell: #DCEAF0;
+  --sonne-hell: #F9E4BD;
+  --frost: #A7C6D9;       /* winter mode */
+  --linie: #E7DABD;       /* dividers */
+  --warn-bg: #F7DCCF; --warn-text: #94391D;
+  --koralle: #DE6F55;     /* terracotta: Wünsche tab, kept from the first palette */
+  /* Fixed inks that do not flip in dark mode: for text/icons on coloured fills */
+  --tinte: #262D1B;
+  --creme: #FBF6E9;
+  --rost: #94391D;        /* destructive buttons (with --creme text) */
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-ui: "Inter", system-ui, sans-serif;
+
+  --radius-card: 20px;
+  --radius-pill: 999px;
+  --arch: 999px 999px 12px 12px; /* signature arched plant image */
+  /* Pebbles: imperfect rounded shapes for icon buttons, each slightly different */
+  --pebble-1: 46% 54% 52% 48% / 56% 44% 56% 44%;
+  --pebble-2: 58% 42% 48% 52% / 46% 54% 46% 54%;
+  --pebble-3: 44% 56% 58% 42% / 52% 48% 52% 48%;
+  --pebble-4: 52% 48% 40% 60% / 58% 42% 58% 42%;
+}
+/* Dark mode ("Nachtgewächshaus") */
+:root[data-theme="dark"] {
+  --papier: #191B12; --karte: #24281B; --moos: #EFE7D1; --moos-2: #B9B49B; --linie: #363B29;
+  --salbei-hell: #343C26; --wasser-hell: #1F2D36; --sonne-hell: #3A2F1A;
+  --warn-bg: #3E241A; --warn-text: #F2B49B;
+}

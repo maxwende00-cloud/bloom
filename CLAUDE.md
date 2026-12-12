@@ -1,0 +1,51 @@
+# Blattwerk
+
+Mobile-first web app (PWA) to track houseplants: what you own, where it stands, when to water and fertilize, and why.
+Owner: Max. Planning happened in the "Coding" project; the full concept is in docs/konzept.md.
+
+## Fixed decisions
+- UI language: German. Code, comments and commit messages: English.
+- Everything is free: no paid APIs, no accounts, no backend. All data stays on the device (IndexedDB), with JSON export/import as backup.
+- No AI features for now. Photo diagnosis = camera photo + questions matched against the symptom data in data/plants.json.
+- Room floor plan, window direction and light factor are v2, not MVP.
+- Plant data lives in data/plants.json (50 plants, each checked against its NC State Extension page, Monstera also UW-Madison; report in docs/datencheck.md). Never invent care data: a field the source does not cover stays null and the app shows "keine Angabe". German text sits in each plant's `de` block; shared labels in data/plants.de.json. Latin names follow the Catalogue of Life; German names German Wikipedia. Tools and rules for new plants: scripts/datacheck/.
+- Watering logic: the plant's dryness rule (finger test) is the truth; `start_interval_days` is only the first reminder guess, adjusted by season (summer Apr-Sep, winter Oct-Mar, eased over 3 weeks), pot factor and a learned factor (0.6-1.6, +-10 % per "noch feucht" / "war trocken").
+
+## Stack (proposed, change if Max prefers)
+- Vite + React + TypeScript
+- Dexie (IndexedDB wrapper) for storage
+- vite-plugin-pwa for install + offline
+- Plain CSS with the tokens in design/tokens.css
+
+## Design ("Botanisches Journal")
+- Tokens: design/tokens.css. Fonts: Fraunces (plant names, headings), Inter (UI).
+- Palette "Kraftpapier" (Dec 2026, from a sticker/kraft-paper reference): cream background #F3EAD3, sage-olive #8E9E6A, apricot #F2B865, dusty blue #8DB9D3, terracotta #DE6F55, dark olive text #3A4429. Token names stayed (moos, senf, wasser, ...), only values changed; see design/tokens.css.
+- Coloured fills (apricot, sage, blue) always take `--tinte` (dark olive ink) for text and icons; terracotta takes `--creme`; destructive buttons use `--rost` with `--creme`. Avoid hard-coded colours in CSS: use tokens.
+- Signature: plant images with an arched top (like a window).
+- Icons and icon buttons: hand-drawn "Doodle" icons (src/components/Doodle.tsx, slight wobble via an SVG turbulence filter) on imperfect "pebble" shapes (`--pebble-1..4` in tokens.css). Active nav tab fills its pebble: Heute Senf, Regal Salbei, Wünsche Koralle, Profil Wasser. Small utility icons (back, search, trash, chevrons) stay Lucide. New icons: draw them in the Doodle style, don't reuse reference artwork.
+- Clickable mockups of all key screens: see design/README.md.
+- Bottom nav: Heute, Regal, Wünsche, Profil.
+
+## Implementation notes
+- Fonts: Shantell Sans (Arrow Type, weight 650) via `--font-brand` for the app name, h1 titles and plant names, chosen to match the hand-drawn icons (Charm was tried first and felt too fancy). Latin names stay Fraunces italic; UI text is Inter. One token in src/styles/app.css switches it.
+- Theme: System / Hell / Dunkel in Profil. Stored in localStorage (`blattwerk.theme`) so index.html can set `data-theme` before first paint; dark styles use `:root[data-theme="dark"]`, not media queries.
+- Fertilizer plans: src/data/fertilize.ts maps each `fertilize` text in plants.json to a reminder (or kind "none"); a test fails if a plant's text has no plan. src/data/plants.test.ts guards the data (German text, pests, sources, unique names).
+- Example plant: "Stella" (Monstera 'Thai Constellation') is added once on an empty device (src/db/example.ts, flag `blattwerk.exampleSeeded`).
+- Botanical names: render with <Latin name=… /> (genus/species italic, cultivars, var. and × upright).
+- Diary: watering/fertilizing entries are written automatically; manual types are photo, note, new_leaf, repotted (updates the pot), problem. Milestones (anniversaries, leaf counts) are computed, not stored. Deleting a watering/fertilizing entry recomputes lastWateredOn/lastFertilizedOn from what is left.
+- Backup: one JSON file (`app: "blattwerk"`, `format: 1`) with rooms, plants, diary and the theme; photos inline as base64 data URLs. Import validates first, then replaces or merges (merge matches rooms by name). Bump `BACKUP_FORMAT` in src/lib/backup.ts and keep reading old formats when the data model changes. Last backup time lives in localStorage (`blattwerk.lastBackup`).
+- Wunschliste: store `wishlist` (priority 1-3, target price, note). "Passt das zu mir?" (src/lib/fit.ts) only compares facts from the species data plus the pets setting (Profil, localStorage `blattwerk.pets`); light matching waits for v2 rooms. "Gekauft" opens the add-plant form with `?wunsch=`; on save the note becomes the first diary entry and the wish is removed. Backups include the wishlist and pets (older backups without them still load).
+- Installable app (PWA): vite-plugin-pwa in vite.config.ts (manifest, offline precache, `registerType: 'prompt'` with UpdatePrompt banner). Icons are generated from public/app-icon.svg (no SVG filters there) with `npx pwa-assets-generator`. `base: './'` so the build runs from any sub-path. Install card in Profil (src/lib/install.ts). The service worker only runs in the production build: test with `npm run build` + `npm run preview` (port 4173). Installing on a phone needs HTTPS hosting.
+- Dev only: `?heute=2026-06-10` in the URL pretends it is that day (season testing).
+- Tests: `npm test` (vitest) covers the watering and fertilizer engines.
+
+## MVP scope (build in this order)
+1. Project setup, tokens, fonts, bottom nav, empty screens
+2. Lexikon from data/plants.json (list + detail)
+3. Add plant (species, nickname, photo, room, pot) and Regal grouped by room
+4. Watering engine + Heute tab ("Gegossen", "Prüfen", "noch feucht")
+5. Fertilizer reminders (none in winter)
+6. Plant diary (auto entries for watering/fertilizing, manual photo/notes)
+7. JSON backup export/import
+Done after the MVP: Wunschliste (v0.2).
+Later: Urlaubsmodus, Foto-Diagnose (symptom database), photo comparison, then v2 room map.

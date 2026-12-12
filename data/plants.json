@@ -1,0 +1,2691 @@
+{
+ "version": 2,
+ "as_of": "2026-12-12",
+ "verified": "Every field checked against the cited NC State Extension page (and UW-Madison where cited) on 2026-12-12. Latin names checked against the Catalogue of Life (checklistbank 3LR), German names against German Wikipedia. null = not stated in the source.",
+ "dryness_check_levels": {
+  "moist": "source: keep (evenly/consistently) moist, never dry out",
+  "top_2cm": "source: moist but not soggy, water when the surface/top inch is dry, or no specific rule (UW-Madison finger test, about 2.5 cm)",
+  "top_third": "source: let the top quarter to one third dry, or never completely dry but tolerates drying",
+  "dry_between": "source: let the soil dry (out) between waterings",
+  "dry_fully": "source: let the soil dry completely"
+ },
+ "general_rules": {
+  "finger_test": "Push a finger about one inch (2.5 cm) into the soil; water only if it is dry (UW-Madison)",
+  "fertilize": "Only during active growth, for most plants spring to autumn, as a general rule every 1-2 months; follow the label; overfertilizing burns leaves (UW-Madison)",
+  "pots": "Small pots absorb water more quickly than large pots, clay pots more quickly than plastic (UW-Madison)",
+  "repot": "At the beginning of active growth (spring), one pot size larger; a pot that is too large holds water and favours root rot (UW-Madison)",
+  "tap_water": "Let tap water sit at least 24 hours so chlorine and fluoride, which can cause tip burn, can evaporate (UW-Madison)"
+ },
+ "sources": {
+  "species": "NC State Extension Gardener Plant Toolbox, one page per plant (see source)",
+  "general": "https://hort.extension.wisc.edu/articles/houseplant-care/",
+  "names": "https://www.catalogueoflife.org/ (via api.checklistbank.org, dataset 3LR)",
+  "german_names": "https://de.wikipedia.org/"
+ },
+ "plants": [
+  {
+   "id": "monstera",
+   "name_de": "Monstera",
+   "names_de_alt": [
+    "Köstliches Fensterblatt"
+   ],
+   "name_latin": "Monstera deliciosa",
+   "synonyms": [],
+   "cultivars": [
+    "'Albo Variegata'",
+    "'Thai Constellation'"
+   ],
+   "light": "moderate brightness, no direct sun (NC State); UW-Madison: bright in summer, direct sun in winter is fine",
+   "water_rule": "Water thoroughly, then let the top quarter to one third of the soil dry; less in winter",
+   "dryness_check": "top_third",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 14,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "180-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaves 'sweat': soil too moist, risk of root rot (UW)",
+    "Brown leaf edges: humidity too low (UW)",
+    "No holes in leaves: too little light (UW)"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+   "source_extra": "https://hort.extension.wisc.edu/articles/monstera-deliciosa/",
+   "de": {
+    "light": "Mittlere Helligkeit, keine direkte Sonne (NC State); laut UW-Madison im Sommer hell, im Winter auch direkte Sonne",
+    "water_rule": "Durchdringend gießen, dann das obere Viertel bis Drittel der Erde abtrocknen lassen; im Winter weniger",
+    "fertilize": "Regelmäßig von Frühling bis Herbst (UW-Madison)",
+    "problems": [
+     "Blätter „schwitzen“: Erde zu feucht, Gefahr von Wurzelfäule",
+     "Braune Blattränder: Luftfeuchtigkeit zu niedrig",
+     "Keine Löcher in den Blättern: zu wenig Licht"
+    ]
+   }
+  },
+  {
+   "id": "monstera-thai-constellation",
+   "name_de": "Monstera 'Thai Constellation'",
+   "names_de_alt": [],
+   "name_latin": "Monstera deliciosa 'Thai Constellation'",
+   "synonyms": [],
+   "cultivars": [],
+   "cultivar_of": "monstera",
+   "light": "variegated cultivars need more light than green ones; no direct sun",
+   "water_rule": "As the species: water thoroughly, then let the top quarter to one third dry; less in winter",
+   "dryness_check": "top_third",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 14,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaves 'sweat': soil too moist, risk of root rot (UW)",
+    "Brown leaf edges: humidity too low (UW)"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+   "source_extra": "https://hort.extension.wisc.edu/articles/monstera-deliciosa/",
+   "de": {
+    "light": "Mehr Licht als die grüne Monstera (panaschierte Sorten brauchen mehr Sonne), aber keine direkte Mittagssonne",
+    "water_rule": "Wie die Art: durchdringend gießen, dann das obere Viertel bis Drittel abtrocknen lassen; im Winter weniger",
+    "fertilize": "Regelmäßig von Frühling bis Herbst (UW-Madison, für die Art)",
+    "problems": [
+     "Blätter „schwitzen“: Erde zu feucht, Gefahr von Wurzelfäule",
+     "Braune Blattränder: Luftfeuchtigkeit zu niedrig"
+    ],
+    "note": "Sorte von Monstera deliciosa mit cremeweiß marmoriertem Muster (NC State: „wie ein Sternbild“, selten). Pflege wie die Art; Wuchs und Größe der Sorte nennt die Quelle nicht."
+   }
+  },
+  {
+   "id": "efeutute",
+   "name_de": "Efeutute",
+   "names_de_alt": [
+    "Goldene Efeutute",
+    "Pothos"
+   ],
+   "name_latin": "Epipremnum aureum",
+   "synonyms": [
+    "Scindapsus aureus"
+   ],
+   "cultivars": [
+    "Beautifall® 'Njoy' Pothos",
+    "'Golden Pothos'",
+    "'Jade'",
+    "'Lime'",
+    "'Marble Queen'",
+    "'Neon'",
+    "'Pearls and Jade'",
+    "'Snow Queen'",
+    "'Tricolor'"
+   ],
+   "light": "bright indirect, survives long periods in low light",
+   "water_rule": "Let the well-drained soil dry out between waterings",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "every other month, not in winter dormancy",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Blackened leaf edges, root rot: overwatering",
+    "Lost variegation: too little light",
+    "Leaves yellow and drop, stems bare: normal with age, prune back"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/",
+   "de": {
+    "light": "Hell, indirekt; übersteht lange Zeit auch wenig Licht",
+    "water_rule": "Gut durchlässige Erde zwischen dem Gießen abtrocknen lassen",
+    "fertilize": "Alle zwei Monate, nicht in der Winterruhe",
+    "problems": [
+     "Schwarze Blattränder, Wurzelfäule: zu viel Wasser",
+     "Musterung verblasst: zu wenig Licht",
+     "Blätter vergilben, Triebe verkahlen: normales Altern, zurückschneiden"
+    ]
+   }
+  },
+  {
+   "id": "bogenhanf",
+   "name_de": "Bogenhanf",
+   "names_de_alt": [
+    "Sansevieria"
+   ],
+   "name_latin": "Dracaena trifasciata",
+   "synonyms": [
+    "Sansevieria trifasciata"
+   ],
+   "cultivars": [
+    "'Bantel's Sensation'",
+    "'Black Gold'",
+    "'Black Jack'",
+    "'Black Robusta'",
+    "'Futura Robusta'",
+    "'Futura Superba'",
+    "'Golden Flame'",
+    "'Hahnii'",
+    "'Laurentii'",
+    "'Metallica'",
+    "'Moonshine'",
+    "'Silver Queen'",
+    "'Twisted Sister'",
+    "'Whitney'"
+   ],
+   "light": "direct sun only part of the day (2-6 h); tolerates very low light",
+   "water_rule": "Spring to autumn let the soil dry between waterings; in winter water only every 1-2 months",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 45,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "low",
+   "growth_rate": "medium",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+   "de": {
+    "light": "Nur einen Teil des Tages direkte Sonne (2–6 Std.); verträgt sehr wenig Licht",
+    "water_rule": "Von Frühling bis Herbst zwischen dem Gießen abtrocknen lassen; im Winter nur alle 1–2 Monate",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser"
+    ]
+   }
+  },
+  {
+   "id": "gluecksfeder",
+   "name_de": "Glücksfeder",
+   "names_de_alt": [
+    "ZZ-Pflanze"
+   ],
+   "name_latin": "Zamioculcas zamiifolia",
+   "synonyms": [
+    "Caladium zamiifolium",
+    "Zamioculcas lanceolata",
+    "Zamioculcas loddigesii"
+   ],
+   "cultivars": [
+    "'Chameleon'",
+    "'Lucky'"
+   ],
+   "light": "best bright indirect, grows in very low light; direct sun scorches",
+   "water_rule": "Only when the soil is completely dry: about twice a month in summer, once a month in winter",
+   "dryness_check": "dry_fully",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 30,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "balanced liquid fertilizer 1-2 times a year",
+   "temp_min_c": 16,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "60-120",
+   "toxic_to_pets": true,
+   "problems": [
+    "Scorched, brown leaves: direct sun",
+    "Wet feet are not tolerated: keep it on the dry side"
+   ],
+   "pests": [
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/",
+   "de": {
+    "light": "Am besten hell und indirekt, wächst auch bei sehr wenig Licht; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Nur gießen, wenn die Erde ganz trocken ist: im Sommer etwa zweimal im Monat, im Winter einmal im Monat",
+    "fertilize": "Ausgewogener Flüssigdünger, 1–2 Mal im Jahr",
+    "problems": [
+     "Verbrannte, braune Blätter: direkte Sonne",
+     "Staunässe verträgt sie nicht: lieber zu trocken als zu nass"
+    ]
+   }
+  },
+  {
+   "id": "einblatt",
+   "name_de": "Einblatt",
+   "names_de_alt": [
+    "Friedenslilie",
+    "Scheidenblatt"
+   ],
+   "name_latin": "Spathiphyllum",
+   "synonyms": [],
+   "cultivars": [
+    "'Mauna Loa'",
+    "'Petite'",
+    "Spathiphyllum wallisii 'Domino'",
+    "Spathiphyllum wallisii 'Gemini'",
+    "Spathiphyllum wallisii 'Sensation'",
+    "Spathiphyllum wallisii 'Variegata'"
+   ],
+   "light": "partial to deep shade, no direct sun",
+   "water_rule": "Keep moist but not soggy; let it dry between waterings; watering from below works well",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 9,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "1/4 strength, flush soil between feedings; spring to autumn",
+   "temp_min_c": 16,
+   "humidity": null,
+   "growth_rate": null,
+   "size_indoor_cm": "about 90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Brown leaf tips: direct sun, underwatering or low humidity",
+    "Burnt leaf tips and roots: too much fertilizer, salt build-up",
+    "Slow growth: cold (4-16 °C); below 4 °C leaves and roots get damaged"
+   ],
+   "pests": [
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/spathiphyllum/",
+   "de": {
+    "light": "Halbschatten bis tiefer Schatten, keine direkte Sonne",
+    "water_rule": "Feucht, aber nicht nass halten; zwischen dem Gießen antrocknen lassen; Gießen von unten funktioniert gut",
+    "fertilize": "Ein Viertel der Dosis, zwischen den Gaben die Erde durchspülen; Frühling bis Herbst",
+    "problems": [
+     "Braune Blattspitzen: direkte Sonne, zu wenig Wasser oder trockene Luft",
+     "Verbrannte Spitzen und Wurzeln: zu viel Dünger, Salzablagerungen",
+     "Langsames Wachstum: Kälte (4–16 °C); unter 4 °C werden Blätter und Wurzeln geschädigt"
+    ],
+    "size": "drinnen meist etwa 90 cm",
+    "note": "Spathiphyllum ist eine Gattung mit rund 60 Arten; im Handel meist Spathiphyllum wallisii und Hybriden. Gern etwas eng im Topf."
+   }
+  },
+  {
+   "id": "gruenlilie",
+   "name_de": "Grünlilie",
+   "names_de_alt": [],
+   "name_latin": "Chlorophytum comosum",
+   "synonyms": [
+    "Anthericum comosum"
+   ],
+   "cultivars": [
+    "'Bonnie'",
+    "'Bonnie Variegated'",
+    "'Hawaiian'",
+    "'Milky Way'",
+    "'Picturatum'",
+    "'Vittatum'",
+    "'White Stripe'"
+   ],
+   "light": "medium light, tolerates deep shade; no direct sun",
+   "water_rule": "Grows best in moist soil but tolerates drying; water less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "light feeding only, overfeeding reduces plantlets",
+   "temp_min_c": 7,
+   "humidity": "medium",
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-45",
+   "toxic_to_pets": false,
+   "problems": [
+    "Brown leaf tips: chlorine and fluoride in tap water"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/",
+   "de": {
+    "light": "Mittleres Licht, verträgt tiefen Schatten; keine direkte Sonne",
+    "water_rule": "Wächst am besten in feuchter Erde, verträgt aber Trockenheit; im Winter weniger",
+    "fertilize": "Nur schwach düngen; zu viel Dünger bringt weniger Kindel",
+    "problems": [
+     "Braune Blattspitzen: Chlor und Fluorid im Leitungswasser"
+    ],
+    "note": "Kindel bilden sich bei kurzen Tagen: mindestens drei Wochen lang weniger als 12 Stunden Licht."
+   }
+  },
+  {
+   "id": "geigenfeige",
+   "name_de": "Geigenfeige",
+   "names_de_alt": [
+    "Geigen-Feige"
+   ],
+   "name_latin": "Ficus lyrata",
+   "synonyms": [
+    "Ficus pandurata"
+   ],
+   "cultivars": [
+    "'Bambino'",
+    "'Compacta'",
+    "'Little Sunshine'",
+    "'Variegata'"
+   ],
+   "light": "bright indirect light or partial shade; protect from afternoon sun",
+   "water_rule": "Moist but well-drained; sensitive to overwatering",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 13,
+   "humidity": "medium",
+   "growth_rate": "medium",
+   "size_indoor_cm": "60-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaf drop: too much or too little water",
+    "Brown spots: temperature swings near heating or cooling vents",
+    "Leaf scorch: too much direct sun"
+   ],
+   "pests": [
+    "scale",
+    "aphids",
+    "mealybugs",
+    "thrips",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/ficus-lyrata/",
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; vor Nachmittagssonne schützen",
+    "water_rule": "Feucht, aber gut durchlässig; empfindlich gegen zu viel Wasser",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattfall: zu viel oder zu wenig Wasser",
+     "Braune Flecken: Temperaturschwankungen an Heizung oder Lüftung",
+     "Verbrannte Blätter: zu viel direkte Sonne"
+    ],
+    "note": "Milchsaft reizt die Haut; beim Schneiden Handschuhe tragen."
+   }
+  },
+  {
+   "id": "gummibaum",
+   "name_de": "Gummibaum",
+   "names_de_alt": [
+    "Indischer Kautschukbaum"
+   ],
+   "name_latin": "Ficus elastica",
+   "synonyms": [],
+   "cultivars": [
+    "'Abdijan'",
+    "'Belize'",
+    "'Burgundy'",
+    "'Decora'",
+    "'Doescheri'",
+    "'Melany'",
+    "'Red Ruby'",
+    "'Robusta'",
+    "'Tineke'",
+    "'Tricolor'",
+    "'Variegata'",
+    "'Yellow Gem'"
+   ],
+   "light": "bright indirect light or partial shade; protect from afternoon sun",
+   "water_rule": "Water regularly but avoid overwatering; water much less from autumn to late winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 8,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 13,
+   "humidity": "medium",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "60-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Does not do well with drafts or cold: keep it in one place"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/ficus-elastica/",
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; vor Nachmittagssonne schützen",
+    "water_rule": "Regelmäßig gießen, aber nicht zu viel; von Herbst bis Ende Winter deutlich weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Verträgt keine Zugluft und keine Kälte: am liebsten immer am selben Platz"
+    ],
+    "note": "Bei Verletzung tritt Milchsaft aus."
+   }
+  },
+  {
+   "id": "philodendron",
+   "name_de": "Philodendron",
+   "names_de_alt": [
+    "Baumfreund"
+   ],
+   "name_latin": "Philodendron hederaceum",
+   "synonyms": [
+    "Philodendron micans",
+    "Philodendron oxycardium",
+    "Philodendron scandens",
+    "Philodendron scandens f. micans",
+    "Philodendron scandens subsp. oxycardium"
+   ],
+   "cultivars": [
+    "'Brasil'",
+    "'Cream Splash'",
+    "'Gabby'",
+    "'Lemon Lime'",
+    "'Rio'",
+    "'Silver Stripe'"
+   ],
+   "light": "medium light, tolerates low light",
+   "water_rule": "Keep the soil slightly moist; water less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "medium",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "10-180",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: soil too wet",
+    "Leaf spots"
+   ],
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/",
+   "de": {
+    "light": "Mittleres Licht, verträgt auch wenig Licht",
+    "water_rule": "Erde leicht feucht halten; im Winter weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: Erde zu nass",
+     "Blattflecken"
+    ],
+    "note": "Verträgt trockene Luft, mag aber mittlere Luftfeuchte und gelegentliches Besprühen."
+   }
+  },
+  {
+   "id": "goldfruchtpalme",
+   "name_de": "Goldfruchtpalme",
+   "names_de_alt": [
+    "Areca-Palme"
+   ],
+   "name_latin": "Chrysalidocarpus lutescens",
+   "synonyms": [
+    "Chrysalidocarpus glaucescens",
+    "Dypsis lutescens"
+   ],
+   "cultivars": [],
+   "light": "bright location, bright indirect light",
+   "water_rule": "Keep moist but not soggy during the growing season",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Repot every 2-3 years"
+   ],
+   "pests": [
+    "scale",
+    "whiteflies",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/chrysalidocarpus-lutescens/",
+   "de": {
+    "light": "Heller Standort, indirektes Licht",
+    "water_rule": "In der Wachstumszeit feucht, aber nicht nass halten",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Alle 2–3 Jahre umtopfen"
+    ],
+    "note": "Für Tiere laut Quelle ungiftig, aber das Palmherz (Triebspitze) enthält Blausäure-Verbindungen und ist für Menschen giftig."
+   }
+  },
+  {
+   "id": "korbmarante",
+   "name_de": "Korbmarante",
+   "names_de_alt": [
+    "Calathea orbifolia"
+   ],
+   "name_latin": "Goeppertia orbifolia",
+   "synonyms": [
+    "Calathea orbifolia",
+    "Calathea rotundifolia",
+    "Maranta orbifolia",
+    "Maranta rotundifolia"
+   ],
+   "cultivars": [],
+   "light": "bright indirect light or partial shade",
+   "water_rule": "Consistently moist, never wet or soggy",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Curling leaves: too little water or low humidity",
+    "Faded leaf colour: too little light",
+    "Scorched leaves: direct sun",
+    "Leaf spots: wet foliage when watering",
+    "Root rot: overwatering"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-orbifolia/",
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten",
+    "water_rule": "Gleichmäßig feucht halten, nie nass",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "problems": [
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Verblasste Farbe: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne",
+     "Blattflecken: Blätter beim Gießen nass gemacht",
+     "Wurzelfäule: zu viel Wasser"
+    ],
+    "note": "Am liebsten destilliertes oder Regenwasser. Gleichmäßig 18–24 °C, keine Zugluft."
+   }
+  },
+  {
+   "id": "aloe",
+   "name_de": "Echte Aloe",
+   "names_de_alt": [
+    "Aloe vera"
+   ],
+   "name_latin": "Aloe vera",
+   "synonyms": [
+    "Aloe barbadensis",
+    "Aloe barbadensis var. chinensis",
+    "Aloe perfoliata var. barbadensis",
+    "Aloe perfoliata var. vera"
+   ],
+   "cultivars": [],
+   "light": "full sun to partial shade",
+   "water_rule": "Let the soil dry completely between waterings; less in winter; clay pot with drainage holes",
+   "dryness_check": "dry_fully",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 30,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot, aloe rust, sooty mould"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/aloe-vera/",
+   "de": {
+    "light": "Volle Sonne bis Halbschatten",
+    "water_rule": "Erde zwischen dem Gießen ganz abtrocknen lassen; im Winter seltener; am besten Tontopf mit mehreren Abzugslöchern",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken, Aloe-Rost, Rußtau"
+    ]
+   }
+  },
+  {
+   "id": "echeverie",
+   "name_de": "Echeverie",
+   "names_de_alt": [],
+   "name_latin": "Echeveria elegans",
+   "synonyms": [
+    "Echeveria perelegans"
+   ],
+   "cultivars": [
+    "'Alba'",
+    "'Hyaliana'",
+    "'Raspberry'",
+    "'Super Clone'"
+   ],
+   "light": "full sun to partial shade",
+   "water_rule": "Prefers dry, well-drained soil; overwatering is the most common problem",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 30,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Overwatering: the most common problem"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "vine weevils"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/echeveria-elegans/",
+   "de": {
+    "light": "Volle Sonne bis Halbschatten",
+    "water_rule": "Mag trockene, gut durchlässige Erde; zu viel Wasser ist das häufigste Problem",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Zu viel Wasser: das häufigste Problem"
+    ]
+   }
+  },
+  {
+   "id": "drachenbaum",
+   "name_de": "Gerandeter Drachenbaum",
+   "names_de_alt": [
+    "Dracaena marginata",
+    "Drachenbaum"
+   ],
+   "name_latin": "Dracaena reflexa var. angustifolia",
+   "synonyms": [
+    "Cordyline marginata",
+    "Dracaena marginata",
+    "Pleomele marginata"
+   ],
+   "cultivars": [
+    "'Bicolor'",
+    "'Colorama'",
+    "'Magenta'",
+    "'Tarzan'",
+    "'Tricolor'"
+   ],
+   "light": "bright, indirect light",
+   "water_rule": "Let it dry between waterings, but not severely",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "low need: controlled-release spring to autumn",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "up to 180",
+   "toxic_to_pets": true,
+   "problems": [
+    "Discoloured leaves: fluoride in the water",
+    "Leaf spot diseases"
+   ],
+   "pests": [
+    "mites",
+    "thrips"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/dracaena-reflexa-var-angustifolia/",
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen, aber nicht zu stark",
+    "fertilize": "Geringer Bedarf: Langzeitdünger von Frühling bis Herbst",
+    "problems": [
+     "Verfärbte Blätter: Fluorid im Wasser",
+     "Blattfleckenkrankheiten"
+    ],
+    "size": "bis 180 cm",
+    "note": "Fluoridempfindlich: destilliertes oder fluoridfreies Wasser verwenden. Auch fressende Insekten können Probleme machen."
+   }
+  },
+  {
+   "id": "yucca",
+   "name_de": "Yucca-Palme",
+   "names_de_alt": [
+    "Riesen-Palmlilie"
+   ],
+   "name_latin": "Yucca gigantea",
+   "synonyms": [
+    "Yucca elephantipes",
+    "Yucca guatemalensis"
+   ],
+   "cultivars": [
+    "'Marginata'",
+    "'Variegata'"
+   ],
+   "light": "full sun (partial shade tolerated)",
+   "water_rule": "Drought tolerant; overwatering is a problem",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "medium",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "compact indoors",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Damage and dieback: cold drafts or sudden temperature changes"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "scale",
+    "black weevil",
+    "yucca moth borers"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/yucca-gigantea/",
+   "de": {
+    "light": "Volle Sonne (verträgt Halbschatten)",
+    "water_rule": "Verträgt Trockenheit; zu viel Wasser ist das Problem",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Schäden, Absterben: kalte Zugluft oder plötzliche Temperaturwechsel"
+    ],
+    "size": "drinnen deutlich kompakter als draußen",
+    "note": "Normale Zimmertemperatur und -luftfeuchte reichen."
+   }
+  },
+  {
+   "id": "phalaenopsis",
+   "name_de": "Schmetterlingsorchidee",
+   "names_de_alt": [
+    "Phalaenopsis"
+   ],
+   "name_latin": "Phalaenopsis",
+   "synonyms": [
+    "Doritaenopsis",
+    "Doritis",
+    "Lesliea"
+   ],
+   "cultivars": [],
+   "light": "low light; east window best, well-shaded west or south windows also work",
+   "water_rule": "Mature plants about weekly (more often in summer heat); let the medium dry somewhat; never let it stand in water",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 7,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "half strength twice a month or quarter strength weekly",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "45-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Shrivelled or wrinkled leaves: too little water, or roots rotted in a soggy medium",
+    "Bud drop: changes in temperature, humidity, watering, fertilizer or location",
+    "Botrytis spots on the flowers"
+   ],
+   "pests": [
+    "scale",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/phalaenopsis/",
+   "de": {
+    "light": "Wenig Licht; Ostfenster ist ideal, gut beschattete West- oder Südfenster gehen auch",
+    "water_rule": "Ausgewachsene Pflanzen etwa wöchentlich (bei Sommerhitze öfter); Substrat etwas abtrocknen lassen; nie im Wasser stehen lassen",
+    "fertilize": "Halbe Dosis zweimal im Monat oder ein Viertel der Dosis wöchentlich",
+    "problems": [
+     "Schrumpelige Blätter: zu wenig Wasser oder Wurzeln in nassem Substrat verfault",
+     "Knospen fallen ab: Wechsel bei Temperatur, Luftfeuchte, Gießen, Dünger oder Standort",
+     "Graufäule-Flecken auf den Blüten"
+    ],
+    "note": "Großblumige weiße Sorten brauchen im Herbst eine Woche lang nachts etwa 13 °C, um Blütenrispen anzusetzen. Morgens mit zimmerwarmem Wasser gießen, gut abtropfen lassen."
+   }
+  },
+  {
+   "id": "elefantenfuss",
+   "name_de": "Elefantenfuß",
+   "names_de_alt": [],
+   "name_latin": "Beaucarnea recurvata",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "full sun, a sunny window",
+   "water_rule": "In summer water deeply, then let it dry out between waterings; greatly reduce in winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 35,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "low",
+   "growth_rate": "slow",
+   "size_indoor_cm": "180-240",
+   "toxic_to_pets": false,
+   "problems": [
+    "Stem rot, bacterial leaf streaks, leaf spots"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/beaucarnea-recurvata/",
+   "de": {
+    "light": "Volle Sonne, sonniges Fenster",
+    "water_rule": "Im Sommer durchdringend gießen, dazwischen austrocknen lassen; im Winter stark reduzieren",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Stammfäule, bakterielle Blattstreifen, Blattflecken"
+    ],
+    "note": "Mag trockene Winter und kommt sogar mit Heizungsluft gut zurecht."
+   }
+  },
+  {
+   "id": "schusterpalme",
+   "name_de": "Schusterpalme",
+   "names_de_alt": [
+    "Aspidistra"
+   ],
+   "name_latin": "Aspidistra elatior",
+   "synonyms": [],
+   "cultivars": [
+    "'Asahi'",
+    "'China Star'",
+    "'Ginga Giant'",
+    "'Goldfeather'",
+    "'Goldspike'",
+    "'Hoshi-zora'",
+    "'Lennon's Song'",
+    "'Mangetsu'",
+    "'Milky Way'",
+    "'Okame' syn 'Variegata'",
+    "'Sekko-kan'",
+    "'Variegata'",
+    "'Well Spotted'"
+   ],
+   "light": "partial to full shade; intolerant of direct sun",
+   "water_rule": "Water regularly spring to autumn, sparingly in winter; drought tolerant",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 21,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Does not tolerate direct sun"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/aspidistra-elatior/",
+   "de": {
+    "light": "Halbschatten bis Schatten; verträgt keine direkte Sonne",
+    "water_rule": "Von Frühling bis Herbst regelmäßig, im Winter sparsam gießen; verträgt Trockenheit",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Verträgt keine direkte Sonne"
+    ],
+    "note": "Keine ernsthaften Schädlingsprobleme laut Quelle."
+   }
+  },
+  {
+   "id": "ufopflanze",
+   "name_de": "Ufopflanze",
+   "names_de_alt": [
+    "Pilea"
+   ],
+   "name_latin": "Pilea peperomioides",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "bright, indirect light",
+   "water_rule": "Moist, well-drained potting mix; overwatering causes root rot",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "medium",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "20-30",
+   "toxic_to_pets": false,
+   "problems": [
+    "Leggy growth: too little light",
+    "Leaf spots: wet foliage",
+    "Root rot: overwatering"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "fungus gnats",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/pilea-peperomioides/",
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Feuchte, gut durchlässige Erde; zu viel Wasser führt zu Wurzelfäule",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Lange, dünne Triebe: zu wenig Licht",
+     "Blattflecken: nasse Blätter",
+     "Wurzelfäule: zu viel Wasser"
+    ],
+    "note": "Mag mittlere bis hohe Luftfeuchte, kommt aber mit normaler Zimmerluft aus. Keine kalte Zugluft, nicht an die Heizung."
+   }
+  },
+  {
+   "id": "schwertfarn",
+   "name_de": "Schwertfarn",
+   "names_de_alt": [
+    "Boston-Farn"
+   ],
+   "name_latin": "Nephrolepis exaltata",
+   "synonyms": [],
+   "cultivars": [
+    "'Bostoniensis'",
+    "'Compacta'",
+    "'Dallas' or 'Dallas Jewel'",
+    "'Florida Ruffle'",
+    "'Fluffy Duffy'",
+    "'Fluffy Ruffles'",
+    "'Golden Boston'",
+    "'Rita's Gold'",
+    "'Ruffles'",
+    "'Suzi Wong'",
+    "'Tiger Stripe'",
+    "'Verona'",
+    "'Whitmanii'"
+   ],
+   "light": "bright, indirect light",
+   "water_rule": "Keep moist, never let it dry out; less in winter (dormant)",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 3,
+    "winter": 6,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering in winter",
+    "Dark brown dots in rows under the fronds: spores, normal"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/nephrolepis-exaltata/",
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Feucht halten, nie austrocknen lassen; im Winter (Ruhezeit) weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser im Winter",
+     "Dunkelbraune Punkte in Reihen unter den Wedeln: Sporen, normal"
+    ],
+    "note": "Am liebsten 16–21 °C und hohe Luftfeuchte, z. B. in Küche oder Bad."
+   }
+  },
+  {
+   "id": "monstera-adansonii",
+   "name_de": "Monstera adansonii",
+   "names_de_alt": [
+    "Monkey Mask"
+   ],
+   "name_latin": "Monstera adansonii",
+   "synonyms": [],
+   "cultivars": [
+    "'Archipelago'"
+   ],
+   "light": "bright, indirect light; direct sun scorches",
+   "water_rule": "Moist, well-drained soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "90-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spots: water on the foliage, poor air circulation",
+    "Rust, powdery mildew, blight"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "whiteflies",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/monstera-adansonii/",
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Wasser auf den Blättern, wenig Luftbewegung",
+     "Rost, Mehltau, Blattbrand"
+    ],
+    "note": "Braucht eine Kletterhilfe (Moosstab, Spalier). Kälter als 10 °C und kalte Zugluft vermeiden. Saft kann die Haut reizen."
+   }
+  },
+  {
+   "id": "alocasia",
+   "name_de": "Pfeilblatt",
+   "names_de_alt": [
+    "Alocasia Polly",
+    "Alokasie"
+   ],
+   "name_latin": "Alocasia × mortfontanensis",
+   "synonyms": [
+    "Alocasia × amazonica"
+   ],
+   "cultivars": [
+    "'Bambino'",
+    "'Ivory Coast'",
+    "'Polly'"
+   ],
+   "light": "bright, indirect light; direct sun scorches",
+   "water_rule": "Moist, well-drained soil; water less over winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-120",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot and bacterial stem rot: overwatering"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/alocasia-x-mortfontanensis/",
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde; im Winter weniger gießen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule und bakterielle Stängelfäule: zu viel Wasser"
+    ],
+    "note": "Hybride aus A. longiloba × A. sanderi; im Handel oft als „Alocasia amazonica“ oder Sorte 'Polly'. Nicht unter 16 °C."
+   }
+  },
+  {
+   "id": "paradiesvogelblume",
+   "name_de": "Paradiesvogelblume",
+   "names_de_alt": [
+    "Strelitzie",
+    "Königs-Strelitzie"
+   ],
+   "name_latin": "Strelitzia reginae",
+   "synonyms": [
+    "Strelitzia regalis"
+   ],
+   "cultivars": [
+    "'Mandela's Gold'"
+   ],
+   "light": "well-lit, sunny spot",
+   "water_rule": "Water freely in spring and summer, keep drier in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 14,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "regularly in spring and summer",
+   "temp_min_c": 13,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "90-120",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering or poorly drained soil",
+    "Leaf spot: yellow or brown spots"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/",
+   "de": {
+    "light": "Hell und sonnig",
+    "water_rule": "Im Frühling und Sommer reichlich gießen, im Winter trockener halten",
+    "fertilize": "Regelmäßig im Frühling und Sommer",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser oder schlecht durchlässige Erde",
+     "Blattflecken: gelbe oder braune Flecken"
+    ],
+    "note": "Nachts gemäßigt, etwa 13–18 °C."
+   }
+  },
+  {
+   "id": "kentia",
+   "name_de": "Kentiapalme",
+   "names_de_alt": [
+    "Forstersche Kentia"
+   ],
+   "name_latin": "Howea forsteriana",
+   "synonyms": [
+    "Kentia forsteriana"
+   ],
+   "cultivars": [],
+   "light": "needs little light; indoors moderate light",
+   "water_rule": "Well-drained, humus-rich potting mix that does not dry out",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "infrequently; slow-release fertilizer is ideal",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Brown dead tips on older leaflets: potassium deficiency (most serious issue)",
+    "Dead tips on the lower leaflets of young leaves: manganese deficiency",
+    "Stunted or distorted new leaves: boron deficiency",
+    "Fungal leaf spot"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/howea-forsteriana/",
+   "de": {
+    "light": "Braucht wenig Licht; drinnen mittlere Helligkeit",
+    "water_rule": "Gut durchlässige, humusreiche Erde, die nicht austrocknet",
+    "fertilize": "Selten düngen; ideal ist Langzeitdünger",
+    "problems": [
+     "Abgestorbene Spitzen an älteren Fiedern: Kaliummangel (häufigstes Problem)",
+     "Abgestorbene Spitzen an den unteren Fiedern junger Blätter: Manganmangel",
+     "Verkümmerte oder verformte neue Blätter: Bormangel",
+     "Pilzbedingte Blattflecken"
+    ],
+    "note": "Sehr robust: verträgt wenig Licht, Staub, Heizungsluft und Trockenheit."
+   }
+  },
+  {
+   "id": "peperomie",
+   "name_de": "Peperomie",
+   "names_de_alt": [
+    "Zwergpfeffer"
+   ],
+   "name_latin": "Peperomia obtusifolia",
+   "synonyms": [
+    "Piper obtusifolium",
+    "Rhynchophorum obtusifolium"
+   ],
+   "cultivars": [
+    "'Alba'",
+    "'Gold Tip'",
+    "'Minima'",
+    "'Obtipan Green'",
+    "'USA'",
+    "'Variegata'"
+   ],
+   "light": "bright indirect light; tolerates low light for months; strong direct sun burns",
+   "water_rule": "Prefers dry soil; intolerant of wet or very dry soil",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "low to medium",
+   "growth_rate": "medium",
+   "size_indoor_cm": "15-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Yellow leaves, root rot: overwatering (the big problem)",
+    "Burnt leaves: too strong or direct sun"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "whiteflies"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/",
+   "de": {
+    "light": "Hell, indirekt; verträgt monatelang wenig Licht; starke direkte Sonne verbrennt die Blätter",
+    "water_rule": "Mag eher trockene Erde; verträgt weder nasse noch sehr trockene Erde",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gelbe Blätter, Wurzelfäule: zu viel Wasser (das Hauptproblem)",
+     "Verbrannte Blätter: zu starke oder direkte Sonne"
+    ],
+    "note": "Verträgt keine starke Zugluft."
+   }
+  },
+  {
+   "id": "zebrakraut",
+   "name_de": "Zebra-Ampelkraut",
+   "names_de_alt": [
+    "Zebrakraut",
+    "Tradescantie"
+   ],
+   "name_latin": "Tradescantia zebrina",
+   "synonyms": [
+    "Commelina zebrina",
+    "Cyanotis zebrina"
+   ],
+   "cultivars": [
+    "'Burgundy'",
+    "'Quadricolor'"
+   ],
+   "light": "filtered sun is best; full sun gives the strongest colour; low light makes it lose lower leaves and colour",
+   "water_rule": "Water regularly but let the soil dry out between waterings; less in winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "medium",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "15-25",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root and stem rot: soggy soil",
+    "Leaf spot, fungal diseases: crowding or wet leaves",
+    "Lower leaves drop, colour fades: too little light"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "whiteflies",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/",
+   "de": {
+    "light": "Am besten gefilterte Sonne; volle Sonne gibt die kräftigste Farbe; bei wenig Licht verliert sie untere Blätter und Farbe",
+    "water_rule": "Regelmäßig gießen, aber zwischendurch abtrocknen lassen; im Winter weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzel- und Stängelfäule: nasse Erde",
+     "Blattflecken, Pilzkrankheiten: zu dicht oder nasse Blätter",
+     "Untere Blätter fallen ab, Farbe verblasst: zu wenig Licht"
+    ],
+    "note": "Am wohlsten bei 18–24 °C. Im Frühling kräftig zurückschneiden; Stecklinge bewurzeln leicht. Saft kann die Haut reizen."
+   }
+  },
+  {
+   "id": "wachsblume",
+   "name_de": "Wachsblume",
+   "names_de_alt": [
+    "Porzellanblume",
+    "Hoya"
+   ],
+   "name_latin": "Hoya carnosa",
+   "synonyms": [
+    "Hoya compacta",
+    "Hoya intermedia"
+   ],
+   "cultivars": [
+    "'Compacta' or 'Krinkle Kurl'",
+    "'Krimson Princess'",
+    "'Krimson Queen' or 'Tricolor'",
+    "'Variegata'"
+   ],
+   "light": "bright, indirect light all year",
+   "water_rule": "Let the soil dry out between waterings; too wet or too dry makes leaves drop",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Leaf drop: soil too wet or too dry",
+    "Shock: cold water, always use room-temperature water",
+    "Spider mites: air too dry"
+   ],
+   "pests": [
+    "mealybugs",
+    "fungus gnats",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/hoya-carnosa/",
+   "de": {
+    "light": "Das ganze Jahr hell, indirekt",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen; zu nass oder zu trocken lässt Blätter fallen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattfall: Erde zu nass oder zu trocken",
+     "Schock durch kaltes Wasser: immer zimmerwarm gießen",
+     "Spinnmilben: Luft zu trocken"
+    ],
+    "note": "Blütenstiele (Sporne) nicht abschneiden, sie blühen jahrelang wieder. Blüht meist erst ab 2–3 Jahren. Topf nur wenig größer wählen."
+   }
+  },
+  {
+   "id": "birkenfeige",
+   "name_de": "Birkenfeige",
+   "names_de_alt": [
+    "Ficus benjamina",
+    "Benjamini"
+   ],
+   "name_latin": "Ficus benjamina",
+   "synonyms": [],
+   "cultivars": [
+    "'Alii'",
+    "'Anastasia'",
+    "'Danielle'",
+    "'El Dorado'",
+    "'Exotica'",
+    "'Golden King'",
+    "'Naomi Gold'",
+    "'Pandora'",
+    "'Ruby' hybrid",
+    "'Samantha'",
+    "'Too Little'",
+    "'Variegata'",
+    "'Wintergreen'"
+   ],
+   "light": "bright, indirect light is best; survives shade; very sensitive to moving (drops leaves)",
+   "water_rule": "Water just often enough that the soil never dries out completely",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "light feeding after new shoots form and at the end of summer",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "60-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaf drop after moving: it adjusts to the new light",
+    "Dieback and leaf spots",
+    "Does not tolerate cold or drafts"
+   ],
+   "pests": [
+    "scale",
+    "aphids",
+    "mealybugs",
+    "thrips",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/ficus-benjamina/",
+   "de": {
+    "light": "Am besten hell und indirekt, übersteht auch Schatten; reagiert auf Umstellen mit Blattfall",
+    "water_rule": "Gerade so oft gießen, dass die Erde nie ganz austrocknet",
+    "fertilize": "Leicht düngen, wenn neue Triebe kommen, und noch einmal Ende Sommer",
+    "problems": [
+     "Blattfall nach dem Umstellen: passt sich an das neue Licht an",
+     "Triebsterben und Blattflecken",
+     "Verträgt keine Kälte und keine Zugluft"
+    ]
+   }
+  },
+  {
+   "id": "dieffenbachie",
+   "name_de": "Dieffenbachie",
+   "names_de_alt": [],
+   "name_latin": "Dieffenbachia seguine",
+   "synonyms": [
+    "Dieffenbachia amoena",
+    "Dieffenbachia maculata",
+    "Dieffenbachia picta"
+   ],
+   "cultivars": [
+    "'Camille'",
+    "'Exotica' or 'Arvida'",
+    "'Hilo'",
+    "'Perfection'",
+    "'Rudolph Roehrs'",
+    "'Superba'",
+    "'Tropical Tiki'",
+    "'Tropic Marianne'",
+    "'Tropic Snow'"
+   ],
+   "light": "indirect light; protect from direct sun",
+   "water_rule": "Water thoroughly and let the top 2.5 cm dry completely before watering again",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "90-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: watering too early",
+    "Fungal leaf spot, blight"
+   ],
+   "pests": [
+    "spider mites",
+    "scale",
+    "whiteflies",
+    "fungus gnats",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/",
+   "de": {
+    "light": "Indirektes Licht; vor direkter Sonne schützen",
+    "water_rule": "Durchdringend gießen und erst wieder, wenn die oberen 2,5 cm ganz trocken sind",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu früh nachgegossen",
+     "Pilzbedingte Blattflecken, Blattbrand"
+    ],
+    "note": "Stark giftig (Schweregrad hoch): Saft lähmt Mund und Stimmbänder. Handschuhe tragen, außer Reichweite von Kindern und Tieren. Keine kalte Zugluft."
+   }
+  },
+  {
+   "id": "kroton",
+   "name_de": "Kroton",
+   "names_de_alt": [
+    "Wunderstrauch",
+    "Croton"
+   ],
+   "name_latin": "Codiaeum variegatum",
+   "synonyms": [
+    "Codiaeum variegatum var. pictum"
+   ],
+   "cultivars": [
+    "'Andreanum'",
+    "'Aureo-maculatum'",
+    "'Eleanor Roosevelt'",
+    "'Evening Embers'",
+    "'Franklin Roosevelt'",
+    "'Gold Dust'",
+    "'Majesticum'",
+    "'Petra'",
+    "'Spirale'"
+   ],
+   "light": "bright light with some direct sun for the best colour; loses lower leaves in too much shade",
+   "water_rule": "Water liberally spring to autumn, sparingly in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 14,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "low to medium",
+   "growth_rate": null,
+   "size_indoor_cm": "up to 90",
+   "toxic_to_pets": null,
+   "problems": [
+    "Spider mites",
+    "Loses lower leaves: too much shade"
+   ],
+   "pests": [
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/codiaeum-variegatum/",
+   "de": {
+    "light": "Hell mit etwas direkter Sonne für die schönsten Farben; verliert bei zu viel Schatten untere Blätter",
+    "water_rule": "Von Frühling bis Herbst reichlich, im Winter sparsam gießen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Spinnmilben",
+     "Verliert untere Blätter: zu viel Schatten"
+    ],
+    "size": "drinnen bis 90 cm",
+    "note": "Giftig für Menschen; der Saft reizt Haut und Schleimhäute und färbt Stoffe dauerhaft. Für Haustiere nennt die Quelle keine Angabe."
+   }
+  },
+  {
+   "id": "gebetspflanze",
+   "name_de": "Gebetspflanze",
+   "names_de_alt": [
+    "Maranta",
+    "Pfeilwurz"
+   ],
+   "name_latin": "Maranta leuconeura",
+   "synonyms": [
+    "Maranta kerchoveana",
+    "Maranta leuconeura var. erythroneura",
+    "Maranta leuconeura var. kerchoveana",
+    "Maranta leuconeura var. massangeana"
+   ],
+   "cultivars": [
+    "'Fascinator Tricolor'",
+    "'Lemon' or Lemon Lime Prayer Plant",
+    "'Silver Band'"
+   ],
+   "light": "bright, indirect light; tolerates low to medium light; direct sun bleaches the leaves",
+   "water_rule": "Keep evenly moist during the growing season; let it dry out more in winter",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "15-30",
+   "toxic_to_pets": null,
+   "problems": [
+    "Burnt leaves: fluoride or too much fertilizer",
+    "Faded colour: too little light or nutrients",
+    "Root rot: poorly drained soil"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/maranta-leuconeura/",
+   "de": {
+    "light": "Hell, indirekt; verträgt wenig bis mittleres Licht; direkte Sonne bleicht die Blätter",
+    "water_rule": "In der Wachstumszeit gleichmäßig feucht halten; im Winter mehr abtrocknen lassen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Verbrannte Blätter: Fluorid oder zu viel Dünger",
+     "Verblasste Farbe: zu wenig Licht oder Nährstoffe",
+     "Wurzelfäule: schlecht durchlässige Erde"
+    ],
+    "note": "Verträgt keine trockene Luft, keine Kälte und keine kalte Zugluft. Faltet nachts die Blätter."
+   }
+  },
+  {
+   "id": "flamingoblume",
+   "name_de": "Flamingoblume",
+   "names_de_alt": [
+    "Große Flamingoblume",
+    "Anthurie"
+   ],
+   "name_latin": "Anthurium andraeanum",
+   "synonyms": [
+    "Anthurium andraeanum var. atrosanguineum",
+    "Anthurium venustum"
+   ],
+   "cultivars": [
+    "'Acropolis'",
+    "'Baron'",
+    "'Cheers'",
+    "'Florida'",
+    "'Midori'",
+    "'Rosee Choco'"
+   ],
+   "light": "bright, indirect light; direct sun scorches",
+   "water_rule": "Water when the top 2.5 cm of soil feel dry",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "weekly liquid fertilizer in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60-80 %)",
+   "growth_rate": "slow",
+   "size_indoor_cm": "30-45",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spots: poor air circulation or wet leaves",
+    "Few flowers: too little light or nutrients",
+    "Yellow leaves: overwatering, poor drainage or lack of nutrients"
+   ],
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/",
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Gießen, wenn die oberen 2,5 cm trocken sind",
+    "fertilize": "Wöchentlich Flüssigdünger in der Wachstumszeit",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: wenig Luftbewegung oder nasse Blätter",
+     "Wenig Blüten: zu wenig Licht oder Nährstoffe",
+     "Gelbe Blätter: zu viel Wasser, schlechte Drainage oder Nährstoffmangel"
+    ],
+    "note": "Mag 18–27 °C und 60–80 % Luftfeuchte; keine kalte Zugluft. Alle 2–3 Jahre im Frühling umtopfen."
+   }
+  },
+  {
+   "id": "syngonium",
+   "name_de": "Syngonium",
+   "names_de_alt": [
+    "Purpurtute"
+   ],
+   "name_latin": "Syngonium podophyllum",
+   "synonyms": [
+    "Arum auritum",
+    "Pothos auritus",
+    "Xanthosoma gracile"
+   ],
+   "cultivars": [
+    "'Bold Allusion'",
+    "'Milk Confetti'",
+    "'Painted Arrow'",
+    "'Three Kings'"
+   ],
+   "light": "bright but shady; direct sun burns or bleaches the leaves",
+   "water_rule": "Source gives no watering rule (soil: moist)",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "90-180",
+   "toxic_to_pets": true,
+   "problems": [
+    "Burnt or bleached leaves: direct sun",
+    "Bacterial leaf spots, soft rot"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/",
+   "de": {
+    "light": "Hell, aber schattig; direkte Sonne verbrennt oder bleicht die Blätter",
+    "water_rule": "Die Quelle nennt keine Gießregel; Erde soll feucht sein. Blattwerk nutzt die allgemeine Fingerprobe.",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Verbrannte oder ausgebleichte Blätter: direkte Sonne",
+     "Bakterielle Blattflecken, Weichfäule"
+    ],
+    "note": "Junge Pflanzen sind buschig, ältere ranken. Wer die Pfeilblätter behalten will, schneidet lange Triebe ab."
+   }
+  },
+  {
+   "id": "strahlenaralie",
+   "name_de": "Kleine Strahlenaralie",
+   "names_de_alt": [
+    "Schefflera"
+   ],
+   "name_latin": "Heptapleurum arboricola",
+   "synonyms": [
+    "Schefflera arboricola"
+   ],
+   "cultivars": [
+    "'Compacta'",
+    "'Dazzle'",
+    "'Dwarf'",
+    "'Gold Capella'",
+    "'Trinette'",
+    "'Variegata'"
+   ],
+   "light": "filtered light (e.g. sheer curtain) 3-4 hours a day at a south, west or east window; bright direct light burns indoors",
+   "water_rule": "Let the soil dry out, then soak it thoroughly",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "120-180",
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaf drop: soil too wet or too dry"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/heptapleurum-arboricola/",
+   "de": {
+    "light": "Gefiltertes Licht (z. B. hinter Gardine) 3–4 Stunden am Süd-, West- oder Ostfenster; drinnen verbrennt helles direktes Licht die Blätter",
+    "water_rule": "Erde abtrocknen lassen, dann durchdringend wässern",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattfall: Erde zu nass oder zu trocken"
+    ],
+    "note": "Laut Quelle für Hunde und Katzen ernsthaft giftig (alle Pflanzenteile). Im Topf 120–180 cm hoch."
+   }
+  },
+  {
+   "id": "bergpalme",
+   "name_de": "Mexikanische Bergpalme",
+   "names_de_alt": [
+    "Bergpalme",
+    "Zimmerpalme"
+   ],
+   "name_latin": "Chamaedorea elegans",
+   "synonyms": [
+    "Collinia elegans",
+    "Neanthe bella"
+   ],
+   "cultivars": [
+    "'Variegata'"
+   ],
+   "light": "bright indirect light, tolerates low light; north or east window",
+   "water_rule": "Let the soil dry slightly between waterings; overwatering is a problem",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "periodically in the growing season, none in winter",
+   "temp_min_c": null,
+   "humidity": "low to medium",
+   "growth_rate": "slow",
+   "size_indoor_cm": "up to 150",
+   "toxic_to_pets": false,
+   "problems": [
+    "Overwatering is a problem"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/chamaedorea-elegans/",
+   "de": {
+    "light": "Hell, indirekt, verträgt wenig Licht; am besten Nord- oder Ostfenster",
+    "water_rule": "Zwischen dem Gießen leicht antrocknen lassen; zu viel Wasser ist das Problem",
+    "fertilize": "Gelegentlich in der Wachstumszeit, im Winter nicht",
+    "problems": [
+     "Zu viel Wasser schadet"
+    ],
+    "size": "Stämme drinnen bis 150 cm, meist kleiner",
+    "note": "Gegen Spinnmilben helfen Besprühen und Abwischen mit feuchtem Tuch. Fruchtfleisch kann die Haut reizen."
+   }
+  },
+  {
+   "id": "geldbaum",
+   "name_de": "Geldbaum",
+   "names_de_alt": [
+    "Pfennigbaum",
+    "Jadebaum"
+   ],
+   "name_latin": "Crassula ovata",
+   "synonyms": [
+    "Crassula argentea"
+   ],
+   "cultivars": [
+    "'Botany Bay'",
+    "'Crosby's Compact'",
+    "'Gollum'",
+    "'Gollum Variegata'",
+    "'Hobbit'",
+    "'Hummel's Sunset'",
+    "'Minima'",
+    "'Pink Beauty'",
+    "'Red Coral'",
+    "'Skinny Fingers'"
+   ],
+   "light": "sunny spot indoors with some afternoon shade; bright light is essential",
+   "water_rule": "Water in moderation when the soil is dry; reduce from autumn to late winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "90-180",
+   "toxic_to_pets": true,
+   "problems": [],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/crassula-ovata/",
+   "de": {
+    "light": "Sonniger Platz mit etwas Nachmittagsschatten; helles Licht ist wichtig",
+    "water_rule": "Mäßig gießen, wenn die Erde trocken ist; von Herbst bis Ende Winter weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "note": "Mag durchschnittliche bis kühle Zimmertemperaturen. Probleme und Schädlinge nennt die Quelle nicht."
+   }
+  },
+  {
+   "id": "haworthie",
+   "name_de": "Zebra-Haworthie",
+   "names_de_alt": [
+    "Haworthie"
+   ],
+   "name_latin": "Haworthiopsis attenuata",
+   "synonyms": [
+    "Aloe attenuata",
+    "Haworthia attenuata",
+    "Haworthia pumila subsp. attenuata"
+   ],
+   "cultivars": [
+    "f. caespitosa",
+    "f. Enon",
+    "'Super Clone'"
+   ],
+   "light": "bright indirect light (best colour); somewhat tolerant of low light; direct sun scorches",
+   "water_rule": "Avoid overwatering; let the soil dry out between waterings",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "medium",
+   "growth_rate": "slow",
+   "size_indoor_cm": "10-30",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: too much water",
+    "Leaf spot, fungal disease: wet soil or water on the leaves",
+    "Pattern fades: too little light",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "scale",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/haworthiopsis-attenuata/",
+   "de": {
+    "light": "Hell, indirekt (schönste Zeichnung); verträgt etwas wenig Licht; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Nicht zu viel gießen; zwischendurch abtrocknen lassen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken, Pilzbefall: nasse Erde oder Wasser auf den Blättern",
+     "Zeichnung verblasst: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne"
+    ],
+    "note": "Am wohlsten bei 16–27 °C; nicht unter 10 °C. Kann bis zu 50 Jahre alt werden."
+   }
+  },
+  {
+   "id": "weihnachtskaktus",
+   "name_de": "Weihnachtskaktus",
+   "names_de_alt": [
+    "Schlumbergera"
+   ],
+   "name_latin": "Schlumbergera × buckleyi",
+   "synonyms": [
+    "Epiphyllum × buckleyi"
+   ],
+   "cultivars": [],
+   "light": "bright, indirect light; full sun bleaches the stems",
+   "water_rule": "Spring to summer moist, not too wet nor too dry; water less from mid-September as buds form and again after flowering",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 13,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "15-30",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Bud drop: sudden temperature changes, drafts, dry air or wrong watering",
+    "Bleached stems: full sun",
+    "No flowers: artificial light in the autumn evenings"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/schlumbergera-x-buckleyi/",
+   "de": {
+    "light": "Hell, indirekt; volle Sonne bleicht die Glieder",
+    "water_rule": "Frühling bis Sommer feucht, weder zu nass noch zu trocken; ab Mitte September (Knospen) und nach der Blüte weniger",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Knospen fallen ab: Temperaturwechsel, Zugluft, trockene Luft oder falsches Gießen",
+     "Ausgebleichte Glieder: volle Sonne",
+     "Keine Blüte: abends künstliches Licht im Herbst"
+    ],
+    "note": "Für die Blüte ab Mitte September: tags hell, nachts 13–18 °C und mindestens 13 Stunden ungestörte Dunkelheit. Im Handel heißen sowohl S. × buckleyi als auch S. truncata „Weihnachtskaktus“."
+   }
+  },
+  {
+   "id": "duftender-drachenbaum",
+   "name_de": "Duftender Drachenbaum",
+   "names_de_alt": [
+    "Dracaena fragrans",
+    "Dracaena 'Massangeana'"
+   ],
+   "name_latin": "Dracaena fragrans",
+   "synonyms": [
+    "Dracaena deremensis",
+    "Dracaena massangeana"
+   ],
+   "cultivars": [
+    "'Bausei'",
+    "'Compacta' or Dracaena Janet Craig",
+    "'Dorado'",
+    "'Hawaiian Sunshine'",
+    "'Lemon Lime'",
+    "'Limelight'",
+    "'Massangeana' or 'Mass Cane'",
+    "'Warneckii'",
+    "'White Jewel'"
+   ],
+   "light": "bright to moderate filtered light; direct sun burns; too little light makes leaves narrow",
+   "water_rule": "Keep the soil moist in the growing season, water less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 14,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Brown leaf tips: dry air (heating season)",
+    "Brown leaves: fluoride or salt build-up"
+   ],
+   "pests": [
+    "thrips",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/dracaena-fragrans/",
+   "de": {
+    "light": "Hell bis mittel, gefiltert; direkte Sonne verbrennt; bei zu wenig Licht werden die Blätter schmal",
+    "water_rule": "In der Wachstumszeit feucht halten, im Winter weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Braune Blattspitzen: trockene Luft (Heizperiode)",
+     "Braune Blätter: Fluorid oder Salzablagerungen"
+    ],
+    "note": "Am liebsten 21–27 °C, möglichst nicht unter 10 °C. Fluoridfreies Wasser verwenden und Salze monatlich ausspülen."
+   }
+  },
+  {
+   "id": "nestfarn",
+   "name_de": "Nestfarn",
+   "names_de_alt": [],
+   "name_latin": "Asplenium nidus",
+   "synonyms": [],
+   "cultivars": [
+    "'Antiquum'",
+    "'Campio'",
+    "'Crispy Wave'",
+    "'Osaka'",
+    "'Victoria'"
+   ],
+   "light": "bright light or light shade, e.g. a north window; too much sun yellows it",
+   "water_rule": "Rich, moist, porous soil; does not tolerate dry conditions",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly dilute liquid fertilizer during active growth",
+   "temp_min_c": 16,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "90-150",
+   "toxic_to_pets": null,
+   "problems": [
+    "Yellowing or growth stops: too much sun",
+    "Fragile fronds: handle gently",
+    "Bacterial leaf diseases; sensitive to chemical insecticides",
+    "Keep away from direct heat and drafts"
+   ],
+   "pests": [
+    "slugs",
+    "snails",
+    "scale",
+    "mealybugs",
+    "leaf nematodes"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/asplenium-nidus/",
+   "de": {
+    "light": "Hell oder leichter Schatten, z. B. Nordfenster; zu viel Sonne macht ihn gelb",
+    "water_rule": "Nährstoffreiche, feuchte, lockere Erde; verträgt keine Trockenheit",
+    "fertilize": "Monatlich verdünnter Flüssigdünger in der Wachstumszeit",
+    "problems": [
+     "Vergilbt oder wächst nicht: zu viel Sonne",
+     "Empfindliche Wedel: vorsichtig anfassen",
+     "Bakterielle Blattkrankheiten; empfindlich gegen Insektizide",
+     "Fern von Heizung und Zugluft halten"
+    ],
+    "note": "Ideal 16–21 °C; unter 4 °C stirbt er. Ein Untersetzer mit nassen Kieseln erhöht die Luftfeuchte."
+   }
+  },
+  {
+   "id": "leuchterblume",
+   "name_de": "Leuchterblume",
+   "names_de_alt": [
+    "Herzchenkette",
+    "Ceropegia"
+   ],
+   "name_latin": "Ceropegia woodii",
+   "synonyms": [
+    "Ceropegia linearis subsp. woodii"
+   ],
+   "cultivars": [
+    "f. variegata",
+    "'Heartless'",
+    "'Orange River'",
+    "'Silver Glory'",
+    "'String of Arrows'"
+   ],
+   "light": "bright, indirect light; too much sun scorches; long gaps between leaves mean too little light",
+   "water_rule": "Let the soil dry out completely between waterings; even less in winter (dormant)",
+   "dryness_check": "dry_fully",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": "vine about 90",
+   "toxic_to_pets": null,
+   "problems": [
+    "Root rot and yellow leaves: overwatering",
+    "Wilted leaves: underwatering",
+    "Scorched leaves: too much sun",
+    "Long gaps between leaves: too little light"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/ceropegia-woodii/",
+   "de": {
+    "light": "Hell, indirekt; zu viel Sonne verbrennt die Blätter; große Abstände zwischen den Blättern heißen zu wenig Licht",
+    "water_rule": "Zwischen dem Gießen ganz austrocknen lassen; im Winter (Ruhezeit) noch weniger",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule und gelbe Blätter: zu viel Wasser",
+     "Welke Blätter: zu wenig Wasser",
+     "Verbrannte Blätter: zu viel Sonne",
+     "Große Lücken zwischen den Blättern: zu wenig Licht"
+    ],
+    "size": "Ranken hängen etwa 90 cm herab",
+    "note": "Steht gern eng im Topf; erst umtopfen, wenn nötig."
+   }
+  },
+  {
+   "id": "erbsenpflanze",
+   "name_de": "Erbsenpflanze",
+   "names_de_alt": [
+    "Perlenschnur",
+    "Erbsen am Band"
+   ],
+   "name_latin": "Curio rowleyanus",
+   "synonyms": [
+    "Curio rowleyanus f. marmoratus",
+    "Curio rowleyanus f. rowleyanus",
+    "Kleinia rowleyana",
+    "Senecio rowleyanus"
+   ],
+   "cultivars": [
+    "'Variegata'"
+   ],
+   "light": "bright, indirect light indoors; direct sun scorches",
+   "water_rule": "Tolerates infrequent watering, but never let it dry out completely; overwatering causes root rot",
+   "dryness_check": "top_third",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": null,
+   "growth_rate": null,
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: soggy soil",
+    "Wilting: too much or too little water",
+    "Yellow or grey leaves: pests",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "aphids",
+    "whiteflies",
+    "gnats",
+    "ants",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/",
+   "de": {
+    "light": "Drinnen hell und indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Verträgt seltenes Gießen, darf aber nie ganz austrocknen; zu viel Wasser führt zu Wurzelfäule",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: nasse Erde",
+     "Welke: zu viel oder zu wenig Wasser",
+     "Gelbe oder graue Blätter: Schädlinge",
+     "Verbrannte Blätter: direkte Sonne"
+    ],
+    "note": "Im Sommer 21–27 °C, im Winter am besten kühl bei 10–16 °C. Wird nach einigen Jahren kahl: dann aus Stecklingen neu ziehen."
+   }
+  },
+  {
+   "id": "fittonie",
+   "name_de": "Fittonie",
+   "names_de_alt": [
+    "Silbernetzblatt",
+    "Mosaikpflanze"
+   ],
+   "name_latin": "Fittonia albivenis",
+   "synonyms": [
+    "Adelaster albivenis",
+    "Eranthemum rubronervium",
+    "Fittonia argyroneura",
+    "Fittonia metallica",
+    "Fittonia verschaffeltii",
+    "Fittonia verschaffeltii var. argyroneura"
+   ],
+   "cultivars": [],
+   "light": "bright to medium light; direct sun scorches",
+   "water_rule": "Water about twice a week; when too dry it wilts dramatically but recovers after a drink",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 3,
+    "winter": 5,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "medium",
+   "growth_rate": "slow",
+   "size_indoor_cm": "8-20",
+   "toxic_to_pets": false,
+   "problems": [
+    "Leaves shrivel and drop: dry air, drafts or direct sun",
+    "Root rot, yellow leaves: overwatering",
+    "Leaf spots",
+    "Withered leaves: humidity too high"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites",
+    "slugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/fittonia-albivenis/",
+   "de": {
+    "light": "Hell bis mittel; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Etwa zweimal pro Woche gießen; zu trocken welkt sie stark, erholt sich aber nach dem Gießen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blätter schrumpeln und fallen: trockene Luft, Zugluft oder direkte Sonne",
+     "Wurzelfäule, gelbe Blätter: zu viel Wasser",
+     "Blattflecken",
+     "Welke Blätter: Luftfeuchte zu hoch"
+    ],
+    "note": "Mag durchschnittliche bis kühle Zimmertemperatur. Flache Wurzeln, kleiner Topf reicht."
+   }
+  },
+  {
+   "id": "usambaraveilchen",
+   "name_de": "Usambaraveilchen",
+   "names_de_alt": [
+    "Saintpaulia"
+   ],
+   "name_latin": "Streptocarpus ionanthus",
+   "synonyms": [
+    "Saintpaulia ionantha",
+    "Saintpaulia tongwensis"
+   ],
+   "cultivars": [
+    "'Amethyst'",
+    "'Champagne Pink'",
+    "'Diamond Tiffany'",
+    "'Everlove'",
+    "'First Kiss Blush'",
+    "'Harlequin'",
+    "'Little Intermezzo'",
+    "'Little Maya'",
+    "'Little Ruby'",
+    "'Lyon's Lavender Magic'",
+    "'Nightfall'",
+    "'Persian Prince'"
+   ],
+   "light": "bright, filtered light",
+   "water_rule": "Moist soil; water from below, keep the leaves dry, let the surface dry before watering again",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "15-23",
+   "toxic_to_pets": false,
+   "problems": [
+    "Overwatering: the number one issue",
+    "Crown and root rot, botrytis blight",
+    "Spots or rings on leaves: water on the leaves",
+    "Stunted: nights below 16 °C"
+   ],
+   "pests": [
+    "vine weevils",
+    "thrips",
+    "mealybugs",
+    "cyclamen mites",
+    "glasshouse leafhoppers"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/streptocarpus-ionanthus/",
+   "de": {
+    "light": "Hell, gefiltert",
+    "water_rule": "Feuchte Erde; von unten gießen, Blätter trocken halten, Oberfläche vor dem nächsten Gießen antrocknen lassen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Zu viel Wasser: Problem Nummer eins",
+     "Kronen- und Wurzelfäule, Grauschimmel",
+     "Flecken oder Ringe auf den Blättern: Wasser auf den Blättern",
+     "Kümmert: Nächte unter 16 °C"
+    ],
+    "note": "Am besten 16–27 °C, gleichmäßig. Kein sehr kaltes Wasser, keine trockene Luft. Braucht nährstoffreiche Erde, um immer wieder zu blühen."
+   }
+  },
+  {
+   "id": "flammendes-kaethchen",
+   "name_de": "Flammendes Käthchen",
+   "names_de_alt": [
+    "Kalanchoe"
+   ],
+   "name_latin": "Kalanchoe blossfeldiana",
+   "synonyms": [
+    "Kalanchoe coccinea",
+    "Kalanchoe coccinea var. blossfeldiana",
+    "Kalanchoe globulifera var. coccinea"
+   ],
+   "cultivars": [
+    "'Flaming Katy'",
+    "Kalanchoe blossfeldiana f. variegata",
+    "'Kerinci'",
+    "'Lanin'",
+    "'Queen Jodie'",
+    "'Queen Lindsay'",
+    "'Simone'"
+   ],
+   "light": "bright indirect light or partial shade; afternoon shade; 6-8 hours bright light daily for flowers",
+   "water_rule": "Drought tolerant: let the soil dry out between waterings, then water deeply",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "15-45",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root or stem rot: overwatering",
+    "Powdery mildew: poor air circulation",
+    "No flowers: missing autumn darkness period"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/kalanchoe-blossfeldiana/",
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten, nachmittags Schatten; für Blüten täglich 6–8 Stunden helles Licht",
+    "water_rule": "Verträgt Trockenheit: zwischendurch abtrocknen lassen, dann durchdringend gießen",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzel- oder Stängelfäule: zu viel Wasser",
+     "Mehltau: wenig Luftbewegung",
+     "Keine Blüte: Dunkelphase im Herbst fehlt"
+    ],
+    "note": "Für neue Blüten im Herbst und Winter mindestens 6 Wochen lang täglich 14 Stunden völlige Dunkelheit. Nachts um 16 °C, tags um 21 °C."
+   }
+  },
+  {
+   "id": "glueckskastanie",
+   "name_de": "Glückskastanie",
+   "names_de_alt": [
+    "Pachira"
+   ],
+   "name_latin": "Pachira aquatica",
+   "synonyms": [
+    "Bombax aquaticum",
+    "Bombax glabrum",
+    "Bombax macrocarpum"
+   ],
+   "cultivars": [],
+   "light": "indirect light or a mix of sun and shade; direct sun scorches",
+   "water_rule": "Moist, well-drained potting mix; standing water is not tolerated",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "180-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: standing water",
+    "Leaf drop: soil too dry",
+    "Yellow leaves: humidity too low or lack of nutrients",
+    "Anthracnose, powdery mildew"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "fungus gnats"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/pachira-aquatica/",
+   "de": {
+    "light": "Indirektes Licht oder ein Mix aus Sonne und Schatten; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde; Staunässe verträgt sie nicht",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: Staunässe",
+     "Blattfall: Erde zu trocken",
+     "Gelbe Blätter: zu trockene Luft oder Nährstoffmangel",
+     "Brennfleckenkrankheit, Mehltau"
+    ],
+    "note": "Mag 18–24 °C und feuchte Luft. Laut Quelle ein Problem für Katzen; die Samen gelten als möglicherweise giftig."
+   }
+  },
+  {
+   "id": "gefleckte-efeutute",
+   "name_de": "Gefleckte Efeutute",
+   "names_de_alt": [
+    "Scindapsus",
+    "Satin-Pothos"
+   ],
+   "name_latin": "Scindapsus pictus",
+   "synonyms": [
+    "Pothos argyraeus",
+    "Scindapsus argyraeus",
+    "Scindapsus pictus var. argyraeus"
+   ],
+   "cultivars": [
+    "'Argyraeus'",
+    "'Exotica'",
+    "Shimmering Falls™ Silver Splash Satin Pothos",
+    "'Silvery Ann' or 'Silvery Anne'"
+   ],
+   "light": "bright, indirect light; no direct sun",
+   "water_rule": "Moist, well-drained potting soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "45-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: poorly drained or wet soil",
+    "Yellow leaves: overwatering",
+    "Curling leaves: underwatering",
+    "Fungal leaf spot, botrytis"
+   ],
+   "pests": [
+    "scale",
+    "mites",
+    "mealybugs",
+    "thrips"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/scindapsus-pictus/",
+   "de": {
+    "light": "Hell, indirekt; keine direkte Sonne",
+    "water_rule": "Feuchte, gut durchlässige Erde",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: schlecht durchlässige oder nasse Erde",
+     "Gelbe Blätter: zu viel Wasser",
+     "Eingerollte Blätter: zu wenig Wasser",
+     "Pilzbedingte Blattflecken, Grauschimmel"
+    ],
+    "note": "Am besten 18–29 °C; kühle Luft verträgt sie nicht. Rankt hängend oder an einem Stab."
+   }
+  },
+  {
+   "id": "weihnachtsstern",
+   "name_de": "Weihnachtsstern",
+   "names_de_alt": [
+    "Poinsettie",
+    "Adventsstern"
+   ],
+   "name_latin": "Euphorbia pulcherrima",
+   "synonyms": [
+    "Euphorbia coccinea",
+    "Poinsettia pulcherrima"
+   ],
+   "cultivars": [
+    "'Alaska'",
+    "'Biancaneve White'",
+    "'Christmas Mouse'",
+    "'Enduring Marble'",
+    "'Grande Italia'",
+    "'Kayla Red'",
+    "'Pink Champagne'",
+    "'Sky Star'",
+    "'Tapestry'"
+   ],
+   "light": "part shade",
+   "water_rule": "Water when the soil surface feels dry, but do not overwater",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 7,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": null,
+   "growth_rate": null,
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root and stem rot: overwatering",
+    "Brittle stems: handle with care"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale",
+    "whiteflies"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/euphorbia-pulcherrima/",
+   "de": {
+    "light": "Halbschatten",
+    "water_rule": "Gießen, wenn die Oberfläche trocken ist, aber nicht zu viel",
+    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzel- und Stängelfäule: zu viel Wasser",
+     "Brüchige Triebe: vorsichtig behandeln"
+    ],
+    "note": "Am besten 18–21 °C, weg von Heizung, Kamin und kalter Zugluft. Milchsaft kann bei Latexallergie Reaktionen auslösen. Für eine neue Färbung ab Ende September täglich 16 Stunden Dunkelheit und 8 Stunden helles Licht."
+   }
+  },
+  {
+   "id": "alpenveilchen",
+   "name_de": "Zimmer-Alpenveilchen",
+   "names_de_alt": [
+    "Alpenveilchen",
+    "Cyclamen"
+   ],
+   "name_latin": "Cyclamen persicum",
+   "synonyms": [
+    "Cyclamen latifolium",
+    "Cyclaminus persica"
+   ],
+   "cultivars": [
+    "'Blanc Pur'",
+    "C. persicum var. autumale",
+    "C. persicum var. persicum",
+    "C. persicum var. persicum f. albidum or 'Album'",
+    "C. persicum var. persicum f. persicum",
+    "C. persicum var. persicum f. puniceum",
+    "C. persicum var. persicum f. roseum",
+    "Cyclamen persicum var. persicum 'Ashwood Silver Leaf'",
+    "Cyclamen persicum var. persicum 'Silver Leaf'",
+    "Cyclamen persicum var. persicum 'Tilebarn Karpathos'",
+    "'Persian Delight'",
+    "'Turkish Delights'"
+   ],
+   "light": "bright, indirect light; low light makes weak plants with small flowers",
+   "water_rule": "Only water when the soil feels dry; water at the pot edge or from below, never onto the crown; much less when dormant in summer",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 5,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "source gives no fertilizer advice",
+   "temp_min_c": null,
+   "humidity": "medium",
+   "growth_rate": null,
+   "size_indoor_cm": "15-23",
+   "toxic_to_pets": true,
+   "problems": [
+    "Tuber rot: water on the crown",
+    "Leaves yellow and drop in summer: normal dormancy",
+    "Weak plant, small flowers, pale leaves: too little light"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/cyclamen-persicum/",
+   "de": {
+    "light": "Hell, indirekt; bei wenig Licht wird sie schwach, blüht klein und blass",
+    "water_rule": "Nur gießen, wenn sich die Erde trocken anfühlt; am Topfrand oder von unten, nie auf die Knolle; in der Sommerruhe viel weniger",
+    "fertilize": "Die Quelle gibt keine Düngeempfehlung",
+    "problems": [
+     "Knollenfäule: Wasser auf die Knolle",
+     "Blätter vergilben und fallen im Sommer: normale Ruhezeit",
+     "Schwache Pflanze, kleine Blüten, blasse Blätter: zu wenig Licht"
+    ],
+    "note": "Blüht von Winter bis Frühling und ruht im Sommer, also umgekehrt zu den meisten Zimmerpflanzen: im Sommer weniger gießen, ab Herbst wieder normal. Mag es kühl (um 18 °C). Die Knolle ist giftig."
+   }
+  }
+ ]
+}
