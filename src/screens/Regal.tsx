@@ -10,12 +10,12 @@ import { allRooms } from '../db/repo'
 import { getSpecies } from '../data/species'
 import WaterBar from '../components/WaterBar'
 import { statusOf } from '../db/watering'
-import { todayIso } from '../lib/dates'
+import { useToday } from '../lib/useToday'
 import Latin from '../components/Latin'
 
 function PlantCard({ plant }: { plant: Plant }) {
   const s = getSpecies(plant.speciesId)
-  const today = todayIso()
+  const today = useToday()
   const status = statusOf(plant, today)
   return (
     <Link to={`/pflanze/${plant.id}`} className="plant-card">

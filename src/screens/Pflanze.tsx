@@ -15,7 +15,8 @@ import { deletePlant } from '../db/repo'
 import { markWatered, statusOf, undo } from '../db/watering'
 import { getSpecies } from '../data/species'
 import { sinceText } from '../lib/format'
-import { dueHeading, todayIso } from '../lib/dates'
+import { dueHeading } from '../lib/dates'
+import { useToday } from '../lib/useToday'
 import { intervalFormula, seasonOutlook } from '../lib/explain'
 import { usePhotoUrl } from '../lib/usePhotoUrl'
 import Latin from '../components/Latin'
@@ -26,7 +27,7 @@ export default function Pflanze() {
   const navigate = useNavigate()
   const toast = useToast()
   const [confirmDelete, setConfirmDelete] = useState(false)
-  const today = todayIso()
+  const today = useToday()
 
   const data = useLiveQuery(async () => {
     const plant = await db.plants.get(id)

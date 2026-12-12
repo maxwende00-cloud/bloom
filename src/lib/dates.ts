@@ -55,3 +55,8 @@ export function relativeDay(iso: string, today = todayIso()): string {
   if (n < 7) return weekday.format(parseIso(iso))
   return shortDate.format(parseIso(iso))
 }
+
+/** "Sonntag, 13. Dezember" for the Heute header. */
+export function formatToday(iso: string): string {
+  return parseIso(iso).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })
+}

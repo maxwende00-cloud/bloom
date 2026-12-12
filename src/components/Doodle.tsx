@@ -3,21 +3,42 @@
  * so they look drawn rather than constructed. Same props as Lucide icons, so they can be
  * swapped in anywhere. 24×24 grid, round caps, currentColor.
  */
-import { useId, type SVGProps } from 'react'
+import type { SVGProps } from 'react'
 
 export type DoodleProps = Omit<SVGProps<SVGSVGElement>, 'children'> & { size?: number; strokeWidth?: number }
 export type DoodleIcon = (props: DoodleProps) => React.JSX.Element
 
-/** Seed per icon so each one wobbles a little differently. */
-let seedCounter = 3
+/**
+ * The hand-drawn wobble is an SVG turbulence filter. Instead of one filter per icon, a handful
+ * of shared filters is rendered once (<DoodleFilters /> in App): four "handwriting" variants so
+ * neighbouring icons wobble differently, each in a light version for small icons (one noise
+ * octave, less displacement: cheaper to draw and crisper) and a full one for larger icons.
+ */
+const VARIANTS = [10, 17, 24, 31]
+
+export function DoodleFilters() {
+  return (
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: 'absolute' }}>
+      {VARIANTS.map((seed, i) => [
+        <filter key={`s${i}`} id={`doodle-s${i}`} x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.055" numOctaves="1" seed={seed} result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.8" xChannelSelector="R" yChannelSelector="G" />
+        </filter>,
+        <filter key={`l${i}`} id={`doodle-l${i}`} x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.055" numOctaves="2" seed={seed} result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G" />
+        </filter>,
+      ])}
+    </svg>
+  )
+}
+
+let iconCounter = 0
 
 function make(paths: string[], name: string, filled: string[] = []): DoodleIcon {
-  const seed = (seedCounter += 7)
+  const variant = iconCounter++ % VARIANTS.length
   const Icon = ({ size = 24, strokeWidth = 1.8, ...rest }: DoodleProps) => {
-    // A light turbulence displacement makes straight vector lines look inked by hand.
-    // Small icons get less of it so they stay crisp.
-    const id = `rough-${useId().replace(/:/g, '')}`
-    const amount = size < 18 ? 0.8 : 1.5
+    const filter = `url(#doodle-${size < 18 ? 's' : 'l'}${variant})`
     return (
       <svg
         width={size}
@@ -32,11 +53,7 @@ function make(paths: string[], name: string, filled: string[] = []): DoodleIcon 
         overflow="visible"
         {...rest}
       >
-        <filter id={id} x="-10%" y="-10%" width="120%" height="120%">
-          <feTurbulence type="fractalNoise" baseFrequency="0.055" numOctaves="2" seed={seed} result="noise" />
-          <feDisplacementMap in="SourceGraphic" in2="noise" scale={amount} xChannelSelector="R" yChannelSelector="G" />
-        </filter>
-        <g filter={`url(#${id})`}>
+        <g filter={filter}>
           {paths.map((d) => <path key={d} d={d} />)}
           {filled.map((d) => <path key={d} d={d} fill="currentColor" stroke="none" />)}
         </g>
@@ -131,11 +148,6 @@ export const DoodleBook = make([
 
 export const DoodlePlus = make(['M12 5.2c.1 4.6.1 9.1-.1 13.6', 'M5.3 12.1c4.5-.2 9-.2 13.5.1'], 'Plus')
 
-export const DoodleBox = make([
-  'M4.3 8.2c5.1-.3 10.3-.3 15.4.1l-.6 11c-.1.7-.6 1.2-1.3 1.2H6.2c-.7 0-1.2-.5-1.3-1.2L4.3 8.2z',
-  'M3.6 4.6c5.6-.3 11.2-.3 16.8.1l-.1 3.4c-5.5.2-11.1.2-16.6 0z',
-  'M9.6 12.4c1.6-.1 3.2-.1 4.8.1',
-], 'Box')
 
 /** Five-petal flower: the Bloom logo. */
 export const DoodleFlower = make([

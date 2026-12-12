@@ -35,6 +35,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   margin: 0 auto;
   display: flex;
   flex-direction: column;
+  position: relative; z-index: 1;
 }
 .app-main {
   flex: 1;
@@ -93,9 +94,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   display: flex; flex-direction: column; align-items: center; gap: 3px;
   font-size: 11px; font-weight: 500; color: var(--moos-2);
 }
-.bottom-nav__pill { display: flex; padding: 4px 16px; border-radius: var(--radius-pill); transition: background-color 0.2s; }
 .bottom-nav__item.active { color: var(--moos); font-weight: 600; }
-.bottom-nav__item.active .bottom-nav__pill { background: var(--salbei-hell); }
 .bottom-nav__item:focus-visible { outline: 2px solid var(--senf); outline-offset: 2px; border-radius: 12px; }
 
 /* ---------- Shared bits ---------- */
@@ -110,7 +109,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 
 .top-bar { margin: -12px 0 -6px; }
 .icon-button {
-  width: 44px; height: 44px; border-radius: 22px; border: 0;
+  width: 46px; height: 44px; border-radius: var(--pebble-2); border: 0;
   background: var(--karte); color: var(--moos);
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
 }
@@ -121,6 +120,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   border: 0;
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   border-radius: var(--radius-pill); padding: 11px 18px; font-size: 13px; font-weight: 600; cursor: pointer;
+  text-decoration: none;
 }
 .button--outline { border: 1.5px solid var(--moos); color: var(--moos); background: transparent; }
 .empty-state .button { margin-top: 8px; }
@@ -173,6 +173,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   background: var(--salbei-hell); color: var(--moos);
   border-radius: 0 0 140px 140px;
   display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
 }
 .hero__back { position: absolute; left: 16px; top: calc(20px + env(safe-area-inset-top)); }
 .species-detail__name { font-size: 32px; line-height: 1.1; }
@@ -220,19 +221,18 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .menu { display: flex; flex-direction: column; background: var(--karte); border-radius: var(--radius-card); overflow: hidden; }
 .menu__item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
 .menu__item + .menu__item { border-top: 1px solid var(--linie); }
-.menu__icon { width: 40px; height: 40px; border-radius: 20px; background: var(--salbei-hell); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.menu__icon { width: 44px; height: 42px; border-radius: var(--pebble-1); background: var(--wasser-hell); color: var(--wasser-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .menu__text { flex: 1; display: flex; flex-direction: column; }
 .menu__title { font-weight: 600; }
 .menu__sub { font-size: 13px; color: var(--moos-2); }
 
 /* ---------- Buttons (more variants) ---------- */
-.button { text-decoration: none; }
 .button:disabled { opacity: 0.45; cursor: default; }
 .button--primary { background: var(--senf); color: var(--tinte); } /* apricot always with dark ink */
 .button--ghost { background: transparent; color: var(--moos-2); }
 .button--danger { background: var(--rost); color: var(--creme); }
 .fab {
-  width: 44px; height: 44px; border-radius: 22px; flex-shrink: 0;
+  width: 48px; height: 46px; border-radius: var(--pebble-4); flex-shrink: 0; transform: rotate(4deg);
   background: var(--moos); color: var(--papier);
   display: flex; align-items: center; justify-content: center;
 }
@@ -263,10 +263,9 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .latin-name--sm { font-size: 12px; }
 
 /* ---------- Plant detail (photo hero) ---------- */
-.hero { overflow: hidden; }
 .hero--photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero--photo { height: 300px; }
-.hero__edit { position: absolute; right: 16px; top: calc(20px + env(safe-area-inset-top)); }
+.hero__edit { border-radius: var(--pebble-3); position: absolute; right: 16px; top: calc(20px + env(safe-area-inset-top)); }
 .hero__back, .hero__edit { z-index: 1; }
 .danger-zone { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: 13px; color: var(--moos-2); padding: 8px 0; }
 .danger-zone__buttons { display: flex; gap: 8px; }
@@ -383,7 +382,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .timeline__dot { width: 12px; height: 12px; border-radius: 6px; background: var(--salbei); margin-top: 3px; flex-shrink: 0; }
 .timeline__item--watered .timeline__dot { background: var(--wasser); }
 .timeline__item--still_moist .timeline__dot { background: var(--frost); }
-.timeline__meta { font-size: 11px; font-weight: 600; color: var(--moos-2); }
+.timeline__meta { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; color: var(--moos-2); }
 .timeline__text { font-size: 13px; }
 
 /* ---------- Toast ---------- */
@@ -445,7 +444,6 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; }
 .timeline__body { flex: 1; min-width: 0; }
 .timeline__head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.timeline__meta { display: inline-flex; align-items: center; gap: 5px; }
 .timeline__delete { border: 0; background: transparent; color: var(--moos-2); padding: 4px; border-radius: 8px; cursor: pointer; opacity: 0.7; }
 .timeline__delete:hover, .timeline__delete:focus-visible { opacity: 1; background: var(--papier); }
 .timeline__confirm { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 13px; }
@@ -485,13 +483,9 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .restore-panel p { margin: 0; }
 
 /* ---------- Pebbles + hand-drawn icons ---------- */
-.pebble { border-radius: var(--pebble-1); }
-.pebble--2 { border-radius: var(--pebble-2); }
-.pebble--3 { border-radius: var(--pebble-3); }
-.pebble--4 { border-radius: var(--pebble-4); }
 
 /* Bottom nav: every tab sits on a pebble; the active one is filled with its colour. */
-.bottom-nav__pill { width: 52px; height: 40px; padding: 0; align-items: center; justify-content: center; background: color-mix(in srgb, var(--linie) 75%, var(--karte)); color: var(--moos-2); transition: background-color 0.2s, color 0.2s, transform 0.2s; }
+.bottom-nav__pill { display: flex; width: 52px; height: 40px; padding: 0; align-items: center; justify-content: center; background: color-mix(in srgb, var(--linie) 75%, var(--karte)); color: var(--moos-2); transition: background-color 0.2s, color 0.2s, transform 0.2s; }
 .bottom-nav__item:nth-child(odd):not(.active) .bottom-nav__pill { transform: rotate(2deg); }
 .bottom-nav__item:nth-child(even):not(.active) .bottom-nav__pill { transform: rotate(-2deg); }
 .bottom-nav__item:nth-child(1) .bottom-nav__pill { border-radius: var(--pebble-1); }
@@ -504,11 +498,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .bottom-nav__item--wuensche.active .bottom-nav__pill { background: var(--koralle); color: var(--creme); }
 .bottom-nav__item--profil.active .bottom-nav__pill { background: var(--wasser); color: var(--tinte); }
 
-.icon-button { border-radius: var(--pebble-2); width: 46px; height: 44px; }
-.hero__edit { border-radius: var(--pebble-3); }
-.fab { border-radius: var(--pebble-4); width: 48px; height: 46px; transform: rotate(4deg); }
 .fab:active, .icon-button:active { transform: scale(0.94) rotate(-2deg); }
-.menu__icon { border-radius: var(--pebble-1); width: 44px; height: 42px; background: var(--wasser-hell); color: var(--wasser-text); }
 :root[data-theme="dark"] .menu__icon { color: var(--frost); }
 
 .logo-pebble { width: 40px; height: 38px; border-radius: var(--pebble-3); background: var(--oliv); display: flex; align-items: center; justify-content: center; transform: rotate(-5deg); flex-shrink: 0; }
@@ -596,4 +586,4 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   opacity: 0.85;
 }
 :root[data-theme="dark"] .backdrop-buddy { opacity: 0.55; }
-.app { position: relative; z-index: 1; }
+.error-detail { font-family: ui-monospace, monospace; font-size: 11px; margin: 4px 0 0; word-break: break-word; }

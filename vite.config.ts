@@ -1,12 +1,34 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import type { Plugin } from 'vite'
+
+/**
+ * Build only: drop the English source wording from data/plants.json (light, water_rule, problems)
+ * and the check notes. The app shows the German "de" texts; the English stays in the repo for
+ * checking against the sources (and for the tests, which run without this plugin).
+ */
+function slimPlantData(): Plugin {
+  return {
+    name: 'slim-plant-data',
+    apply: 'build',
+    enforce: 'pre', // runs on the raw JSON, before Vite turns it into a module
+    transform(code, id) {
+      if (!id.replace(/\\/g, '/').endsWith('/data/plants.json')) return null
+      const data = JSON.parse(code) as { plants: Record<string, unknown>[]; [k: string]: unknown }
+      const { verified: _v, dryness_check_levels: _d, ...rest } = data
+      const plants = data.plants.map(({ light: _l, water_rule: _w, problems: _p, ...keep }) => keep)
+      return { code: JSON.stringify({ ...rest, plants }), map: null }
+    },
+  }
+}
 
 export default defineConfig({
   // Relative paths, so the built app works from any folder or sub-path (e.g. GitHub Pages).
   base: './',
   plugins: [
     react(),
+    slimPlantData(),
     VitePWA({
       // Ask before switching to a new version, so nothing reloads in the middle of logging a watering.
       registerType: 'prompt',

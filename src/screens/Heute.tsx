@@ -14,8 +14,8 @@ import { fertStatusOf } from '../db/fertilizing'
 import type { FertStatus } from '../lib/fertilizing'
 import { getSpecies, type Species } from '../data/species'
 import { dueReason } from '../lib/explain'
-import { parseIso, relativeDay, todayIso } from '../lib/dates'
-import { formatToday } from '../lib/season'
+import { formatToday, relativeDay } from '../lib/dates'
+import { useToday } from '../lib/useToday'
 import { seasonPhase, type SeasonPhase, type WaterStatus } from '../lib/watering'
 import { num } from '../lib/format'
 import Latin from '../components/Latin'
@@ -51,7 +51,7 @@ function DueCard({ item, today }: { item: Item; today: string }) {
         <PlantImage photo={plant.photo} className="due-card__image" />
         <div className="due-card__text">
           <div className="plant-name">{plant.nickname}</div>
-          <div className="latin-name"><Latin name={species.nameLatin} />{room ? ` · ${room.name}` : ''}</div>
+          <div className="latin-name"><Latin name={species.nameLatin} />{room && <span className="latin-up"> · {room.name}</span>}</div>
           <div className={`due-card__reason${status.daysUntil < 0 ? ' due-card__reason--late' : ''}`}>{dueReason(status, species, plant.lastWateredOn ?? today)}</div>
         </div>
       </Link>
@@ -83,7 +83,7 @@ function WaterRoomButton({ items, roomName }: { items: Item[]; roomName: string 
 }
 
 export default function Heute() {
-  const today = todayIso()
+  const today = useToday()
   const data = useLiveQuery(async () => {
     const [plants, rooms, todays] = await Promise.all([
       db.plants.toArray(),
@@ -97,7 +97,7 @@ export default function Heute() {
   const winterish = phase === 'winter' || phase === 'to-winter'
   const header = (
     <ScreenHeader
-      kicker={formatToday(parseIso(today))}
+      kicker={formatToday(today)}
       title="Heute"
       aside={
         <span className={`season-chip ${winterish ? 'season-chip--winter' : 'season-chip--summer'}`}>
@@ -208,7 +208,7 @@ export default function Heute() {
                 <PlantImage photo={plant.photo} className="due-card__image" />
                 <div className="due-card__text">
                   <div className="plant-name">{plant.nickname}</div>
-                  <div className="latin-name"><Latin name={species.nameLatin} />{room ? ` · ${room.name}` : ''}</div>
+                  <div className="latin-name"><Latin name={species.nameLatin} />{room && <span className="latin-up"> · {room.name}</span>}</div>
                   <div className="due-card__reason due-card__reason--sun">{species.fertPlan && 'source' in species.fertPlan ? species.fertPlan.source : ''}</div>
                 </div>
               </Link>

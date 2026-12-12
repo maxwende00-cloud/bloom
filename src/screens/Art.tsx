@@ -60,7 +60,7 @@ export default function Art() {
         {s.namesDeAlt.length > 0 && <div className="also-called">Auch: {s.namesDeAlt.join(', ')}</div>}
         {s.synonyms.length > 0 && <div className="also-called">Früher: <span className="latin-name">{s.synonyms.slice(0, 3).map((n, i) => <span key={n}>{i > 0 && ', '}<Latin name={n} /></span>)}</span></div>}
         {s.cultivarOf && (
-          <div className="also-called">Sorte von <Link to={`/lexikon/${s.cultivarOf}`} className="link">Monstera deliciosa</Link></div>
+          <div className="also-called">Sorte von <Link to={`/lexikon/${s.cultivarOf}`} className="link"><Latin name={getSpecies(s.cultivarOf)?.nameLatin ?? ''} /></Link></div>
         )}
       </header>
 

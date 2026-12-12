@@ -112,7 +112,6 @@ export function getSpecies(id: string): Species | undefined {
 
 export const generalRules = deDict.general_rules
 export const generalSource = raw.sources.general
-export const pestNames = deDict.pests
 
 /** Lower-case, umlauts folded, so "glucksfeder" finds "Glücksfeder". */
 export function normalize(s: string): string {
