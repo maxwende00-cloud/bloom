@@ -68,13 +68,14 @@ export interface Wish {
   createdAt: number
 }
 
-class BlattwerkDB extends Dexie {
+class BloomDB extends Dexie {
   rooms!: EntityTable<Room, 'id'>
   plants!: EntityTable<Plant, 'id'>
   diary!: EntityTable<DiaryEntry, 'id'>
   wishlist!: EntityTable<Wish, 'id'>
 
   constructor() {
+    // Database name from the time the app was called Blattwerk. Never rename: installed apps would lose their data.
     super('blattwerk')
     // Only indexed fields are listed; other fields are stored as-is.
     this.version(1).stores({
@@ -90,7 +91,7 @@ class BlattwerkDB extends Dexie {
   }
 }
 
-export const db = new BlattwerkDB()
+export const db = new BloomDB()
 
 export const potMaterialLabel: Record<PotMaterial, string> = {
   terracotta: 'Terrakotta',

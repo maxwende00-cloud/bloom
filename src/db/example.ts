@@ -37,7 +37,7 @@ export async function ensureExamplePlant(): Promise<void> {
     id: uid(), plantId: plant.id, day: addDays(today, -daysAgo), at: t - daysAgo * 86_400_000 + n, type, text,
   })
   const diary: DiaryEntry[] = [
-    entry(380, 'note', 'Beispielpflanze: So sieht ein Tagebuch aus. Gießen und Düngen trägt Blattwerk selbst ein; Fotos, neue Blätter und Notizen kannst du ergänzen.'),
+    entry(380, 'note', 'Beispielpflanze: So sieht ein Tagebuch aus. Gießen und Düngen trägt Bloom selbst ein; Fotos, neue Blätter und Notizen kannst du ergänzen.'),
     entry(42, 'watered'),
     entry(28, 'watered'),
     entry(20, 'new_leaf', 'Neues Blatt mit cremeweißen Sprenkeln'),

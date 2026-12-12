@@ -7,6 +7,7 @@ import type { DiaryEntry, Plant, Room, Wish } from '../db/db'
 import type { ThemePref } from './theme'
 import type { Pets } from './settings'
 
+// Internal id from the time the app was called Blattwerk; kept so existing backups still load.
 export const BACKUP_APP = 'blattwerk'
 export const BACKUP_FORMAT = 1
 
@@ -82,7 +83,7 @@ export async function toBackupFile(data: BackupData, settings: BackupSettings, n
 
 export function backupFileName(now = new Date()): string {
   const d = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
-  return `blattwerk-backup-${d}.json`
+  return `bloom-backup-${d}.json`
 }
 
 // ---------- Import ----------
@@ -104,9 +105,9 @@ export function parseBackup(text: string): { data: BackupData; settings: BackupS
   } catch {
     throw new BackupError('Die Datei ist keine gültige JSON-Datei.')
   }
-  if (!isObj(json) || json.app !== BACKUP_APP) throw new BackupError('Das ist keine Blattwerk-Sicherung.')
+  if (!isObj(json) || json.app !== BACKUP_APP) throw new BackupError('Das ist keine Bloom-Sicherung.')
   if (!isNum(json.format) || json.format > BACKUP_FORMAT) {
-    throw new BackupError('Diese Sicherung stammt aus einer neueren Blattwerk-Version. Bitte aktualisiere die App.')
+    throw new BackupError('Diese Sicherung stammt aus einer neueren Bloom-Version. Bitte aktualisiere die App.')
   }
   const d = json.data
   check(isObj(d) && Array.isArray(d.rooms) && Array.isArray(d.plants) && Array.isArray(d.diary), 'Daten')

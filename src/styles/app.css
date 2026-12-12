@@ -5,6 +5,8 @@
   /* Shantell Sans (Arrow Type): marker-style hand lettering for the app name, screen titles and plant names. */
   --font-brand: "Shantell Sans Variable", "Shantell Sans", "Fraunces Variable", system-ui, sans-serif;
   --font-ui: "Inter Variable", "Inter", system-ui, sans-serif;
+  /* Schoolbell (Font Diner): the hand-written "Bloom" wordmark. */
+  --font-wordmark: "Schoolbell", "Shantell Sans Variable", cursive;
   --nav-height: 72px;
   color-scheme: light;
 }
@@ -404,7 +406,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 /* ---------- App bar ---------- */
 .app-bar { position: relative; display: flex; align-items: center; gap: 12px; margin: -12px 0 6px; }
 .app-bar__brand { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-.app-bar__name { font-family: var(--font-brand); font-weight: 650; font-size: 22px; line-height: 1; }
+.app-bar__name { font-family: var(--font-wordmark); font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: 0.5px; }
 .logo { display: block; flex-shrink: 0; }
 .app-bar__search { flex: 1; min-width: 0; }
 .app-bar__search .search { padding: 0 12px; gap: 8px; }
@@ -509,7 +511,8 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .menu__icon { border-radius: var(--pebble-1); width: 44px; height: 42px; background: var(--wasser-hell); color: var(--wasser-text); }
 :root[data-theme="dark"] .menu__icon { color: var(--frost); }
 
-.logo-pebble { width: 38px; height: 36px; border-radius: var(--pebble-3); background: var(--salbei); color: var(--tinte); display: flex; align-items: center; justify-content: center; transform: rotate(-5deg); flex-shrink: 0; }
+.logo-pebble { width: 40px; height: 38px; border-radius: var(--pebble-3); background: var(--oliv); display: flex; align-items: center; justify-content: center; transform: rotate(-5deg); flex-shrink: 0; }
+.logo-pebble__disc { width: 31px; height: 30px; border-radius: var(--pebble-1); background: var(--creme); color: var(--oliv); display: flex; align-items: center; justify-content: center; }
 
 .type-tile__icon { width: 40px; height: 38px; display: flex; align-items: center; justify-content: center; background: var(--papier); }
 .type-tile:nth-child(1) .type-tile__icon { border-radius: var(--pebble-1); }
@@ -582,3 +585,14 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .install-state svg { color: var(--salbei); }
 .install-steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
 .install-steps__icon { display: inline-flex; vertical-align: -2px; color: var(--wasser-text); }
+
+/* ---------- Backdrop leaf ---------- */
+.backdrop-leaf {
+  position: fixed; z-index: 0; pointer-events: none;
+  width: min(118vw, 640px); aspect-ratio: 800 / 740;
+  right: max(-30vw, calc(50vw - 240px - 280px)); bottom: calc(var(--nav-height) + 2vh);
+  background: no-repeat center / contain;
+  opacity: 0.075; transform: rotate(-28deg);
+}
+:root[data-theme="dark"] .backdrop-leaf { opacity: 0.06; filter: brightness(1.6) saturate(0.7); }
+.app { position: relative; z-index: 1; }

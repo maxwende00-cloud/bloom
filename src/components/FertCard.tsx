@@ -27,7 +27,7 @@ export default function FertCard({ plant, species, today }: { plant: Plant; spec
   }
 
   let why = ''
-  if (plan?.kind === 'interval') why = `Blattwerk erinnert alle ${plan.days} Tage, nur von April bis September.`
+  if (plan?.kind === 'interval') why = `Bloom erinnert alle ${plan.days} Tage, nur von April bis September.`
   else if (plan) why = plan.note
   if (plan?.kind === 'interval' && plan.note) why += ` ${plan.note}`
   if (status?.state === 'paused') why += ' Gedüngt wird nur während des Wachstums; zu viel Dünger verbrennt die Blätter.'

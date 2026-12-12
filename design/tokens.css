@@ -16,7 +16,8 @@
   --frost: #A7C6D9;       /* winter mode */
   --linie: #E7DABD;       /* dividers */
   --warn-bg: #F7DCCF; --warn-text: #94391D;
-  --koralle: #DE6F55;     /* terracotta: Wünsche tab, kept from the first palette */
+  --koralle: #DE6F55;
+  --oliv: #6E7D4B;        /* deep olive: Bloom logo (from the badge reference) */     /* terracotta: Wünsche tab, kept from the first palette */
   /* Fixed inks that do not flip in dark mode: for text/icons on coloured fills */
   --tinte: #262D1B;
   --creme: #FBF6E9;

@@ -17,7 +17,7 @@ export default function InstallCard() {
     const ok = await install.prompt()
     if (ok) {
       await requestPersistence()
-      toast('Blattwerk ist jetzt auf deinem Startbildschirm.')
+      toast('Bloom ist jetzt auf deinem Startbildschirm.')
     }
   }
 
@@ -32,21 +32,21 @@ export default function InstallCard() {
       <div className="card__kicker">App</div>
 
       {install.installed ? (
-        <p className="install-state"><Check size={18} aria-hidden="true" /> Blattwerk ist als App installiert.</p>
+        <p className="install-state"><Check size={18} aria-hidden="true" /> Bloom ist als App installiert.</p>
       ) : !install.secure ? (
         <p className="card__text small">
-          Zum Installieren muss Blattwerk über eine sichere Adresse (https://) geöffnet sein. Über eine lokale Netzwerkadresse geht das nicht.
+          Zum Installieren muss Bloom über eine sichere Adresse (https://) geöffnet sein. Über eine lokale Netzwerkadresse geht das nicht.
         </p>
       ) : install.canPrompt ? (
         <>
-          <p className="card__text small">Installiere Blattwerk auf deinem Startbildschirm. Es startet dann wie eine App und funktioniert auch ohne Internet.</p>
+          <p className="card__text small">Installiere Bloom auf deinem Startbildschirm. Es startet dann wie eine App und funktioniert auch ohne Internet.</p>
           <button type="button" className="button button--primary" onClick={onInstall}>
             <Download size={16} aria-hidden="true" /> App installieren
           </button>
         </>
       ) : install.ios ? (
         <>
-          <p className="card__text small">So kommt Blattwerk auf deinen Home-Bildschirm (in Safari):</p>
+          <p className="card__text small">So kommt Bloom auf deinen Home-Bildschirm (in Safari):</p>
           <ol className="install-steps">
             <li>Unten auf <span className="install-steps__icon"><Share size={15} aria-label="Teilen" /></span> <strong>Teilen</strong> tippen</li>
             <li><span className="install-steps__icon"><SquarePlus size={15} aria-hidden="true" /></span> <strong>Zum Home-Bildschirm</strong> wählen</li>
@@ -55,7 +55,7 @@ export default function InstallCard() {
         </>
       ) : (
         <p className="card__text small">
-          Öffne das Browsermenü und wähle <strong>App installieren</strong> oder <strong>Zum Startbildschirm hinzufügen</strong>. Danach startet Blattwerk wie eine App und funktioniert auch offline.
+          Öffne das Browsermenü und wähle <strong>App installieren</strong> oder <strong>Zum Startbildschirm hinzufügen</strong>. Danach startet Bloom wie eine App und funktioniert auch offline.
         </p>
       )}
 

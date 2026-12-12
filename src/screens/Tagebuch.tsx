@@ -59,7 +59,7 @@ export default function Tagebuch() {
         <EmptyState
           icon={DoodleNote}
           title="Noch keine Einträge"
-          text="Halte fest, wie sich deine Pflanze entwickelt: Fotos, neue Blätter, Umtopfen oder Probleme. Gießen und Düngen trägt Blattwerk selbst ein."
+          text="Halte fest, wie sich deine Pflanze entwickelt: Fotos, neue Blätter, Umtopfen oder Probleme. Gießen und Düngen trägt Bloom selbst ein."
           action={<Link to={`/pflanze/${id}/eintrag`} className="button button--primary">Ersten Eintrag schreiben</Link>}
         />
       ) : (

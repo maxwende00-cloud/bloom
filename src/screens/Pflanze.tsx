@@ -126,11 +126,11 @@ export default function Pflanze() {
 
           <div className="why">
             {status.reason === 'unknown' ? (
-              <>Noch kein Gießen erfasst. Mach die Fingerprobe und tippe dann auf „Trocken, gegossen“ oder „Noch feucht“. Danach rechnet Blattwerk mit etwa {status.interval.days} Tagen.</>
+              <>Noch kein Gießen erfasst. Mach die Fingerprobe und tippe dann auf „Trocken, gegossen“ oder „Noch feucht“. Danach rechnet Bloom mit etwa {status.interval.days} Tagen.</>
             ) : (
               <>
                 <strong>Warum alle {status.interval.days} Tage?</strong> {intervalFormula(status, plant.lastWateredOn ?? today)}.{' '}
-                {status.reason === 'snoozed' && 'Beim letzten Prüfen war die Erde noch feucht, darum fragt Blattwerk bald nochmal. '}
+                {status.reason === 'snoozed' && 'Beim letzten Prüfen war die Erde noch feucht, darum fragt Bloom bald nochmal. '}
                 {seasonOutlook(s, today)}
               </>
             )}
@@ -168,7 +168,7 @@ export default function Pflanze() {
         {entries.length + marks.length > 0 ? (
           <DiaryTimeline entries={entries} milestones={marks} limit={4} />
         ) : (
-          <p className="muted small">Noch keine Einträge. Gießen und Düngen trägt Blattwerk automatisch ein; Fotos und Notizen kannst du selbst festhalten.</p>
+          <p className="muted small">Noch keine Einträge. Gießen und Düngen trägt Bloom automatisch ein; Fotos und Notizen kannst du selbst festhalten.</p>
         )}
       </section>
 

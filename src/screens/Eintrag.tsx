@@ -170,7 +170,7 @@ export default function Eintrag() {
 
         {type === 'repotted' && pot && (
           <>
-            <p className="hint">Neuer Topf? Blattwerk passt damit auch den Gießabstand an.</p>
+            <p className="hint">Neuer Topf? Bloom passt damit auch den Gießabstand an.</p>
             <PotFields value={pot} onChange={setPot} />
           </>
         )}

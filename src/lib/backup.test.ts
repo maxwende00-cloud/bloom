@@ -47,10 +47,10 @@ describe('backup', () => {
     expect(parseBackup(JSON.stringify(old)).data.wishlist).toEqual([])
   })
 
-  it('rejects files that are not Blattwerk backups', () => {
+  it('rejects files that are not Bloom backups', () => {
     expect(() => parseBackup('not json')).toThrow('keine gültige JSON-Datei')
-    expect(() => parseBackup('{"app":"other"}')).toThrow('keine Blattwerk-Sicherung')
-    expect(() => parseBackup('{"app":"blattwerk","format":99}')).toThrow('neueren Blattwerk-Version')
+    expect(() => parseBackup('{"app":"other"}')).toThrow('keine Bloom-Sicherung')
+    expect(() => parseBackup('{"app":"blattwerk","format":99}')).toThrow('neueren Bloom-Version')
   })
 
   it('rejects broken records', async () => {
@@ -61,6 +61,6 @@ describe('backup', () => {
   })
 
   it('names the file by date', () => {
-    expect(backupFileName(new Date(2026, 11, 12))).toBe('blattwerk-backup-2026-12-12.json')
+    expect(backupFileName(new Date(2026, 11, 12))).toBe('bloom-backup-2026-12-12.json')
   })
 })

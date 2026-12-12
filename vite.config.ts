@@ -13,8 +13,8 @@ export default defineConfig({
       includeAssets: ['favicon.ico', 'icon.svg', 'apple-touch-icon-180x180.png'],
       manifest: {
         id: './',
-        name: 'Blattwerk',
-        short_name: 'Blattwerk',
+        name: 'Bloom',
+        short_name: 'Bloom',
         description: 'Deine Zimmerpflanzen: Regal, Gießplan mit Sommer und Winter, Tagebuch und Wunschliste. Alle Daten bleiben auf deinem Gerät.',
         lang: 'de',
         dir: 'ltr',

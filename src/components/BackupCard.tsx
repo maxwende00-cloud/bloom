@@ -46,7 +46,7 @@ export default function BackupCard({ theme, onTheme }: { theme: ThemePref; onThe
     try {
       const file = await createBackup({ theme, pets: getPets() })
       if (how === 'share') {
-        await navigator.share({ files: [file], title: 'Blattwerk-Backup' })
+        await navigator.share({ files: [file], title: 'Bloom-Backup' })
       } else {
         const url = URL.createObjectURL(file)
         const a = document.createElement('a')

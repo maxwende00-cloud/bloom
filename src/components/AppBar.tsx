@@ -51,7 +51,7 @@ export default function AppBar() {
     <div className="app-bar">
       <div className="app-bar__brand">
         <Logo />
-        <span className="app-bar__name">Blattwerk</span>
+        <span className="app-bar__name">Bloom</span>
       </div>
       <div className="app-bar__search" ref={box}>
         <label className="search search--compact">

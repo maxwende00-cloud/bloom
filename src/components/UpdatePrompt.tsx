@@ -21,14 +21,14 @@ export default function UpdatePrompt() {
 
   useEffect(() => {
     if (!offlineReady) return
-    toast('Blattwerk funktioniert jetzt auch ohne Internet.')
+    toast('Bloom funktioniert jetzt auch ohne Internet.')
     setOfflineReady(false)
   }, [offlineReady, setOfflineReady, toast])
 
   if (!needRefresh) return null
   return (
     <div className="update-banner" role="status">
-      <span>Neue Version von Blattwerk ist da.</span>
+      <span>Neue Version von Bloom ist da.</span>
       <div className="update-banner__buttons">
         <button type="button" className="button button--ghost button--xs" onClick={() => setNeedRefresh(false)}>Später</button>
         <button type="button" className="button button--primary button--sm" onClick={() => void updateServiceWorker(true)}>Neu laden</button>

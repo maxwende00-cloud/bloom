@@ -31,7 +31,7 @@ export default function Wuensche() {
         <EmptyState
           icon={DoodleHeart}
           title="Noch keine Wünsche"
-          text="Merke dir Pflanzen aus dem Lexikon, mit Zielpreis und Notiz. Blattwerk prüft, ob sie zu dir und deinen Pflanzen passen."
+          text="Merke dir Pflanzen aus dem Lexikon, mit Zielpreis und Notiz. Bloom prüft, ob sie zu dir und deinen Pflanzen passen."
           action={<Link to="/wuensche/neu" className="button button--primary">Ersten Wunsch merken</Link>}
         />
       </>

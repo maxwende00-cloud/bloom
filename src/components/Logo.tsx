@@ -1,10 +1,12 @@
-import { DoodleSprout } from './Doodle'
+import { DoodleFlower } from './Doodle'
 
-/** Blattwerk mark: a hand-drawn sprout on a moss pebble. */
+/** Bloom mark: a hand-drawn flower on a cream disc, set in an olive pebble. */
 export default function Logo() {
   return (
     <span className="logo-pebble" aria-hidden="true">
-      <DoodleSprout size={24} strokeWidth={2.1} />
+      <span className="logo-pebble__disc">
+        <DoodleFlower size={24} strokeWidth={1.7} />
+      </span>
     </span>
   )
 }

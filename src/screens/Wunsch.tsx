@@ -72,7 +72,7 @@ export default function Wunsch() {
       <section className="card">
         <div className="card__kicker">Passt das zu mir?</div>
         <FitList items={fit.items} />
-        <p className="hint">Licht vergleicht Blattwerk, sobald es Räume mit Fensterrichtung gibt.</p>
+        <p className="hint">Licht vergleicht Bloom, sobald es Räume mit Fensterrichtung gibt.</p>
       </section>
 
       <Link to={`/lexikon/${s.id}`} className="button button--outline">

@@ -31,7 +31,7 @@ export const fertPlans: Record<string, FertPlan> = {
   'monthly in the growing season': { kind: 'interval', days: 30, source: 'Monatlich in der Wachstumszeit' },
   'low need: controlled-release spring to autumn': {
     kind: 'season-start', source: 'Langzeitdünger von Frühling bis Herbst',
-    note: 'Langzeitdünger wirkt über Monate. Blattwerk erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
+    note: 'Langzeitdünger wirkt über Monate. Bloom erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
   },
   'half strength twice a month or quarter strength weekly': {
     kind: 'interval', days: 14, source: 'Zweimal im Monat mit halber Dosis', note: 'Alternativ wöchentlich mit einem Viertel der Dosis.',
@@ -41,7 +41,7 @@ export const fertPlans: Record<string, FertPlan> = {
   },
   'infrequently; slow-release fertilizer is ideal': {
     kind: 'season-start', source: 'Selten; ideal ist Langzeitdünger',
-    note: 'Die Quelle empfiehlt seltenes Düngen mit Langzeitdünger. Blattwerk erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
+    note: 'Die Quelle empfiehlt seltenes Düngen mit Langzeitdünger. Bloom erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
   },
   // Two feedings: new shoots in spring, then end of summer.
   'light feeding after new shoots form and at the end of summer': {
