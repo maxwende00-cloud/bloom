@@ -1,6 +1,6 @@
 # Bloom
 
-**App:** https://maxwende00-cloud.github.io/blattwerk/ (auf dem Handy öffnen und installieren: Profil → App)
+**App:** https://maxwende00-cloud.github.io/bloom/ (auf dem Handy öffnen und installieren: Profil → App)
 
 Pflanzen-App: Regal, Gießplan mit Sommer/Winter, Tagebuch, Wunschliste, Urlaubsmodus.
 

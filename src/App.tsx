@@ -3,7 +3,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import BottomNav from './components/BottomNav'
 import AppBar from './components/AppBar'
 import UpdatePrompt from './components/UpdatePrompt'
-import leafUrl from './assets/backdrop-monstera.svg'
+import buddyUrl from './assets/sprout-buddy.svg'
 import { ToastProvider } from './components/Toast'
 import Heute from './screens/Heute'
 import Regal from './screens/Regal'
@@ -27,8 +27,8 @@ export default function App() {
 
   return (
     <ToastProvider>
-      {/* Faint watercolour Monstera behind every page (decorative). */}
-      <div className="backdrop-leaf" aria-hidden="true" style={{ backgroundImage: `url("${leafUrl}")` }} />
+      {/* The sprout buddy peeks over the bottom navigation, behind the content (decorative). */}
+      <img className="backdrop-buddy" src={buddyUrl} alt="" aria-hidden="true" />
       <div className="app">
         <main className="app-main">
           {isTab && <AppBar />}

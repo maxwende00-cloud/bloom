@@ -586,13 +586,14 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .install-steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
 .install-steps__icon { display: inline-flex; vertical-align: -2px; color: var(--wasser-text); }
 
-/* ---------- Backdrop leaf ---------- */
-.backdrop-leaf {
-  position: fixed; z-index: 0; pointer-events: none;
-  width: min(118vw, 640px); aspect-ratio: 800 / 740;
-  right: max(-30vw, calc(50vw - 240px - 280px)); bottom: calc(var(--nav-height) + 2vh);
-  background: no-repeat center / contain;
-  opacity: 0.075; transform: rotate(-28deg);
+/* ---------- Sprout buddy (background character) ---------- */
+.backdrop-buddy {
+  position: fixed; z-index: 0; pointer-events: none; user-select: none;
+  width: 116px; height: auto;
+  /* Hands rest on the top edge of the bottom navigation. */
+  bottom: calc(var(--nav-bar-height, 78px) + env(safe-area-inset-bottom) - 6px);
+  right: max(14px, calc(50vw - 240px + 14px));
+  opacity: 0.85;
 }
-:root[data-theme="dark"] .backdrop-leaf { opacity: 0.06; filter: brightness(1.6) saturate(0.7); }
+:root[data-theme="dark"] .backdrop-buddy { opacity: 0.55; }
 .app { position: relative; z-index: 1; }

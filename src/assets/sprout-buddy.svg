@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200">
+  <!-- Bloom's sprout buddy: an original character, peeking over the bottom edge with both hands on it. -->
+  <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <g filter="url(#ink)" stroke="#3E6A46" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Sprout -->
+    <path d="M112 62c-1-12 0-22 3-31" fill="none"/>
+    <path d="M114 38c-5-13-20-19-33-14 3 13 18 20 33 14z" fill="#8DB07C" stroke-width="4.5"/>
+    <path d="M115 34c6-12 21-16 32-10-5 12-19 16-32 10z" fill="#8DB07C" stroke-width="4.5"/>
+    <!-- Head, cut off by the bottom edge -->
+    <path d="M30 204c-6-30-2-62 18-94 19-30 50-46 80-42 32 4 60 26 70 58 9 28 8 56 2 78" fill="#DCE5A6"/>
+    <!-- Face -->
+    <circle cx="92" cy="132" r="7" fill="#3E6A46" stroke="none"/>
+    <circle cx="142" cy="128" r="7" fill="#3E6A46" stroke="none"/>
+    <path d="M106 152c6 7 18 8 25 0" fill="none" stroke-width="5"/>
+    <ellipse cx="75" cy="152" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity="0.6"/>
+    <ellipse cx="160" cy="147" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity="0.6"/>
+    <!-- Hands resting on the edge -->
+    <path d="M22 200c-4-14 4-26 18-27 13-1 22 10 19 27" fill="#DCE5A6"/>
+    <path d="M160 200c-3-15 6-27 20-27 14 0 22 12 18 27" fill="#DCE5A6"/>
+  </g>
+</svg>
