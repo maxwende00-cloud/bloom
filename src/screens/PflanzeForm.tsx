@@ -2,10 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Check, Plus, Search, X } from 'lucide-react'
-import { DoodleCamera } from '../components/Doodle'
+import { DoodleCamera, DoodlePot, DoodleSprout } from '../components/Doodle'
 import BackButton from '../components/BackButton'
 import PlantImage from '../components/PlantImage'
-import { db, type Pot } from '../db/db'
+import { db, type CuttingInfo, type Plant, type Pot } from '../db/db'
+import { logCuttingStart } from '../db/cutting'
 import PotFields from '../components/PotFields'
 import { addPlant, addRoom, allRooms, updatePlant } from '../db/repo'
 import { completeWish } from '../db/wishlist'
@@ -15,6 +16,9 @@ import { todayIso } from '../lib/format'
 import Latin from '../components/Latin'
 
 const STEPS = ['Art', 'Name & Foto', 'Standort & Topf'] as const
+type Origin = 'new' | 'own' | 'other'
+type Rooting = 'water' | 'soil' | 'rooted'
+
 const ROOM_SUGGESTIONS = ['Wohnzimmer', 'Schlafzimmer', 'Küche', 'Bad', 'Flur', 'Arbeitszimmer']
 
 export default function PflanzeForm() {
@@ -27,7 +31,15 @@ export default function PflanzeForm() {
   const fileInput = useRef<HTMLInputElement>(null)
 
   const presetSpecies = search.get('art')
+  const presetParent = search.get('ableger')
+  const plants = useLiveQuery(() => db.plants.orderBy('createdAt').toArray(), [])
   const [step, setStep] = useState(presetSpecies && getSpecies(presetSpecies) ? 1 : 0)
+  // Where the plant comes from: bought/given, an Ableger of one of your plants, or one from elsewhere.
+  const [origin, setOrigin] = useState<Origin>(presetParent ? 'own' : 'new')
+  const [parentId, setParentId] = useState(presetParent ?? '')
+  const [from, setFrom] = useState('')
+  const [rooting, setRooting] = useState<Rooting>('water')
+  const isCutting = !isEdit && origin !== 'new'
   const [loaded, setLoaded] = useState(!isEdit)
   const [query, setQuery] = useState('')
   const [speciesId, setSpeciesId] = useState(presetSpecies ?? '')
@@ -57,13 +69,24 @@ export default function PflanzeForm() {
     })
   }, [editId, navigate])
 
+  // Ableger of your own plant: same species, same room to start with.
+  useEffect(() => {
+    if (origin !== 'own' || !parentId || !plants) return
+    const parent = plants.find((p) => p.id === parentId)
+    if (!parent) return
+    setSpeciesId(parent.speciesId)
+    setRoomId((r) => r || parent.roomId)
+  }, [origin, parentId, plants])
+  const parent = plants?.find((p) => p.id === parentId)
+
   const species = getSpecies(speciesId)
   const results = useMemo(() => searchSpecies(query), [query])
   const unusedSuggestions = ROOM_SUGGESTIONS.filter(
     (s) => !rooms?.some((r) => r.name.toLocaleLowerCase('de') === s.toLocaleLowerCase('de')),
   )
 
-  const canNext = [Boolean(species), true, Boolean(roomId) && pot.sizeCm > 0][step]
+  const needsPot = !(isCutting && rooting === 'water')
+  const canNext = [Boolean(species) && (origin !== 'own' || Boolean(parent)), true, Boolean(roomId) && (!needsPot || pot.sizeCm > 0)][step]
 
   async function pickPhoto(file: File | undefined) {
     if (!file) return
@@ -80,20 +103,28 @@ export default function PflanzeForm() {
   async function save() {
     if (!species || !roomId || busy) return
     setBusy(true)
-    const input = {
+    const cutting: CuttingInfo | undefined = isCutting
+      ? { medium: rooting === 'water' ? 'water' : 'soil', takenOn: acquiredOn, rootedOn: rooting === 'rooted' ? acquiredOn : undefined, from: origin === 'other' && from.trim() ? from.trim().slice(0, 40) : undefined }
+      : undefined
+    const input: Omit<Plant, 'id' | 'createdAt' | 'learnedFactor'> = {
       speciesId: species.id,
       nickname: nickname.trim() || species.nameDe,
       photo,
       roomId,
-      pot,
+      // An Ableger in a glass of water has no pot yet; it gets one when it is potted.
+      pot: needsPot ? pot : { sizeCm: 9, material: 'glass', drainage: true },
       onWindowsill,
       acquiredOn,
+      ...(isCutting ? { origin: 'cutting' as const, cutting, parentId: origin === 'own' ? parentId : undefined } : isEdit ? {} : { origin: 'new' as const }),
     }
     if (editId) {
       await updatePlant(editId, input)
       navigate(`/pflanze/${editId}`, { replace: true })
     } else {
       const id = await addPlant(input)
+      if (isCutting && cutting) {
+        await logCuttingStart(id, { parentId: input.parentId, parentName: parent?.nickname, nickname: input.nickname, medium: cutting.medium, takenOn: cutting.takenOn, from: cutting.from })
+      }
       // Bought from the wishlist: the wish's note becomes the first diary entry, then the wish goes.
       const wishId = search.get('wunsch')
       if (wishId) await completeWish(wishId, id)
@@ -109,7 +140,7 @@ export default function PflanzeForm() {
       <header className="screen-header">
         <div>
           <div className="screen-header__kicker">Schritt {step + 1} von 3 · {STEPS[step]}</div>
-          <h1 className="screen-header__title">{isEdit ? 'Bearbeiten' : 'Neue Pflanze'}</h1>
+          <h1 className="screen-header__title">{isEdit ? 'Bearbeiten' : isCutting ? 'Neuer Ableger' : 'Neue Pflanze'}</h1>
         </div>
       </header>
 
@@ -128,8 +159,65 @@ export default function PflanzeForm() {
         ))}
       </ol>
 
-      {step === 0 && (
+      {step === 0 && !isEdit && !presetSpecies && (
+        <fieldset className="field">
+          <legend className="field__label">Woher kommt sie?</legend>
+          <div className="origin-grid" role="radiogroup" aria-label="Herkunft">
+            {([
+              ['new', 'Neue Pflanze', 'gekauft oder geschenkt', DoodlePot],
+              ['own', 'Ableger', 'von einer deiner Pflanzen', DoodleSprout],
+              ['other', 'Ableger', 'von woanders', DoodleSprout],
+            ] as const).map(([value, title, sub, Icon]) => (
+              <button
+                key={value}
+                type="button"
+                role="radio"
+                aria-checked={origin === value}
+                aria-label={`${title} ${sub}`}
+                className={`origin-tile${origin === value ? ' origin-tile--on' : ''}`}
+                disabled={value === 'own' && !plants?.length}
+                onClick={() => { setOrigin(value); if (value !== 'own') setParentId('') }}
+              >
+                <span className="origin-tile__icon"><Icon size={22} aria-hidden="true" /></span>
+                <span className="origin-tile__title">{title}</span>
+                <span className="origin-tile__sub">{sub}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {step === 0 && origin === 'own' && !isEdit && (
         <section className="form-section">
+          <ul className="pick-list" role="listbox" aria-label="Mutterpflanze">
+            {plants?.map((p) => {
+              const ps = getSpecies(p.speciesId)
+              return (
+                <li key={p.id}>
+                  <button type="button" role="option" aria-selected={p.id === parentId} className={`pick-row${p.id === parentId ? ' pick-row--on' : ''}`} onClick={() => setParentId(p.id)}>
+                    <PlantImage photo={p.photo} className="pick-row__image" />
+                    <span className="pick-row__text">
+                      <span className="plant-name plant-name--sm">{p.nickname}</span>
+                      <span className="latin-name">{ps ? <Latin name={ps.nameLatin} /> : ''}</span>
+                    </span>
+                    {p.id === parentId && <Check size={20} aria-hidden="true" />}
+                  </button>
+                </li>
+              )
+            })}
+          </ul>
+          <p className="muted small">Von welcher deiner Pflanzen stammt der Ableger? Die Art wird übernommen.</p>
+        </section>
+      )}
+
+      {step === 0 && (isEdit || origin !== 'own') && (
+        <section className="form-section">
+          {origin === 'other' && !isEdit && (
+            <label className="field">
+              <span className="field__label">Von wem? <span className="muted">(optional)</span></span>
+              <input className="input" value={from} maxLength={40} placeholder="z. B. Oma, Pflanzentausch" onChange={(e) => setFrom(e.target.value)} />
+            </label>
+          )}
           <label className="search">
             <Search size={18} strokeWidth={1.75} aria-hidden="true" />
             <input
@@ -204,9 +292,25 @@ export default function PflanzeForm() {
           </label>
 
           <label className="field">
-            <span className="field__label">Bei dir seit</span>
+            <span className="field__label">{isCutting ? 'Abgenommen am' : 'Bei dir seit'}</span>
             <input className="input" type="date" value={acquiredOn} max={todayIso()} onChange={(e) => setAcquiredOn(e.target.value || todayIso())} />
           </label>
+
+          {isCutting && (
+            <fieldset className="field">
+              <legend className="field__label">Wie bewurzelt er sich?</legend>
+              <div className="segmented">
+                {([['water', 'Wasserglas'], ['soil', 'In Erde'], ['rooted', 'Hat Wurzeln']] as const).map(([v, label]) => (
+                  <button key={v} type="button" className={`segmented__item${rooting === v ? ' segmented__item--on' : ''}`} aria-pressed={rooting === v} onClick={() => setRooting(v)}>{label}</button>
+                ))}
+              </div>
+              <span className="field__hint">
+                {rooting === 'rooted'
+                  ? 'Schon eingetopft: Bloom erinnert ab jetzt ans Gießen wie bei jeder Pflanze.'
+                  : 'Solange er Wurzeln bildet, gibt es keine Gieß- und Düngeerinnerungen. Die Anleitung findest du auf seiner Seite.'}
+              </span>
+            </fieldset>
+          )}
         </section>
       )}
 
@@ -260,7 +364,7 @@ export default function PflanzeForm() {
             <span className="field__hint">Im Winter wird es dort an den Wurzeln oft deutlich kälter als im Raum.</span>
           </fieldset>
 
-          <PotFields value={pot} onChange={setPot} />
+          {needsPot ? <PotFields value={pot} onChange={setPot} /> : <p className="muted small">Den Topf trägst du ein, sobald der Ableger Wurzeln hat und eingetopft wird.</p>}
         </section>
       )}
 

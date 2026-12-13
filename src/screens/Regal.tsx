@@ -5,7 +5,8 @@ import { DoodlePlus, DoodlePot } from '../components/Doodle'
 import ScreenHeader from '../components/ScreenHeader'
 import EmptyState from '../components/EmptyState'
 import PlantImage from '../components/PlantImage'
-import { db, type Plant, type Room } from '../db/db'
+import { db, isRooting, type Plant, type Room } from '../db/db'
+import { rootingText } from '../db/cutting'
 import { allRooms } from '../db/repo'
 import { getSpecies } from '../data/species'
 import WaterBar from '../components/WaterBar'
@@ -26,6 +27,9 @@ function PlantCard({ plant, roomName }: { plant: Plant; roomName?: string }) {
         {roomName && <div className="plant-card__room">{roomName}</div>}
       </div>
       {status && <WaterBar status={status} today={today} />}
+      {isRooting(plant) && (
+        <div className="plant-card__rooting">Ableger · {plant.cutting!.medium === 'water' ? 'im Wasserglas' : 'in Erde'} {rootingText(plant.cutting!.takenOn, today)}</div>
+      )}
     </Link>
   )
 }

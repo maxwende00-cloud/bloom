@@ -8,6 +8,7 @@ import type { ReactNode } from 'react'
 import BackButton from '../components/BackButton'
 import { generalRules, generalSource, getSpecies } from '../data/species'
 import Latin from '../components/Latin'
+import { PropagationInfo } from '../components/Propagation'
 
 function CareRow({ icon: Icon, label, children }: { icon: LucideIcon; label: string; children: ReactNode }) {
   return (
@@ -148,6 +149,8 @@ export default function Art() {
           </>
         )}
       </section>
+
+      <PropagationInfo s={s} />
 
       {s.cultivars.length > 0 && (
         <section className="card">

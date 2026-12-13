@@ -18,6 +18,8 @@ import { formatToday, formatTodayShort, relativeDay } from '../lib/dates'
 import { useToday } from '../lib/useToday'
 import { getName } from '../lib/settings'
 import TripBanner from '../components/TripBanner'
+import { isRooting } from '../db/db'
+import { rootingText } from '../db/cutting'
 import { seasonPhase, type SeasonPhase, type WaterStatus } from '../lib/watering'
 import { num } from '../lib/format'
 import Latin from '../components/Latin'
@@ -124,10 +126,29 @@ export default function Heute() {
       : []
   })
 
+  // Ableger still rooting: no reminders, just a gentle look at how long they have been at it.
+  const rooting = data.plants.filter((p) => isRooting(p))
+  const cuttingsSection = rooting.length > 0 && (
+    <>
+      <h2 className="section-label">Ableger</h2>
+      <div className="upcoming">
+        {rooting.map((p) => {
+          return (
+            <Link key={p.id} to={`/pflanze/${p.id}`} className="upcoming__item">
+              <div className="plant-name plant-name--sm">{p.nickname}</div>
+              <div className="upcoming__when">{p.cutting!.medium === 'water' ? 'Wasserglas' : 'In Erde'} · {rootingText(p.cutting!.takenOn, today)}</div>
+            </Link>
+          )
+        })}
+      </div>
+    </>
+  )
+
   if (items.length === 0) {
     return (
       <>
         {header}
+        {cuttingsSection}
         <EmptyState
           icon={DoodleCan}
           title="Noch nichts zu gießen"
@@ -225,6 +246,8 @@ export default function Heute() {
           ))}
         </>
       )}
+
+      {cuttingsSection}
 
       {upcoming.length > 0 && (
         <>

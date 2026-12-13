@@ -14,6 +14,17 @@ export interface Room {
   createdAt: number
 }
 
+export interface CuttingInfo {
+  /** Where it roots. */
+  medium: 'water' | 'soil'
+  /** ISO day it was taken. */
+  takenOn: string
+  /** ISO day it had roots and was potted; unset while rooting. */
+  rootedOn?: string
+  /** Free text when it came from elsewhere, e.g. "von Oma". */
+  from?: string
+}
+
 export interface Plant {
   id: string
   speciesId: string
@@ -36,13 +47,19 @@ export interface Plant {
   fertSnoozedUntil?: string
   /** Stands on a windowsill (colder at the roots in winter). Optional: older plants have no value. */
   onWindowsill?: boolean
+  /** 'cutting' for an Ableger; undefined (older plants) or 'new' for a plant bought or given as is. */
+  origin?: 'new' | 'cutting'
+  /** For an Ableger taken from one of the user's own plants: that plant's id (family tree later). */
+  parentId?: string
+  /** Rooting state of an Ableger. While rootedOn is unset it is rooting: no watering or fertilizer reminders. */
+  cutting?: CuttingInfo
   /** The example plant added on a fresh install. */
   isExample?: boolean
   createdAt: number
 }
 
 /** Diary entry types. Watering and checks are logged automatically; the rest come in step 6. */
-export type DiaryType = 'watered' | 'still_moist' | 'fertilized' | 'repotted' | 'new_leaf' | 'photo' | 'problem' | 'note'
+export type DiaryType = 'watered' | 'still_moist' | 'fertilized' | 'repotted' | 'new_leaf' | 'photo' | 'problem' | 'note' | 'cutting' | 'rooted'
 
 export interface DiaryEntry {
   id: string
@@ -100,4 +117,9 @@ export const potMaterialLabel: Record<PotMaterial, string> = {
   plastic: 'Plastik',
   glazed: 'Keramik, glasiert',
   glass: 'Glas',
+}
+
+/** An Ableger that has not rooted yet: no watering or fertilizer reminders. */
+export function isRooting(p: Pick<Plant, 'cutting'>): boolean {
+  return Boolean(p.cutting && !p.cutting.rootedOn)
 }

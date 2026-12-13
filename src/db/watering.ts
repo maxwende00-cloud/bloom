@@ -1,5 +1,5 @@
 /** Database side of watering: log entries, update plant state, and undo. */
-import { db, type DiaryEntry, type Plant } from './db'
+import { db, isRooting, type DiaryEntry, type Plant } from './db'
 import { getSpecies } from '../data/species'
 import { afterEarlyDry, afterStillMoist, waterStatus, type PlantWaterState, type WaterStatus } from '../lib/watering'
 import { todayIso } from '../lib/dates'
@@ -7,7 +7,8 @@ import { uid } from '../lib/id'
 
 export function waterState(plant: Plant): PlantWaterState | undefined {
   const s = getSpecies(plant.speciesId)
-  if (!s) return undefined
+  // A rooting Ableger has no watering schedule yet (see the Ableger guide on its page).
+  if (!s || isRooting(plant)) return undefined
   return {
     start: s.startIntervalDays,
     pot: plant.pot,

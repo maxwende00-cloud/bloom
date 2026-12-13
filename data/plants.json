@@ -72,7 +72,11 @@
      "Keine Löcher in den Blättern: zu wenig Licht"
     ],
     "about": "Kletterpflanze aus der Familie der Aronstabgewächse, heimisch von Mexiko bis Panama. In der Natur klettert sie bis zu 20 m hoch, in der Wohnung bleibt sie meist bei etwa 2 m. Trotz des alten Namens „Fensterblatt-Philodendron“ ist sie kein Philodendron."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "layering"
+   ]
   },
   {
    "id": "monstera-thai-constellation",
@@ -118,7 +122,11 @@
     ],
     "note": "Sorte von Monstera deliciosa mit cremeweiß marmoriertem Muster (NC State: „wie ein Sternbild“, selten). Pflege wie die Art; Wuchs und Größe der Sorte nennt die Quelle nicht.",
     "about": "Sorte der Monstera deliciosa mit cremeweiß gesprenkelten Blättern, die an einen Sternenhimmel erinnern. Wuchs und Pflege entsprechen der Art; panaschierte Sorten brauchen aber mehr Licht als rein grüne."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "layering"
+   ]
   },
   {
    "id": "efeutute",
@@ -176,7 +184,10 @@
      "Blätter vergilben, Triebe verkahlen: normales Altern, zurückschneiden"
     ],
     "about": "Pflegeleichte Rankpflanze aus der Familie der Aronstabgewächse, ursprünglich von den Gesellschaftsinseln im Pazifik. Ihre Triebe können in der Natur bis zu 12 m lang werden, darum macht sie sich gut in Hängeampeln. Der Artname aureum bedeutet „golden“."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "bogenhanf",
@@ -234,7 +245,11 @@
      "Wurzelfäule: zu viel Wasser"
     ],
     "about": "Aufrechte, horstbildende Pflanze aus dem tropischen West- und Zentralafrika, heute zu den Drachenbäumen gestellt. Der Artname trifasciata heißt „mit drei Querbändern“ und spielt auf die gestreiften Blätter an. Sie kommt auch mit sehr wenig Licht zurecht."
-   }
+   },
+   "propagation": [
+    "division",
+    "stem_cutting"
+   ]
   },
   {
    "id": "gluecksfeder",
@@ -283,7 +298,11 @@
      "Staunässe verträgt sie nicht: lieber zu trocken als zu nass"
     ],
     "about": "Immergrüne Staude aus dem tropischen Afrika, die aus einem dicken unterirdischen Rhizom wächst. Die gefiederten Blätter stehen aufrecht. Sie wächst langsam und wird mit der Zeit 60 bis 120 cm hoch."
-   }
+   },
+   "propagation": [
+    "division",
+    "leaf_cutting"
+   ]
   },
   {
    "id": "einblatt",
@@ -337,7 +356,10 @@
     "size": "drinnen meist etwa 90 cm",
     "note": "Spathiphyllum ist eine Gattung mit rund 60 Arten; im Handel meist Spathiphyllum wallisii und Hybriden. Gern etwas eng im Topf.",
     "about": "Gattung mit rund 60 Arten aus dem tropischen Amerika und Südostasien, die zu den Aronstabgewächsen gehört. Der Name bedeutet „Hüllblatt“: Die weiße „Blüte“ ist ein umgebildetes Blatt um den eigentlichen Blütenkolben. Das Einblatt mag Halbschatten bis Schatten."
-   }
+   },
+   "propagation": [
+    "division"
+   ]
   },
   {
    "id": "gruenlilie",
@@ -383,8 +405,13 @@
      "Braune Blattspitzen: Chlor und Fluorid im Leitungswasser"
     ],
     "note": "Kindel bilden sich bei kurzen Tagen: mindestens drei Wochen lang weniger als 12 Stunden Licht.",
-    "about": "Anpassungsfähige Staude aus dem tropischen und südlichen Afrika, die zur Familie der Spargelgewächse gehört. Sie bildet an langen Trieben kleine Kindel, aus denen neue Pflanzen werden. Direkte Sonne verträgt sie nicht, tiefen Schatten dagegen schon."
-   }
+    "about": "Anpassungsfähige Staude aus dem tropischen und südlichen Afrika, die zur Familie der Spargelgewächse gehört. Sie bildet an langen Trieben kleine Kindel, aus denen neue Pflanzen werden. Direkte Sonne verträgt sie nicht, tiefen Schatten dagegen schon.",
+    "propagation_note": "Vermehrt sich leicht über die Kindel an den langen Ausläufern oder durch Teilung."
+   },
+   "propagation": [
+    "division",
+    "offsets"
+   ]
   },
   {
    "id": "geigenfeige",
@@ -439,8 +466,12 @@
      "Verbrannte Blätter: zu viel direkte Sonne"
     ],
     "note": "Milchsaft reizt die Haut; beim Schneiden Handschuhe tragen.",
-    "about": "Kleiner tropischer Baum aus West- und Zentralafrika, der dort 18 bis 30 m hoch wird. Im Zimmer bleibt sie bei etwa 0,6 bis 3 m. Bekannt ist sie für ihre großen, geigenförmigen Blätter, die bis zu 45 cm lang werden."
-   }
+    "about": "Kleiner tropischer Baum aus West- und Zentralafrika, der dort 18 bis 30 m hoch wird. Im Zimmer bleibt sie bei etwa 0,6 bis 3 m. Bekannt ist sie für ihre großen, geigenförmigen Blätter, die bis zu 45 cm lang werden.",
+    "propagation_note": "Der Milchsaft reizt die Haut: beim Schneiden Handschuhe tragen."
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "gummibaum",
@@ -492,7 +523,12 @@
     ],
     "note": "Bei Verletzung tritt Milchsaft aus.",
     "about": "Baum aus der Familie der Maulbeergewächse aus Südostasien, der in der Natur bis zu 30 m hoch wird. Im Zimmer blüht er kaum und wird meist 0,6 bis 3 m hoch. Typisch sind die großen, glänzend dunkelgrünen Blätter mit rosa bis violetten Nebenblättern an den Triebspitzen."
-   }
+   },
+   "propagation": [
+    "layering",
+    "root_cutting",
+    "seed"
+   ]
   },
   {
    "id": "philodendron",
@@ -551,7 +587,10 @@
     ],
     "note": "Verträgt trockene Luft, mag aber mittlere Luftfeuchte und gelegentliches Besprühen.",
     "about": "Rankender oder kletternder Philodendron aus dem tropischen Amerika. Der Artname hederaceum heißt „efeuartig“ und beschreibt den Wuchs. Er hält lange mit sehr wenig Licht aus und wird oft mit der Efeutute verwechselt."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "goldfruchtpalme",
@@ -597,7 +636,11 @@
     ],
     "note": "Für Tiere laut Quelle ungiftig, aber das Palmherz (Triebspitze) enthält Blausäure-Verbindungen und ist für Menschen giftig.",
     "about": "Mehrstämmige Palme aus Madagaskar, die in der Natur bis zu 9 m hoch wird. Der Artname lutescens heißt „gelb werdend“ und bezieht sich auf die gelblichen Stiele, Blattrippen und Blüten. Die Früchte erinnern an eine Schmetterlingspuppe, daher der Gattungsname."
-   }
+   },
+   "propagation": [
+    "division",
+    "seed"
+   ]
   },
   {
    "id": "korbmarante",
@@ -655,8 +698,12 @@
      "Wurzelfäule: zu viel Wasser"
     ],
     "note": "Am liebsten destilliertes oder Regenwasser. Gleichmäßig 18–24 °C, keine Zugluft.",
-    "about": "Immergrüne Staude aus den Regenwäldern im Osten Brasiliens und Mitglied der Pfeilwurzgewächse. Ihre großen, runden Blätter sind silbergrün gestreift. Der Artname orbifolia bedeutet „Kreisblatt“."
-   }
+    "about": "Immergrüne Staude aus den Regenwäldern im Osten Brasiliens und Mitglied der Pfeilwurzgewächse. Ihre großen, runden Blätter sind silbergrün gestreift. Der Artname orbifolia bedeutet „Kreisblatt“.",
+    "propagation_note": "Am besten im Frühling teilen."
+   },
+   "propagation": [
+    "division"
+   ]
   },
   {
    "id": "aloe",
@@ -705,7 +752,10 @@
      "Blattflecken, Aloe-Rost, Rußtau"
     ],
     "about": "Sukkulente von der Arabischen Halbinsel, die heute in vielen warmen Regionen wächst. Der Gattungsname geht auf ein arabisches Wort für eine bittere, glänzende Substanz zurück, vera heißt „echt“. Die dicken Blätter speichern Wasser."
-   }
+   },
+   "propagation": [
+    "division"
+   ]
   },
   {
    "id": "echeverie",
@@ -751,8 +801,14 @@
     "problems": [
      "Zu viel Wasser: das häufigste Problem"
     ],
-    "about": "Sukkulente aus dem Nordosten Mexikos, die dichte Rosetten bildet. Von Spätwinter bis Sommer erscheinen auffällige Blütenstiele. Sie mag flache Töpfe und sonnige, trockene Plätze."
-   }
+    "about": "Sukkulente aus dem Nordosten Mexikos, die dichte Rosetten bildet. Von Spätwinter bis Sommer erscheinen auffällige Blütenstiele. Sie mag flache Töpfe und sonnige, trockene Plätze.",
+    "propagation_note": "Leicht über Stecklinge, einzelne Blätter oder abgetrennte Kindel."
+   },
+   "propagation": [
+    "division",
+    "leaf_cutting",
+    "offsets"
+   ]
   },
   {
    "id": "drachenbaum",
@@ -808,7 +864,10 @@
     "size": "bis 180 cm",
     "note": "Fluoridempfindlich: destilliertes oder fluoridfreies Wasser verwenden. Auch fressende Insekten können Probleme machen.",
     "about": "Langsam wachsender, trockenheitsverträglicher Strauch aus Madagaskar und Mauritius. Ältere Blätter biegen sich nach unten (reflexa), die Varietät angustifolia hat besonders schmale Blätter. Er kommt mit wenig Dünger aus."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "yucca",
@@ -861,8 +920,14 @@
     ],
     "size": "drinnen deutlich kompakter als draußen",
     "note": "Normale Zimmertemperatur und -luftfeuchte reichen.",
-    "about": "Großer, aufrechter Strauch oder kleiner Baum aus Mittelamerika. Anders als andere Yuccas hat sie keine stechenden Blattspitzen. Ihr früherer Name Yucca elephantipes spielte auf den dicken Stamm an, der an einen Elefantenfuß erinnert."
-   }
+    "about": "Großer, aufrechter Strauch oder kleiner Baum aus Mittelamerika. Anders als andere Yuccas hat sie keine stechenden Blattspitzen. Ihr früherer Name Yucca elephantipes spielte auf den dicken Stamm an, der an einen Elefantenfuß erinnert.",
+    "propagation_note": "Über Stecklinge oder die Schösslinge am Stammfuß."
+   },
+   "propagation": [
+    "stem_cutting",
+    "seed",
+    "offsets"
+   ]
   },
   {
    "id": "phalaenopsis",
@@ -912,7 +977,8 @@
     ],
     "note": "Großblumige weiße Sorten brauchen im Herbst eine Woche lang nachts etwa 13 °C, um Blütenrispen anzusetzen. Morgens mit zimmerwarmem Wasser gießen, gut abtropfen lassen.",
     "about": "Die beliebteste Orchidee im Handel, heimisch im tropischen Asien und Nordostaustralien. In der Natur wächst sie als Aufsitzerpflanze auf Bäumen. Der Name kommt aus dem Griechischen und heißt „mottenähnlich“, wegen der Form der Blüten."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "elefantenfuss",
@@ -953,7 +1019,8 @@
     ],
     "note": "Mag trockene Winter und kommt sogar mit Heizungsluft gut zurecht.",
     "about": "Langsam wachsende Pflanze aus Mexiko, die dort in kargen, steinigen Böden lichter Wälder wächst. In der Natur wird sie bis zu 9 m hoch, im Topf etwa 2 m. Ihr verdickter Stammfuß speichert Wasser, darum verträgt sie Trockenheit sehr gut."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "schusterpalme",
@@ -1006,7 +1073,8 @@
     ],
     "note": "Keine ernsthaften Schädlingsprobleme laut Quelle.",
     "about": "Immergrüne Staude aus Japan, die in aufrechten Horsten aus einem Rhizom wächst. Ihre englischen Namen „Gusseisenpflanze“ und „Kneipenpflanze“ verdankt sie ihrer Robustheit gegen Vernachlässigung. Sie gedeiht auch im tiefen Schatten."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "ufopflanze",
@@ -1053,8 +1121,13 @@
      "Wurzelfäule: zu viel Wasser"
     ],
     "note": "Mag mittlere bis hohe Luftfeuchte, kommt aber mit normaler Zimmerluft aus. Keine kalte Zugluft, nicht an die Heizung.",
-    "about": "Kompakte Staude aus der Provinz Yunnan im Süden Chinas, wo sie in schattigen, kühlen Bergregionen wächst. Sie gehört zu den Brennnesselgewächsen. Die Stiele setzen mitten unter den runden Blättern an, darum wirken sie wie schwebende Seerosenblätter."
-   }
+    "about": "Kompakte Staude aus der Provinz Yunnan im Süden Chinas, wo sie in schattigen, kühlen Bergregionen wächst. Sie gehört zu den Brennnesselgewächsen. Die Stiele setzen mitten unter den runden Blättern an, darum wirken sie wie schwebende Seerosenblätter.",
+    "propagation_note": "Über Kindel oder Stecklinge, am besten im Frühling oder Frühsommer, wenn sie kräftig wächst."
+   },
+   "propagation": [
+    "stem_cutting",
+    "offsets"
+   ]
   },
   {
    "id": "schwertfarn",
@@ -1109,7 +1182,8 @@
     ],
     "note": "Am liebsten 16–21 °C und hohe Luftfeuchte, z. B. in Küche oder Bad.",
     "about": "Farn aus dem tropischen und subtropischen Amerika, der am Boden oder auf Bäumen wächst. Der Artname exaltata heißt „sehr hoch“. Er braucht hohe Luftfeuchte, darum fühlt er sich in Küche oder Bad wohl."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "monstera-adansonii",
@@ -1160,7 +1234,10 @@
     ],
     "note": "Braucht eine Kletterhilfe (Moosstab, Spalier). Kälter als 10 °C und kalte Zugluft vermeiden. Saft kann die Haut reizen.",
     "about": "Kletterpflanze aus den Regenwäldern von Mexiko bis Südamerika. Mit Luftwurzeln hält sie sich an Bäumen fest, um zum Licht zu kommen. Ihre Blätter haben ovale Löcher, durch die Licht nach unten fällt."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "alocasia",
@@ -1209,8 +1286,13 @@
      "Wurzelfäule und bakterielle Stängelfäule: zu viel Wasser"
     ],
     "note": "Hybride aus A. longiloba × A. sanderi; im Handel oft als „Alocasia amazonica“ oder Sorte 'Polly'. Nicht unter 16 °C.",
-    "about": "Hybride aus Alocasia longiloba und Alocasia sanderi, gezüchtet vom französischen Gärtner Chantrier in Mortefontaine. Daher kommt der Name mortfontanensis. Typisch sind die großen, pfeilförmigen, dunkelgrünen Blätter mit leuchtend silbrig-weißen Adern."
-   }
+    "about": "Hybride aus Alocasia longiloba und Alocasia sanderi, gezüchtet vom französischen Gärtner Chantrier in Mortefontaine. Daher kommt der Name mortfontanensis. Typisch sind die großen, pfeilförmigen, dunkelgrünen Blätter mit leuchtend silbrig-weißen Adern.",
+    "propagation_note": "Durch Abtrennen und Teilen der Seitentriebe."
+   },
+   "propagation": [
+    "division",
+    "offsets"
+   ]
   },
   {
    "id": "paradiesvogelblume",
@@ -1260,7 +1342,10 @@
     ],
     "note": "Nachts gemäßigt, etwa 13–18 °C.",
     "about": "Horstbildende Pflanze aus Südafrika, deren große graugrüne Blätter aus unterirdischen Rhizomen wachsen. Berühmt ist ihr Blütenstand, der wie ein Vogelkopf aussieht. Sie kann über das ganze Jahr verteilt immer wieder blühen."
-   }
+   },
+   "propagation": [
+    "division"
+   ]
   },
   {
    "id": "kentia",
@@ -1311,7 +1396,10 @@
     ],
     "note": "Sehr robust: verträgt wenig Licht, Staub, Heizungsluft und Trockenheit.",
     "about": "Palme, die nur auf der Lord-Howe-Insel zwischen Australien und Neuseeland natürlich vorkommt; nach ihr ist auch die Gattung benannt. Sie hat einen einzelnen Stamm mit gefiederten Wedeln. Sie kommt mit wenig Licht aus."
-   }
+   },
+   "propagation": [
+    "seed"
+   ]
   },
   {
    "id": "peperomie",
@@ -1366,7 +1454,11 @@
     ],
     "note": "Verträgt keine starke Zugluft.",
     "about": "Aufrechte, buschige Pflanze aus dem tropischen Amerika, die bis zu 60 cm hoch wird. Sie gehört zu den Pfeffergewächsen. Kennzeichen sind die glänzenden, löffelartig gewölbten Blätter an oft rosa getönten Stielen."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "leaf_cutting"
+   ]
   },
   {
    "id": "zebrakraut",
@@ -1421,8 +1513,12 @@
      "Untere Blätter fallen ab, Farbe verblasst: zu wenig Licht"
     ],
     "note": "Am wohlsten bei 18–24 °C. Im Frühling kräftig zurückschneiden; Stecklinge bewurzeln leicht. Saft kann die Haut reizen.",
-    "about": "Kriechende und hängende Staude von Mexiko bis Kolumbien aus der Familie der Commelinagewächse. Die Blätter sind grün, weiß und silbern gestreift und unten violett. Der Artname zebrina heißt „zebragestreift“."
-   }
+    "about": "Kriechende und hängende Staude von Mexiko bis Kolumbien aus der Familie der Commelinagewächse. Die Blätter sind grün, weiß und silbern gestreift und unten violett. Der Artname zebrina heißt „zebragestreift“.",
+    "propagation_note": "Die Triebe bewurzeln sich an den Knoten; beim Zurückschneiden fallen gleich Stecklinge an."
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "wachsblume",
@@ -1478,7 +1574,10 @@
     ],
     "note": "Blütenstiele (Sporne) nicht abschneiden, sie blühen jahrelang wieder. Blüht meist erst ab 2–3 Jahren. Topf nur wenig größer wählen.",
     "about": "Rankende Aufsitzerpflanze aus Südostasien, Japan und Taiwan. Der Artname carnosa heißt „fleischig“ und meint die dicken, sukkulenten Blätter. In der Natur wächst sie auf Bäumen, darum braucht sie lockere, schnell abtrocknende Erde."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "birkenfeige",
@@ -1541,7 +1640,10 @@
      "Verträgt keine Kälte und keine Zugluft"
     ],
     "about": "Feigenbaum aus Südostasien und Nordaustralien, der in der Natur 12 bis 15 m hoch wird. Im Zimmer bleibt er meist bei 0,6 bis 3 m. Er reagiert empfindlich auf Lichtwechsel: Nach einem Umzug wirft er oft Blätter ab."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "dieffenbachie",
@@ -1600,7 +1702,12 @@
     ],
     "note": "Stark giftig (Schweregrad hoch): Saft lähmt Mund und Stimmbänder. Handschuhe tragen, außer Reichweite von Kindern und Tieren. Keine kalte Zugluft.",
     "about": "Aufrechte Staude aus Mittel- und Südamerika aus der Familie der Aronstabgewächse. Ihre großen glänzenden Blätter sind cremeweiß oder gelb gefleckt. Benannt ist sie nach J. F. Dieffenbach; im Zimmer blüht sie selten."
-   }
+   },
+   "propagation": [
+    "division",
+    "stem_cutting",
+    "root_cutting"
+   ]
   },
   {
    "id": "kroton",
@@ -1657,7 +1764,8 @@
     "size": "drinnen bis 90 cm",
     "note": "Giftig für Menschen; der Saft reizt Haut und Schleimhäute und färbt Stoffe dauerhaft. Für Haustiere nennt die Quelle keine Angabe.",
     "about": "Immergrüner Strauch aus der Familie der Wolfsmilchgewächse aus Malaysia, dem Pazifik und Nordaustralien. Die Wildform ist grün, die Hunderte Sorten haben bunte Blätter in vielen Formen. Im Zimmer wird er etwa 90 cm hoch."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "gebetspflanze",
@@ -1713,7 +1821,10 @@
     ],
     "note": "Verträgt keine trockene Luft, keine Kälte und keine kalte Zugluft. Faltet nachts die Blätter.",
     "about": "Tropische Pflanze aus Brasilien aus der Familie der Pfeilwurzgewächse. Nachts falten sich die gemusterten Blätter nach oben wie betende Hände. Neue Blätter erscheinen zuerst als eingerollte Röhre."
-   }
+   },
+   "propagation": [
+    "root_cutting"
+   ]
   },
   {
    "id": "flamingoblume",
@@ -1774,7 +1885,11 @@
     ],
     "note": "Mag 18–27 °C und 60–80 % Luftfeuchte; keine kalte Zugluft. Alle 2–3 Jahre im Frühling umtopfen.",
     "about": "Pflanze aus den feuchten Regenwäldern von Kolumbien und Ecuador, wo sie auf Bäumen wächst. Die glänzende, herzförmige „Blüte“ ist ein Hochblatt in Rot, Rosa, Orange oder Weiß mit aufrechtem Kolben. Im Zimmer wird sie 30 bis 45 cm hoch."
-   }
+   },
+   "propagation": [
+    "division",
+    "stem_cutting"
+   ]
   },
   {
    "id": "syngonium",
@@ -1828,7 +1943,12 @@
     ],
     "note": "Junge Pflanzen sind buschig, ältere ranken. Wer die Pfeilblätter behalten will, schneidet lange Triebe ab.",
     "about": "Tropische Pflanze aus Süd- und Mittelamerika aus der Familie der Aronstabgewächse, die bis etwa 1,8 m klettert. Junge Pflanzen wachsen buschig, ältere ranken. Sie hat grüne oder bunte, lang gestielte Blätter."
-   }
+   },
+   "propagation": [
+    "division",
+    "stem_cutting",
+    "layering"
+   ]
   },
   {
    "id": "strahlenaralie",
@@ -1880,7 +2000,11 @@
     ],
     "note": "Laut Quelle für Hunde und Katzen ernsthaft giftig (alle Pflanzenteile). Im Topf 120–180 cm hoch.",
     "about": "Immergrüner Strauch aus Taiwan und Hainan aus der Familie der Araliengewächse. Im Freien wird er in Florida 3 bis 4,5 m hoch, im Topf 1,2 bis 1,8 m. Die Blätter stehen wie die Speichen eines Schirms."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "seed"
+   ]
   },
   {
    "id": "bergpalme",
@@ -1929,7 +2053,8 @@
     "size": "Stämme drinnen bis 150 cm, meist kleiner",
     "note": "Gegen Spinnmilben helfen Besprühen und Abwischen mit feuchtem Tuch. Fruchtfleisch kann die Haut reizen.",
     "about": "Kleine Palme aus dem Unterholz der Wälder von Südmexiko bis Honduras. Ihr Gattungsname bedeutet etwa „Geschenk vom Boden“, der Artname elegans „elegant“. Sie verträgt auch wenig Licht."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "geldbaum",
@@ -1977,8 +2102,13 @@
     "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [],
     "note": "Mag durchschnittliche bis kühle Zimmertemperaturen. Probleme und Schädlinge nennt die Quelle nicht.",
-    "about": "Sukkulenter Strauch aus Südafrika aus der Familie der Dickblattgewächse. Crassus heißt „dick“, ovata „eiförmig“, beides beschreibt die fleischigen Blätter. Mit den Jahren wächst er wie ein kleiner Baum."
-   }
+    "about": "Sukkulenter Strauch aus Südafrika aus der Familie der Dickblattgewächse. Crassus heißt „dick“, ovata „eiförmig“, beides beschreibt die fleischigen Blätter. Mit den Jahren wächst er wie ein kleiner Baum.",
+    "propagation_note": "Lässt sich leicht über Blattstecklinge vermehren."
+   },
+   "propagation": [
+    "stem_cutting",
+    "leaf_cutting"
+   ]
   },
   {
    "id": "haworthie",
@@ -2033,8 +2163,15 @@
      "Verbrannte Blätter: direkte Sonne"
     ],
     "note": "Am wohlsten bei 16–27 °C; nicht unter 10 °C. Kann bis zu 50 Jahre alt werden.",
-    "about": "Sukkulente aus der Kapregion Südafrikas, die langsam wächst und bis zu 50 Jahre alt werden kann. In der Natur steckt sie oft halb im Sand. Der Artname attenuata heißt „verdünnt“, weil die Blätter in feinen Spitzen auslaufen."
-   }
+    "about": "Sukkulente aus der Kapregion Südafrikas, die langsam wächst und bis zu 50 Jahre alt werden kann. In der Natur steckt sie oft halb im Sand. Der Artname attenuata heißt „verdünnt“, weil die Blätter in feinen Spitzen auslaufen.",
+    "propagation_note": "Kindel abtrennen; Blattstecklinge gehen auch, Samen nur selten."
+   },
+   "propagation": [
+    "division",
+    "leaf_cutting",
+    "seed",
+    "offsets"
+   ]
   },
   {
    "id": "weihnachtskaktus",
@@ -2086,7 +2223,11 @@
     ],
     "note": "Für die Blüte ab Mitte September: tags hell, nachts 13–18 °C und mindestens 13 Stunden ungestörte Dunkelheit. Im Handel heißen sowohl S. × buckleyi als auch S. truncata „Weihnachtskaktus“.",
     "about": "Gezüchtete Hybride aus zwei Schlumbergera-Arten, entstanden in den 1840er-Jahren in einer englischen Gärtnerei. Er ist ein Kaktus, der auf Bäumen wächst, und hat hängende Triebe. Seine leuchtenden Blüten erscheinen in der Weihnachtszeit."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "grafting"
+   ]
   },
   {
    "id": "duftender-drachenbaum",
@@ -2144,7 +2285,10 @@
     ],
     "note": "Am liebsten 21–27 °C, möglichst nicht unter 10 °C. Fluoridfreies Wasser verwenden und Salze monatlich ausspülen.",
     "about": "Langsam wachsender Strauch aus dem tropischen Afrika. Mit seinem hohen, unverzweigten Stamm und den breiten Blättern erinnert er an eine Maispflanze, daher der englische Name „corn plant“. Der Artname fragrans verweist auf die süß duftenden Blüten."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "nestfarn",
@@ -2199,7 +2343,8 @@
     ],
     "note": "Ideal 16–21 °C; unter 4 °C stirbt er. Ein Untersetzer mit nassen Kieseln erhöht die Luftfeuchte.",
     "about": "Tropischer Farn aus Südostasien und Australien, der in Regenwäldern auf Baumstämmen und Ästen wächst. Seine breiten, hellgrünen Wedel erinnern an Bananenblätter. Trockene Luft und Frost verträgt er nicht."
-   }
+   },
+   "propagation": null
   },
   {
    "id": "leuchterblume",
@@ -2258,7 +2403,12 @@
     "size": "Ranken hängen etwa 90 cm herab",
     "note": "Steht gern eng im Topf; erst umtopfen, wenn nötig.",
     "about": "Sukkulente Hängepflanze aus dem südlichen Afrika mit dunkelgrünen, silbrig gezeichneten Herzblättern. Entlang der Triebe bilden sich kleine Knollen wie Perlen, daher der englische Name „Rosenkranz“. Berühren sie Erde, wachsen daraus neue Pflanzen."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "layering",
+    "seed"
+   ]
   },
   {
    "id": "erbsenpflanze",
@@ -2316,8 +2466,13 @@
      "Verbrannte Blätter: direkte Sonne"
     ],
     "note": "Im Sommer 21–27 °C, im Winter am besten kühl bei 10–16 °C. Wird nach einigen Jahren kahl: dann aus Stecklingen neu ziehen.",
-    "about": "Sukkulente Hängepflanze aus der Kapregion Südafrikas. Ihre kleinen, runden Blätter sehen aus wie Perlen an einer Schnur. Sie hängt gern aus Ampeln über den Topfrand."
-   }
+    "about": "Sukkulente Hängepflanze aus der Kapregion Südafrikas. Ihre kleinen, runden Blätter sehen aus wie Perlen an einer Schnur. Sie hängt gern aus Ampeln über den Topfrand.",
+    "propagation_note": "Am einfachsten über Stecklinge: ein 8–13 cm langes Triebstück nehmen und ein paar Knoten mit Erde bedecken, dort bilden sich Wurzeln. Einzelne Blätter auf die Erde legen geht auch, ist aber langsamer und unsicherer."
+   },
+   "propagation": [
+    "stem_cutting",
+    "seed"
+   ]
   },
   {
    "id": "fittonie",
@@ -2375,7 +2530,10 @@
     ],
     "note": "Mag durchschnittliche bis kühle Zimmertemperatur. Flache Wurzeln, kleiner Topf reicht.",
     "about": "Kriechende Pflanze aus den Regenwäldern Südamerikas, die dort etwa 20 cm hoch wird. Sie bleibt klein und eignet sich für Topf oder Ampel. Benannt ist sie nach den Schwestern Elizabeth und Sarah Mary Fitton, die 1817 ein Botanikbuch schrieben."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "usambaraveilchen",
@@ -2442,7 +2600,10 @@
     ],
     "note": "Am besten 16–27 °C, gleichmäßig. Kein sehr kaltes Wasser, keine trockene Luft. Braucht nährstoffreiche Erde, um immer wieder zu blühen.",
     "about": "Beliebte Blühpflanze aus Tansania aus der Familie der Gesneriengewächse. Ihre Blüten sind rot, violett, blau, weiß oder rosa. Der Artname bedeutet „mit Veilchenblüte“."
-   }
+   },
+   "propagation": [
+    "leaf_cutting"
+   ]
   },
   {
    "id": "flammendes-kaethchen",
@@ -2501,7 +2662,10 @@
     ],
     "note": "Für neue Blüten im Herbst und Winter mindestens 6 Wochen lang täglich 14 Stunden völlige Dunkelheit. Nachts um 16 °C, tags um 21 °C.",
     "about": "Blühende Sukkulente aus dem Nordosten Madagaskars aus der Familie der Dickblattgewächse. Benannt ist sie nach dem deutschen Gärtner Robert Blossfeld, der sie in Madagaskar entdeckte und nach Europa brachte. Pralle Mittagssonne kann ihre Blätter verbrennen."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "glueckskastanie",
@@ -2555,7 +2719,12 @@
     ],
     "note": "Mag 18–24 °C und feuchte Luft. Laut Quelle ein Problem für Katzen; die Samen gelten als möglicherweise giftig.",
     "about": "Baum aus Sümpfen, Flussufern und Regenwäldern von Südmexiko bis Brasilien. Der Artname aquatica heißt „im Wasser lebend“. In der Natur wird sie bis zu 18 m hoch, im Zimmer meist 1,8 bis 2,4 m; die biegsamen Stämme werden oft geflochten."
-   }
+   },
+   "propagation": [
+    "stem_cutting",
+    "layering",
+    "seed"
+   ]
   },
   {
    "id": "gefleckte-efeutute",
@@ -2615,7 +2784,10 @@
     ],
     "note": "Am besten 18–29 °C; kühle Luft verträgt sie nicht. Rankt hängend oder an einem Stab.",
     "about": "Kletterpflanze aus Bangladesch und dem Malaiischen Archipel aus der Familie der Aronstabgewächse. Die dunkelgrünen Blätter sind silbrig gefleckt. In der Natur klettert sie mit Haftwurzeln bis zu 3 m an Baumstämmen hoch."
-   }
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "weihnachtsstern",
@@ -2674,8 +2846,12 @@
      "Brüchige Triebe: vorsichtig behandeln"
     ],
     "note": "Am besten 18–21 °C, weg von Heizung, Kamin und kalter Zugluft. Milchsaft kann bei Latexallergie Reaktionen auslösen. Für eine neue Färbung ab Ende September täglich 16 Stunden Dunkelheit und 8 Stunden helles Licht.",
-    "about": "Strauch aus der Familie der Wolfsmilchgewächse aus Mexiko und Guatemala, der dort bis zu 3 m hoch wird. Anfang des 19. Jahrhunderts brachte ihn der Botschafter Joel R. Poinsett in die USA. Der Artname pulcherrima heißt „die Schönste“."
-   }
+    "about": "Strauch aus der Familie der Wolfsmilchgewächse aus Mexiko und Guatemala, der dort bis zu 3 m hoch wird. Anfang des 19. Jahrhunderts brachte ihn der Botschafter Joel R. Poinsett in die USA. Der Artname pulcherrima heißt „die Schönste“.",
+    "propagation_note": "Stecklinge im Frühsommer schneiden, mit Bewurzelungshormon, in eine Mischung aus Torf, Perlit und Vermiculit."
+   },
+   "propagation": [
+    "stem_cutting"
+   ]
   },
   {
    "id": "alpenveilchen",
@@ -2734,8 +2910,13 @@
      "Schwache Pflanze, kleine Blüten, blasse Blätter: zu wenig Licht"
     ],
     "note": "Blüht von Winter bis Frühling und ruht im Sommer, also umgekehrt zu den meisten Zimmerpflanzen: im Sommer weniger gießen, ab Herbst wieder normal. Mag es kühl (um 18 °C). Die Knolle ist giftig.",
-    "about": "Staude, die aus einer Knolle wächst, heimisch von Algerien bis zum östlichen Mittelmeer. Ihre Blätter sind herzförmig, die duftenden Blüten weiß, rosa, rot oder lila. Sie blüht vom Winter bis zum Frühling und ruht im Sommer."
-   }
+    "about": "Staude, die aus einer Knolle wächst, heimisch von Algerien bis zum östlichen Mittelmeer. Ihre Blätter sind herzförmig, die duftenden Blüten weiß, rosa, rot oder lila. Sie blüht vom Winter bis zum Frühling und ruht im Sommer.",
+    "propagation_note": "Wird über Samen oder Teilung vermehrt; das Teilen ist heikel, weil die Knolle leicht fault."
+   },
+   "propagation": [
+    "division",
+    "seed"
+   ]
   }
  ]
 }

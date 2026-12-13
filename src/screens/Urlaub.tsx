@@ -7,7 +7,7 @@ import ScreenHeader from '../components/ScreenHeader'
 import PlantImage from '../components/PlantImage'
 import { DoodleSuitcase } from '../components/Doodle'
 import { useToast } from '../components/Toast'
-import { db, type Plant, type Room } from '../db/db'
+import { db, isRooting, type Plant, type Room } from '../db/db'
 import { generalRules, getSpecies, type Species } from '../data/species'
 import { addDays, daysBetween, parseIso } from '../lib/dates'
 import { useToday } from '../lib/useToday'
@@ -23,7 +23,7 @@ const fmtLong = (iso: string) => longFmt.format(parseIso(iso))
 interface Row { plant: Plant; species: Species; room?: Room; plan: PlantPlan }
 
 /** Checklist for the days before leaving; only advice the app can back up. */
-function checklist(trip: Trip, rows: Row[], needHelp: Row[]): { id: string; text: string }[] {
+function checklist(trip: Trip, rows: Row[], needHelp: Row[], cuttings: Plant[]): { id: string; text: string }[] {
   const items = [{ id: 'water', text: `Am ${fmt(prepDay(trip))} alle Pflanzen mit der Fingerprobe prüfen und gießen, wo die Erde trocken ist. Der Plan geht davon aus.` }]
   const warmest = rows.filter((r) => r.species.tempMinC !== null).sort((a, b) => b.species.tempMinC! - a.species.tempMinC!)[0]
   if (warmest) {
@@ -37,6 +37,9 @@ function checklist(trip: Trip, rows: Row[], needHelp: Row[]): { id: string; text
   const humid = rows.filter((r) => r.species.humidity?.startsWith('hoch'))
   if (humid.length >= 2) {
     items.push({ id: 'humid', text: `Pflanzen mit hohem Feuchtebedarf an einen hellen Platz zusammenstellen: ${humid.map((r) => r.plant.nickname).join(', ')}.` })
+  }
+  if (cuttings.length) {
+    items.push({ id: 'cuttings', text: `Ableger im Blick behalten: ${cuttings.map((p) => p.nickname).join(', ')}. Für sie gibt es keinen Gießplan, sag deiner Pflanzensitterin oder deinem Pflanzensitter, worauf sie achten sollen.` })
   }
   if (needHelp.length) {
     items.push({ id: 'sheet', text: 'Pflegezettel teilen oder ausdrucken.' })
@@ -142,7 +145,8 @@ export default function Urlaub() {
   const rows: Row[] = []
   for (const plant of data.plants) {
     const species = getSpecies(plant.speciesId)
-    if (!species) continue
+    // Ableger still rooting have no watering schedule; they are listed in the checklist instead.
+    if (!species || isRooting(plant)) continue
     rows.push({ plant, species, room: data.rooms.find((r) => r.id === plant.roomId), plan: undefined as unknown as PlantPlan })
   }
   const plan = planTrip(rows.map((r) => ({
@@ -152,7 +156,7 @@ export default function Urlaub() {
   const needHelp = plan.needHelp.map((p) => ({ ...rowById.get(p.id)!, plan: p }))
   const alone = plan.alone.map((p) => ({ ...rowById.get(p.id)!, plan: p }))
   const all = [...needHelp, ...alone]
-  const items = checklist(trip, all, needHelp)
+  const items = checklist(trip, all, needHelp, data.plants.filter((p) => isRooting(p)))
   const phase = tripPhase(trip, today)
   const done = new Set(trip.done ?? [])
   const toggle = (id: string) => {

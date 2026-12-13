@@ -87,4 +87,16 @@ describe('botanical name typesetting', async () => {
       expect(s.about.length, s.id).toBeLessThan(400)
     }
   })
+  it('names only known propagation methods, and has a guide for every cutting method used', async () => {
+    const { METHOD_ORDER, CUTTING_METHODS, methodSteps } = await import('./propagation')
+    for (const s of species) {
+      if (s.propagation === null) continue
+      expect(s.propagation.length, s.id).toBeGreaterThan(0)
+      for (const m of s.propagation) {
+        expect(METHOD_ORDER, s.id).toContain(m)
+        if (CUTTING_METHODS.has(m)) expect(methodSteps[m], m).toBeDefined()
+      }
+    }
+    expect(getSpecies('efeutute')?.propagation).toEqual(['stem_cutting'])
+  })
 })

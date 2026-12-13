@@ -106,3 +106,12 @@ Points worth knowing:
 - **Sizes** are only given where the source names an indoor or pot size; outdoor sizes from the wild were not used.
 
 Tools and rules for adding plants later: `scripts/datacheck/README.md`.
+
+
+## Vermehrung (Dez. 2026)
+
+- `propagation`: die Methoden aus dem Feld „Propagation Strategy“ der jeweiligen NC-State-Pflanzenseite (Teilung, Stecklinge, Blattstecklinge, Absenker, Wurzelstecklinge, Samen, Veredeln). „Kindel“ zusätzlich dort, wo der Seitentext Offsets, Pups, Plantlets oder Suckers nennt (Grünlilie, Ufopflanze, Haworthie, Echeverie, Yucca, Alocasia).
+- Keine Angabe (null) bei Schusterpalme, Nestfarn, Elefantenfuß, Bergpalme, Kroton, Schwertfarn und Phalaenopsis: Deren Seiten nennen keine Methode.
+- `de.propagation_note`: nur wo die Pflanzenseite selbst einen Tipp gibt (13 Pflanzen), in eigenen Worten.
+- Anleitungen (Steckling, Blattsteckling, Kindel, Teilung, Absenker, Stammstücke, Blattstücke beim Bogenhanf) und Pflege während der Bewurzelung: zusammengefasst aus dem NC State Extension Gardener Handbook, Kapitel 13 „Propagation“ (https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation). Die älteren Einzelpublikationen zu Stecklingen sind dort zurückgezogen.
+- Bewurzeln im Wasserglas behandelt die Quelle nicht; die App sagt das, statt Pflegetipps zu erfinden.

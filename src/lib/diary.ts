@@ -1,5 +1,5 @@
 /** Diary presentation: labels, icons, colours and milestones. No database access. */
-import { DoodleCamera, DoodleCan, DoodleDrop, DoodleLeaf, DoodleNote, DoodleProblem, DoodleRepot, DoodleSprout, type DoodleIcon } from '../components/Doodle'
+import { DoodleCamera, DoodleCan, DoodleDrop, DoodleLeaf, DoodleNote, DoodlePot, DoodleProblem, DoodleRepot, DoodleSprout, type DoodleIcon } from '../components/Doodle'
 import type { DiaryEntry, DiaryType } from '../db/db'
 import { daysBetween, parseIso, toIso } from './dates'
 
@@ -12,6 +12,8 @@ export const diaryMeta: Record<DiaryType, { label: string; icon: DoodleIcon }> =
   photo: { label: 'Foto', icon: DoodleCamera },
   problem: { label: 'Problem', icon: DoodleProblem },
   note: { label: 'Notiz', icon: DoodleNote },
+  cutting: { label: 'Ableger', icon: DoodleSprout },
+  rooted: { label: 'Wurzeln & eingetopft', icon: DoodlePot },
 }
 
 /** Types the user adds by hand, in the order the form shows them. */

@@ -678,3 +678,32 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .hanging-plant__sway { transform-origin: 50px 0; animation: plant-sway 7s ease-in-out infinite; }
 @keyframes plant-sway { 0%, 100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.6deg); } }
 @media (prefers-reduced-motion: reduce) { .hanging-plant__sway { animation: none; } }
+
+/* Ableger */
+.origin-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.origin-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 6px; border: 1.5px solid var(--linie); border-radius: var(--radius-card); background: var(--karte); color: var(--moos); text-align: center; cursor: pointer; font: inherit; }
+.origin-tile:disabled { opacity: 0.45; cursor: not-allowed; }
+.origin-tile--on { border-color: var(--moos); background: var(--salbei-hell); }
+.origin-tile__icon { width: 40px; height: 38px; border-radius: var(--pebble-2); background: var(--salbei); color: var(--tinte); display: flex; align-items: center; justify-content: center; }
+.origin-tile:nth-child(2) .origin-tile__icon { border-radius: var(--pebble-3); transform: rotate(-3deg); }
+.origin-tile:nth-child(3) .origin-tile__icon { border-radius: var(--pebble-4); transform: rotate(3deg); background: var(--senf); }
+.origin-tile__title { font-family: var(--font-brand); font-weight: 650; font-size: 15px; }
+.origin-tile__sub { font-size: 11.5px; color: var(--moos-2); line-height: 1.3; }
+.pick-row__image { width: 38px; height: 44px; flex-shrink: 0; border-radius: 19px 19px 8px 8px; }
+.propagation { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.propagation__title { display: flex; align-items: center; gap: 6px; margin: 0; }
+.link-button { padding: 0; border: 0; background: none; color: var(--wasser-text); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+:root[data-theme="dark"] .link-button { color: var(--frost); }
+.source-link { color: var(--moos-2); }
+.howto { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.howto__block { font-size: 14px; line-height: 1.5; }
+.howto__title { font-weight: 700; margin-bottom: 2px; }
+.howto__block ol, .howto__block ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 3px; }
+.cutting-card { display: flex; flex-direction: column; gap: 12px; }
+.cutting-card__head { display: flex; gap: 12px; align-items: flex-start; }
+.cutting-card__icon { flex-shrink: 0; width: 46px; height: 44px; border-radius: var(--pebble-1); background: var(--salbei); color: var(--tinte); display: flex; align-items: center; justify-content: center; transform: rotate(-3deg); }
+.cutting-card__title { font-family: var(--font-brand); font-weight: 650; font-size: 19px; line-height: 1.2; }
+.cutting-card__pot { display: flex; flex-direction: column; gap: 14px; }
+.chip--sprout { background: var(--salbei); color: var(--tinte); }
+.family-line { margin: 0; color: var(--moos-2); }
+.plant-card__rooting { font-size: 11.5px; font-weight: 600; color: var(--moos-2); }

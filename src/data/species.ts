@@ -4,6 +4,7 @@
  * Care data is never invented here: null in the data means "keine Angabe in der Quelle".
  */
 import raw from '../../data/plants.json'
+import type { PropagationMethod } from './propagation'
 import de from '../../data/plants.de.json'
 import { fertPlanFor, type FertPlan } from './fertilize'
 
@@ -41,6 +42,10 @@ export interface Species {
   note?: string
   /** A few sentences about the plant (origin, growth, name), written from its source page. */
   about: string
+  /** Propagation methods named on the source page; null when it names none. */
+  propagation: PropagationMethod[] | null
+  /** Plant-specific propagation tip from the source page. */
+  propagationNote?: string
   source: string
   sourceExtra?: string
 }
@@ -48,7 +53,7 @@ export interface Species {
 type RawPlant = (typeof raw.plants)[number] & {
   cultivar_of?: string
   source_extra?: string
-  de: { light: string; water_rule: string; fertilize: string; problems: string[]; size?: string; note?: string; about: string }
+  de: { light: string; water_rule: string; fertilize: string; problems: string[]; size?: string; note?: string; about: string; propagation_note?: string }
 }
 
 const deDict = de as unknown as {
@@ -98,6 +103,8 @@ function toSpecies(p: RawPlant): Species {
     pests: p.pests.map(pest),
     note: p.de.note,
     about: p.de.about,
+    propagation: (p.propagation as PropagationMethod[] | null) ?? null,
+    propagationNote: p.de.propagation_note,
     source: p.source,
     sourceExtra: p.source_extra,
   }

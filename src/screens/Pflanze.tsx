@@ -10,7 +10,8 @@ import WaterActions from '../components/WaterActions'
 import FertCard from '../components/FertCard'
 import DiaryTimeline from '../components/DiaryTimeline'
 import { useToast } from '../components/Toast'
-import { db, potMaterialLabel } from '../db/db'
+import { db, isRooting, potMaterialLabel } from '../db/db'
+import { CuttingCard, PropagationInfo } from '../components/Propagation'
 import { entriesOf } from '../db/diary'
 import { milestones } from '../lib/diary'
 import { deletePlant } from '../db/repo'
@@ -40,12 +41,15 @@ export default function Pflanze() {
     const plant = await db.plants.get(id)
     const room = plant ? await db.rooms.get(plant.roomId) : undefined
     const entries = await entriesOf(id)
-    return { plant, room, entries }
+    // Family: the plant this Ableger came from, and Ableger taken from this plant.
+    const parent = plant?.parentId ? await db.plants.get(plant.parentId) : undefined
+    const children = await db.plants.filter((p) => p.parentId === id).toArray()
+    return { plant, room, entries, parent, children }
   }, [id])
   const photoUrl = usePhotoUrl(data?.plant?.photo)
 
   if (!data) return null
-  const { plant, room, entries } = data
+  const { plant, room, entries, parent, children } = data
   if (!plant) {
     return (
       <>
@@ -115,9 +119,13 @@ export default function Pflanze() {
 
       <div className="chip-row">
         <span className="chip">{room?.name ?? 'Ohne Raum'}</span>
-        <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>
+        {isRooting(plant) ? (
+          <span className="chip chip--sprout">Ableger</span>
+        ) : (
+          <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>
+        )}
         {plant.onWindowsill && <span className="chip">Fensterbank</span>}
-        {!plant.pot.drainage && (
+        {!plant.pot.drainage && !isRooting(plant) && (
           <span className="chip chip--warn"><TriangleAlert size={14} aria-hidden="true" /> Kein Abzugsloch</span>
         )}
         {s?.toxicToPets && (
@@ -135,6 +143,21 @@ export default function Pflanze() {
           </span>
         </p>
       )}
+
+      {(parent || plant.cutting?.from || children.length > 0) && !isRooting(plant) && (
+        <p className="family-line small">
+          {parent && <>Ableger von <Link to={`/pflanze/${parent.id}`} className="link">{parent.nickname}</Link>. </>}
+          {!parent && plant.cutting?.from && <>Ableger von {plant.cutting.from}. </>}
+          {children.length > 0 && (
+            <>
+              {children.length === 1 ? 'Ableger: ' : `${children.length} Ableger: `}
+              {children.map((c, i) => <span key={c.id}>{i > 0 && ', '}<Link to={`/pflanze/${c.id}`} className="link">{c.nickname}</Link></span>)}
+            </>
+          )}
+        </p>
+      )}
+
+      {s && isRooting(plant) && <CuttingCard plant={plant} s={s} parent={parent} today={today} />}
 
       {s && status && (
         <section className="card">
@@ -179,7 +202,9 @@ export default function Pflanze() {
         </section>
       )}
 
-      {s && <FertCard plant={plant} species={s} today={today} />}
+      {s && !isRooting(plant) && <FertCard plant={plant} species={s} today={today} />}
+
+      {s && !isRooting(plant) && <PropagationInfo s={s} plantId={plant.id} />}
 
       <div className="diary-actions">
         <Link to={`/pflanze/${plant.id}/eintrag?typ=photo`} className="button button--outline">
