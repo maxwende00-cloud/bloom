@@ -55,6 +55,8 @@ export interface Plant {
   parentId?: string
   /** Rooting state of an Ableger. While rootedOn is unset it is rooting: no watering or fertilizer reminders. */
   cutting?: CuttingInfo
+  /** Position in the Regal, set by dragging (older plants: none, ordered by createdAt). */
+  sortOrder?: number
   /** The example plant added on a fresh install. */
   isExample?: boolean
   createdAt: number

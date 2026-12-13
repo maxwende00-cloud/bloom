@@ -1,25 +1,42 @@
-import { useState } from 'react'
+import { useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
+import {
+  DndContext, KeyboardSensor, MouseSensor, TouchSensor, closestCenter, useSensor, useSensors, type DragEndEvent,
+} from '@dnd-kit/core'
+import { SortableContext, arrayMove, rectSortingStrategy, sortableKeyboardCoordinates, useSortable } from '@dnd-kit/sortable'
+import { CSS } from '@dnd-kit/utilities'
 import { DoodlePlus, DoodlePot } from '../components/Doodle'
 import ScreenHeader from '../components/ScreenHeader'
 import EmptyState from '../components/EmptyState'
 import PlantImage from '../components/PlantImage'
 import { db, isRooting, type Plant, type Room } from '../db/db'
 import { rootingText } from '../db/cutting'
-import { allRooms } from '../db/repo'
+import { allRooms, regalOrder, saveRegalOrder } from '../db/repo'
 import { getSpecies } from '../data/species'
 import WaterBar from '../components/WaterBar'
 import { statusOf } from '../db/watering'
 import { useToday } from '../lib/useToday'
 import Latin from '../components/Latin'
 
-function PlantCard({ plant, roomName }: { plant: Plant; roomName?: string }) {
+function PlantCard({ plant, roomName, justDragged }: { plant: Plant; roomName?: string; justDragged: React.RefObject<boolean> }) {
   const s = getSpecies(plant.speciesId)
   const today = useToday()
   const status = statusOf(plant, today)
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id: plant.id })
+  const style: CSSProperties = { transform: CSS.Transform.toString(transform), transition }
   return (
-    <Link to={`/pflanze/${plant.id}`} className="plant-card">
+    <Link
+      ref={setNodeRef}
+      style={style}
+      to={`/pflanze/${plant.id}`}
+      className={`plant-card${isDragging ? ' plant-card--dragging' : ''}`}
+      // A drag ends with a click on the card: do not open the plant then.
+      onClick={(e) => { if (justDragged.current) e.preventDefault() }}
+      {...attributes}
+      {...listeners}
+      aria-roledescription="verschiebbare Pflanze"
+    >
       <PlantImage photo={plant.photo} className="plant-card__image" seed={plant.id} />
       <div>
         <div className="plant-name plant-name--sm">{plant.nickname}{plant.isExample && <span className="tag tag--example">Beispiel</span>}</div>
@@ -36,10 +53,20 @@ function PlantCard({ plant, roomName }: { plant: Plant; roomName?: string }) {
 
 export default function Regal() {
   const data = useLiveQuery(async () => {
-    const [rooms, plants] = await Promise.all([allRooms(), db.plants.orderBy('createdAt').toArray()])
-    return { rooms, plants }
+    const [rooms, plants] = await Promise.all([allRooms(), db.plants.toArray()])
+    return { rooms, plants: plants.sort((a, b) => regalOrder(a) - regalOrder(b)) }
   }, [])
   const [filter, setFilter] = useState<string>('alle')
+  // Order shown while a drop is being saved, so the card does not jump back for a moment.
+  const [pending, setPending] = useState<string[] | null>(null)
+  const justDragged = useRef(false)
+
+  // Touch: hold still for a moment, then drag (a quick swipe still scrolls). Mouse: hold or drag a little.
+  const sensors = useSensors(
+    useSensor(TouchSensor, { activationConstraint: { delay: 350, tolerance: 8 } }),
+    useSensor(MouseSensor, { activationConstraint: { delay: 250, tolerance: 6 } }),
+    useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
+  )
 
   const addButton = (
     <Link to="/regal/neu" className="fab" aria-label="Pflanze hinzufügen">
@@ -49,7 +76,10 @@ export default function Regal() {
 
   if (!data) return <ScreenHeader kicker="Deine Pflanzen" title="Regal" />
 
-  const { rooms, plants } = data
+  const { rooms } = data
+  const plants = pending
+    ? pending.map((id) => data.plants.find((p) => p.id === id)).filter((p): p is Plant => Boolean(p))
+    : data.plants
   if (plants.length === 0) {
     return (
       <>
@@ -69,15 +99,32 @@ export default function Regal() {
     )
   }
 
-  // Only rooms that hold plants; plants whose room is gone land in "Ohne Raum".
-  const groups: { room: Pick<Room, 'id' | 'name'>; plants: Plant[] }[] = rooms
-    .map((room) => ({ room, plants: plants.filter((p) => p.roomId === room.id) }))
-    .filter((g) => g.plants.length > 0)
-  const orphans = plants.filter((p) => !rooms.some((r) => r.id === p.roomId))
-  if (orphans.length) groups.push({ room: { id: '_none', name: 'Ohne Raum' }, plants: orphans })
+  // Rooms that hold plants (for the tabs); plants whose room is gone count as "Ohne Raum".
+  const roomOf = (p: Plant): Pick<Room, 'id' | 'name'> => rooms.find((r) => r.id === p.roomId) ?? { id: '_none', name: 'Ohne Raum' }
+  const tabs: { room: Pick<Room, 'id' | 'name'>; count: number }[] = []
+  for (const r of [...rooms, { id: '_none', name: 'Ohne Raum' }]) {
+    const count = plants.filter((p) => roomOf(p).id === r.id).length
+    if (count) tabs.push({ room: r, count })
+  }
+  const active = tabs.some((t) => t.room.id === filter) ? filter : 'alle'
+  const shown = active === 'alle' ? plants : plants.filter((p) => roomOf(p).id === active)
 
-  const active = groups.some((g) => g.room.id === filter) ? filter : 'alle'
-  const shown = active === 'alle' ? groups : groups.filter((g) => g.room.id === active)
+  async function onDragEnd({ active: a, over }: DragEndEvent) {
+    justDragged.current = true
+    window.setTimeout(() => { justDragged.current = false }, 0)
+    if (!over || a.id === over.id) return
+    // Reorder the visible cards, then put them back into the slots they held in the full order,
+    // so filtering by room and sorting inside it keeps the other rooms' order.
+    const visibleIds = shown.map((p) => p.id)
+    const moved = arrayMove(visibleIds, visibleIds.indexOf(String(a.id)), visibleIds.indexOf(String(over.id)))
+    const visibleSet = new Set(visibleIds)
+    let k = 0
+    const all = plants.map((p) => (visibleSet.has(p.id) ? moved[k++] : p.id))
+    setPending(all)
+    navigator.vibrate?.(10)
+    await saveRegalOrder(all)
+    setPending(null)
+  }
 
   return (
     <>
@@ -87,33 +134,46 @@ export default function Regal() {
         aside={addButton}
       />
 
-      {groups.length > 1 && (
+      {tabs.length > 1 && (
         <div className="room-tabs" role="tablist" aria-label="Räume">
           <button type="button" role="tab" aria-selected={active === 'alle'} className={`room-tab${active === 'alle' ? ' room-tab--on' : ''}`} onClick={() => setFilter('alle')}>
             Alle · {plants.length}
           </button>
-          {groups.map((g) => (
+          {tabs.map((t) => (
             <button
-              key={g.room.id}
+              key={t.room.id}
               type="button"
               role="tab"
-              aria-selected={active === g.room.id}
-              className={`room-tab${active === g.room.id ? ' room-tab--on' : ''}`}
-              onClick={() => setFilter(g.room.id)}
+              aria-selected={active === t.room.id}
+              className={`room-tab${active === t.room.id ? ' room-tab--on' : ''}`}
+              onClick={() => setFilter(t.room.id)}
             >
-              {g.room.name} · {g.plants.length}
+              {t.room.name} · {t.count}
             </button>
           ))}
         </div>
       )}
 
-      {/* One continuous grid, filled left to right, then the next row. Plants stay sorted by room;
-          with more than one room each card names its room (the tabs above filter by room). */}
-      <div className="plant-grid">
-        {shown.flatMap((g) => g.plants.map((p) => (
-          <PlantCard key={p.id} plant={p} roomName={groups.length > 1 && active === 'alle' ? g.room.name : undefined} />
-        )))}
-      </div>
+      {/* One continuous grid in your own order (hold a card and drag to rearrange). With more than
+          one room each card names its room; the tabs above filter by room. */}
+      <DndContext
+        sensors={sensors}
+        collisionDetection={closestCenter}
+        onDragStart={() => navigator.vibrate?.(8)}
+        onDragEnd={onDragEnd}
+        accessibility={{
+          screenReaderInstructions: { draggable: 'Leertaste drücken, um die Pflanze aufzunehmen; mit den Pfeiltasten verschieben, Leertaste zum Ablegen, Escape zum Abbrechen.' },
+        }}
+      >
+        <SortableContext items={shown.map((p) => p.id)} strategy={rectSortingStrategy}>
+          <div className="plant-grid">
+            {shown.map((p) => (
+              <PlantCard key={p.id} plant={p} justDragged={justDragged} roomName={tabs.length > 1 && active === 'alle' ? roomOf(p).name : undefined} />
+            ))}
+          </div>
+        </SortableContext>
+      </DndContext>
+      {shown.length > 1 && <p className="muted small center">Gedrückt halten und ziehen, um deine Pflanzen umzustellen.</p>}
     </>
   )
 }

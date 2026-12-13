@@ -56,3 +56,14 @@ export async function deleteRoom(id: string, moveTo?: string): Promise<void> {
     await db.rooms.delete(id)
   })
 }
+
+/** Order key for the Regal: the dragged position, else when the plant was added. */
+export const regalOrder = (p: Plant): number => p.sortOrder ?? p.createdAt
+
+/** Save a new Regal order (all plant ids, first to last). */
+export async function saveRegalOrder(ids: string[]): Promise<void> {
+  await db.transaction('rw', db.plants, async () => {
+    const plants = await db.plants.bulkGet(ids)
+    await db.plants.bulkPut(plants.flatMap((p, i) => (p ? [{ ...p, sortOrder: i }] : [])))
+  })
+}

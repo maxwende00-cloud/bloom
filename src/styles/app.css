@@ -746,3 +746,25 @@ a.tox-list__value { text-decoration: underline; text-underline-offset: 3px; }
 .room-row__name { font-family: var(--font-brand); font-weight: 650; font-size: 17px; }
 .room-row .icon-button { background: var(--papier); }
 .timeline__tools { display: inline-flex; gap: 2px; }
+
+/* Regal: rearrange by holding and dragging */
+.plant-card { touch-action: manipulation; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.plant-card img { -webkit-user-drag: none; pointer-events: none; }
+.plant-card--dragging { position: relative; z-index: 5; transform-origin: center; box-shadow: 0 14px 30px rgba(58, 68, 41, 0.28); scale: 1.04; rotate: -1.5deg; cursor: grabbing; }
+:root[data-theme="dark"] .plant-card--dragging { box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55); }
+
+/* Wünsche: suggestions */
+.suggestions { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.suggestions__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.suggestions__head p { margin: 2px 0 0; }
+.suggestions__title { margin: 0; font-family: var(--font-brand); font-weight: 650; font-size: 20px; }
+.suggestions .icon-button { background: var(--karte); flex-shrink: 0; }
+.suggestion-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.suggestion { display: flex; gap: 12px; background: var(--karte); border-radius: var(--radius-card); padding: 12px; border: 1.5px dashed var(--linie); }
+.suggestion__image { width: 64px; height: 76px; flex-shrink: 0; border-radius: 32px 32px 12px 12px; }
+.suggestion__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.suggestion__name { font-family: var(--font-brand); font-weight: 650; font-size: 17px; color: inherit; text-decoration: none; }
+.suggestion__reason { margin: 4px 0 6px; font-size: 13.5px; line-height: 1.45; }
+.suggestion__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.suggestion__foot .button { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; }
+.chip--xs { padding: 2px 8px; font-size: 11px; }

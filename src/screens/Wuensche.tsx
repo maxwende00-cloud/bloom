@@ -11,6 +11,7 @@ import { getSpecies } from '../data/species'
 import { checkFit } from '../lib/fit'
 import { getPets } from '../lib/settings'
 import Latin from '../components/Latin'
+import Suggestions from '../components/Suggestions'
 
 export default function Wuensche() {
   const wishes = useLiveQuery(allWishes, [])
@@ -35,6 +36,7 @@ export default function Wuensche() {
           text="Merke dir Pflanzen aus dem Lexikon, mit Zielpreis und Notiz. Bloom prüft, ob sie zu dir und deinen Pflanzen passen."
           action={<Link to="/wuensche/neu" className="button button--primary">Ersten Wunsch merken</Link>}
         />
+        <Suggestions owned={owned} wishedIds={new Set()} pets={pets} />
       </>
     )
   }
@@ -74,6 +76,7 @@ export default function Wuensche() {
         })}
       </ul>
       <p className="muted small center-text">Gekauft? Öffne den Wunsch und tippe auf „Gekauft“. Dann zieht die Pflanze ins Regal und deine Notiz wird ihr erster Tagebucheintrag.</p>
+      <Suggestions owned={owned} wishedIds={new Set(wishes.map((w) => w.speciesId))} pets={pets} />
     </>
   )
 }
