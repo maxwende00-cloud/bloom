@@ -1,5 +1,6 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronRight, Monitor, Moon, Sun } from 'lucide-react'
+import { ChevronRight, Monitor, Moon, Pencil, Sun } from 'lucide-react'
 import { DoodleBook, DoodleFlower } from '../components/Doodle'
 import ScreenHeader from '../components/ScreenHeader'
 import BackupCard from '../components/BackupCard'
@@ -21,6 +22,9 @@ export default function Profil() {
   const [pets, setPets] = usePets()
   const [name, setName] = useName()
   const shown = name.trim()
+  const [editing, setEditing] = useState(false)
+  const [draft, setDraft] = useState('')
+  const save = () => { setName(draft.trim()); setEditing(false) }
   return (
     <>
       <ScreenHeader kicker={shown ? `Hallo, ${shown}!` : 'Einstellungen'} title="Profil" />
@@ -29,20 +33,39 @@ export default function Profil() {
         <span className="profile-card__avatar" aria-hidden="true">
           {shown ? shown[0].toUpperCase() : <DoodleFlower size={30} />}
         </span>
-        <label className="field profile-card__field">
-          <span className="field__label">Dein Name</span>
-          <input
-            className="input"
-            type="text"
-            value={name}
-            maxLength={NAME_MAX}
-            autoComplete="given-name"
-            placeholder="Wie heißt du?"
-            onChange={(e) => setName(e.target.value)}
-            onBlur={(e) => setName(e.target.value.trim())}
-          />
-          <span className="field__hint">Bloom begrüßt dich damit auf der Heute-Seite. Bleibt nur auf diesem Gerät.</span>
-        </label>
+        {shown && !editing ? (
+          <>
+            <div className="profile-card__who">
+              <div className="profile-card__name">{shown}</div>
+              <div className="muted small">Dein Profil auf diesem Gerät</div>
+            </div>
+            <button type="button" className="icon-button profile-card__edit" aria-label="Namen ändern" onClick={() => { setDraft(shown); setEditing(true) }}>
+              <Pencil size={18} aria-hidden="true" />
+            </button>
+          </>
+        ) : (
+          <form
+            className="field profile-card__field"
+            onSubmit={(e) => { e.preventDefault(); save() }}
+          >
+            <label className="field__label" htmlFor="profile-name">Dein Name</label>
+            <div className="inline-add">
+              <input
+                id="profile-name"
+                className="input"
+                type="text"
+                value={draft}
+                maxLength={NAME_MAX}
+                autoComplete="given-name"
+                autoFocus={editing}
+                placeholder="Wie heißt du?"
+                onChange={(e) => setDraft(e.target.value)}
+              />
+              <button type="submit" className="button button--primary" disabled={!draft.trim() && !shown}>Fertig</button>
+            </div>
+            <span className="field__hint">Bloom begrüßt dich damit auf der Heute-Seite. Bleibt nur auf diesem Gerät.</span>
+          </form>
+        )}
       </section>
 
       <nav className="menu" aria-label="Profil">
