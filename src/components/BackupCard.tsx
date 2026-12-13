@@ -6,7 +6,7 @@ import { db } from '../db/db'
 import { createBackup, importBackup, lastBackupAt, markBackupDone, type ImportMode } from '../db/backup'
 import { BackupError, countPhotos, parseBackup, type BackupData, type BackupSettings } from '../lib/backup'
 import type { ThemePref } from '../lib/theme'
-import { getPets, setPets } from '../lib/settings'
+import { getName, getPets, setName, setPets } from '../lib/settings'
 
 const dateFmt = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
 const timeFmt = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })
@@ -44,7 +44,7 @@ export default function BackupCard({ theme, onTheme }: { theme: ThemePref; onThe
     setBusy(true)
     setError(undefined)
     try {
-      const file = await createBackup({ theme, pets: getPets() })
+      const file = await createBackup({ theme, pets: getPets(), name: getName() || undefined })
       if (how === 'share') {
         await navigator.share({ files: [file], title: 'Bloom-Backup' })
       } else {
@@ -84,6 +84,7 @@ export default function BackupCard({ theme, onTheme }: { theme: ThemePref; onThe
       await importBackup(pending.data, mode)
       if (mode === 'replace' && pending.settings.theme) onTheme(pending.settings.theme)
       if (mode === 'replace' && pending.settings.pets) setPets(pending.settings.pets)
+      if (pending.settings.name && (mode === 'replace' || !getName())) setName(pending.settings.name)
       toast(`Backup geladen: ${n(pending.data.plants.length, 'Pflanze', 'Pflanzen')}`)
       setPending(undefined)
     } catch {

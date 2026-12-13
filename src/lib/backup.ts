@@ -21,6 +21,7 @@ export interface BackupData {
 export interface BackupSettings {
   theme?: ThemePref
   pets?: Pets
+  name?: string
 }
 
 /** What sits in the file: same records, photos as data URLs. */
@@ -137,6 +138,8 @@ export function parseBackup(text: string): { data: BackupData; settings: BackupS
   const theme = settings.theme === 'light' || settings.theme === 'dark' || settings.theme === 'system' ? settings.theme : undefined
   const pets = settings.pets === 'none' || settings.pets === 'cat' || settings.pets === 'dog' || settings.pets === 'both' ? settings.pets : undefined
 
+  const name = isStr(settings.name) && settings.name.trim() ? settings.name.trim().slice(0, 30) : undefined
+
   return {
     data: {
       rooms: rooms as Room[],
@@ -144,7 +147,7 @@ export function parseBackup(text: string): { data: BackupData; settings: BackupS
       diary: (diary as Serialized<DiaryEntry>[]).map((e) => withPhotoIn<DiaryEntry>(e)),
       wishlist: wishlist as Wish[],
     },
-    settings: { theme, pets },
+    settings: { theme, pets, name },
     exportedAt: isStr(json.exportedAt) ? json.exportedAt : '',
   }
 }

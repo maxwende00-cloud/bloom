@@ -13,7 +13,7 @@ import { statusOf } from '../db/watering'
 import { useToday } from '../lib/useToday'
 import Latin from '../components/Latin'
 
-function PlantCard({ plant }: { plant: Plant }) {
+function PlantCard({ plant, roomName }: { plant: Plant; roomName?: string }) {
   const s = getSpecies(plant.speciesId)
   const today = useToday()
   const status = statusOf(plant, today)
@@ -23,6 +23,7 @@ function PlantCard({ plant }: { plant: Plant }) {
       <div>
         <div className="plant-name plant-name--sm">{plant.nickname}{plant.isExample && <span className="tag tag--example">Beispiel</span>}</div>
         <div className="latin-name latin-name--sm">{s ? <Latin name={s.nameLatin} /> : 'Unbekannte Art'}</div>
+        {roomName && <div className="plant-card__room">{roomName}</div>}
       </div>
       {status && <WaterBar status={status} today={today} />}
     </Link>
@@ -102,14 +103,13 @@ export default function Regal() {
         </div>
       )}
 
-      {shown.map((g) => (
-        <section key={g.room.id} className="room-group" aria-label={g.room.name}>
-          <h2 className="section-label">{g.room.name}</h2>
-          <div className="plant-grid">
-            {g.plants.map((p) => <PlantCard key={p.id} plant={p} />)}
-          </div>
-        </section>
-      ))}
+      {/* One continuous grid, filled left to right, then the next row. Plants stay sorted by room;
+          with more than one room each card names its room (the tabs above filter by room). */}
+      <div className="plant-grid">
+        {shown.flatMap((g) => g.plants.map((p) => (
+          <PlantCard key={p.id} plant={p} roomName={groups.length > 1 && active === 'alle' ? g.room.name : undefined} />
+        )))}
+      </div>
     </>
   )
 }

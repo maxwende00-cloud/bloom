@@ -60,3 +60,8 @@ export function relativeDay(iso: string, today = todayIso()): string {
 export function formatToday(iso: string): string {
   return parseIso(iso).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })
 }
+
+/** "So., 13. Dez." where space is short (next to a greeting). */
+export function formatTodayShort(iso: string): string {
+  return parseIso(iso).toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })
+}

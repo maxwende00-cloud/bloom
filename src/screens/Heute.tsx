@@ -14,8 +14,9 @@ import { fertStatusOf } from '../db/fertilizing'
 import type { FertStatus } from '../lib/fertilizing'
 import { getSpecies, type Species } from '../data/species'
 import { dueReason } from '../lib/explain'
-import { formatToday, relativeDay } from '../lib/dates'
+import { formatToday, formatTodayShort, relativeDay } from '../lib/dates'
 import { useToday } from '../lib/useToday'
+import { getName } from '../lib/settings'
 import { seasonPhase, type SeasonPhase, type WaterStatus } from '../lib/watering'
 import { num } from '../lib/format'
 import Latin from '../components/Latin'
@@ -84,6 +85,7 @@ function WaterRoomButton({ items, roomName }: { items: Item[]; roomName: string 
 
 export default function Heute() {
   const today = useToday()
+  const greetName = getName()
   const data = useLiveQuery(async () => {
     const [plants, rooms, todays] = await Promise.all([
       db.plants.toArray(),
@@ -97,7 +99,7 @@ export default function Heute() {
   const winterish = phase === 'winter' || phase === 'to-winter'
   const header = (
     <ScreenHeader
-      kicker={formatToday(today)}
+      kicker={greetName ? `Hallo ${greetName}! · ${formatTodayShort(today)}` : formatToday(today)}
       title="Heute"
       aside={
         <span className={`season-chip ${winterish ? 'season-chip--winter' : 'season-chip--summer'}`}>
@@ -158,7 +160,7 @@ export default function Heute() {
 
   const title =
     plantsWaiting > 0
-      ? `${plantsWaiting} ${plantsWaiting === 1 ? 'Pflanze braucht' : 'Pflanzen brauchen'} dich`
+      ? `${plantsWaiting} ${plantsWaiting === 1 ? 'Pflanze braucht' : 'Pflanzen brauchen'} dich!`
       : done > 0 ? 'Alles erledigt für heute' : 'Heute hat niemand Durst'
 
   return (

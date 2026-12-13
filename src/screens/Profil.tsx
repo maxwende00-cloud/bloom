@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
 import { ChevronRight, Monitor, Moon, Sun } from 'lucide-react'
-import { DoodleBook } from '../components/Doodle'
+import { DoodleBook, DoodleFlower } from '../components/Doodle'
 import ScreenHeader from '../components/ScreenHeader'
 import BackupCard from '../components/BackupCard'
 import InstallCard from '../components/InstallCard'
 import { species } from '../data/species'
 import { useThemePref, type ThemePref } from '../lib/theme'
-import { petsLabel, usePets, type Pets } from '../lib/settings'
+import { NAME_MAX, petsLabel, useName, usePets, type Pets } from '../lib/settings'
 
 const petOptions: Pets[] = ['none', 'cat', 'dog', 'both']
 
@@ -19,9 +19,31 @@ const themes: { value: ThemePref; label: string; icon: typeof Sun }[] = [
 export default function Profil() {
   const [theme, setTheme] = useThemePref()
   const [pets, setPets] = usePets()
+  const [name, setName] = useName()
+  const shown = name.trim()
   return (
     <>
-      <ScreenHeader kicker="Einstellungen" title="Profil" />
+      <ScreenHeader kicker={shown ? `Hallo, ${shown}!` : 'Einstellungen'} title="Profil" />
+
+      <section className="card profile-card">
+        <span className="profile-card__avatar" aria-hidden="true">
+          {shown ? shown[0].toUpperCase() : <DoodleFlower size={30} />}
+        </span>
+        <label className="field profile-card__field">
+          <span className="field__label">Dein Name</span>
+          <input
+            className="input"
+            type="text"
+            value={name}
+            maxLength={NAME_MAX}
+            autoComplete="given-name"
+            placeholder="Wie heißt du?"
+            onChange={(e) => setName(e.target.value)}
+            onBlur={(e) => setName(e.target.value.trim())}
+          />
+          <span className="field__hint">Bloom begrüßt dich damit auf der Heute-Seite. Bleibt nur auf diesem Gerät.</span>
+        </label>
+      </section>
 
       <nav className="menu" aria-label="Profil">
         <Link to="/lexikon" className="menu__item">
