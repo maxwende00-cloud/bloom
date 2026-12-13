@@ -130,3 +130,24 @@ Clinitox ist die tiermedizinische Giftpflanzen-Datenbank des Instituts für Vete
   - Kroton (giftig), Gebetspflanze, Nestfarn, Leuchterblume (ungiftig): NC State ohne Angabe, Clinitox füllt die Lücke.
 - Regel in der App: Warnung, wenn Clinitox giftig sagt oder die Quellen uneins sind; die Lexikon-Seite zeigt beide Einstufungen.
 - Pflegedaten: Clinitox enthält nur Giftigkeit. Eine vergleichbare deutschsprachige, wissenschaftliche Quelle mit Pflegeangaben pro Art gibt es nicht; die Pflegedaten bleiben bei NC State (und UW-Madison).
+
+
+## 14 weitere Pflanzen: Monstera, Calathea, Alocasia (Dez. 2026)
+
+Gleiches Vorgehen wie bei den ersten 50: Seite heruntergeladen und ganz gelesen, Felder nach den Regeln oben, Namen per Skript von der Seite (names-from-pages.mjs) und gegen den Catalogue of Life geprüft (alle 14 angenommen), Texte auf Deutsch in eigenen Worten.
+
+| Pflanze | Quelle |
+| --- | --- |
+| Silber-Monstera (*Monstera siltepecana*), *Monstera epipremnoides*, Mini-Monstera (*Rhaphidophora tetrasperma*) | NC State |
+| Pfauenpflanze (*Goeppertia makoyana*), *G. roseopicta*, Zebra-Korbmarante (*G. zebrina*), *G. ornata*, *G. crocata*, *G. insignis* (Handel: Calathea lancifolia), *G. rufibarba*, *G. warszewiczii* | NC State |
+| *Alocasia* 'Calidora', *Alocasia sarawakensis* 'Yucatan Princess' | NC State |
+| *Alocasia* 'Frydek' | Missouri Botanical Garden Plant Finder (taxonid 263576); Giftigkeit von der NC-State-Gattungsseite *Alocasia* |
+
+Hinweise:
+- Deutsche Namen: Für keine der 14 Arten gibt es einen Artikel in der deutschen Wikipedia. Verwendet sind die im Handel üblichen Namen (oft „Calathea …“), sonst der Name der Quelle.
+- *Monstera epipremnoides*: Das Feld „Propagation Strategy“ sagt Blattstecklinge, der Text der Seite Stecklinge; übernommen ist der Text.
+- *Goeppertia roseopicta*: Die Seite übersetzt den Artnamen als „zebra-striped“; das stimmt nicht (roseopicta = „rosa bemalt“). Die Namensdeutung ist deshalb weggelassen.
+- *Goeppertia ornata*: Tippfehler der Quelle im Sortennamen ('Roseolineata' ohne öffnendes Anführungszeichen) korrigiert.
+- *Calathea crocata* ist bei Clinitox als ungiftig verzeichnet (stimmt mit NC State überein); die anderen 13 sind dort nicht verzeichnet.
+- Neue Düngeregel „alle 1–2 Monate im Frühling und Sommer“ ('Calidora', steht so auf der Seite).
+- Nicht aufgenommen: *Alocasia macrorrhizos* (4–5 m, keine Zimmerpflanze); *A. × amazonica* 'Polly' ist bereits Sorte des Pfeilblatts. Für *Alocasia zebrina*, *A. cucullata* und Monstera 'Albo Variegata' gab es keine geeignete Quellseite.

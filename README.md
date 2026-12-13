@@ -6,6 +6,6 @@ Pflanzen-App: Regal, Gießplan mit Sommer/Winter, Düngeerinnerungen, Tagebuch, 
 
 - CLAUDE.md — rules and decisions for Claude
 - docs/konzept.md — full concept
-- data/plants.json — Lexikon with 50 plants, each checked against its source (report: docs/datencheck.md)
+- data/plants.json — Lexikon with 64 plants, each checked against its source (report: docs/datencheck.md)
 - design/ — tokens and mockups
 - START.md — what to type first

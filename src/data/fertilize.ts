@@ -36,6 +36,7 @@ export const fertPlans: Record<string, FertPlan> = {
   'half strength twice a month or quarter strength weekly': {
     kind: 'interval', days: 14, source: 'Zweimal im Monat mit halber Dosis', note: 'Alternativ wöchentlich mit einem Viertel der Dosis.',
   },
+  'every 1-2 months in spring and summer, none in winter': { kind: 'interval', days: 45, source: 'Alle 1–2 Monate im Frühling und Sommer' },
   'regularly in spring and summer': {
     kind: 'interval', days: 45, source: 'Regelmäßig im Frühling und Sommer', note: 'Bloom erinnert nach der allgemeinen Regel alle 1–2 Monate.',
   },

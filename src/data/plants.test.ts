@@ -8,14 +8,15 @@ const plants = raw.plants as Raw[]
 const levels = Object.keys(raw.dryness_check_levels)
 
 describe('plant data', () => {
-  it('has 50 plants with unique ids and Latin names', () => {
-    expect(plants).toHaveLength(50)
-    expect(new Set(plants.map((p) => p.id)).size).toBe(50)
-    expect(new Set(plants.map((p) => p.name_latin)).size).toBe(50)
+  it('has 64 plants with unique ids and Latin names', () => {
+    expect(plants).toHaveLength(64)
+    expect(new Set(plants.map((p) => p.id)).size).toBe(64)
+    expect(new Set(plants.map((p) => p.name_latin)).size).toBe(64)
   })
 
-  it('cites an NC State page for every plant', () => {
-    for (const p of plants) expect(p.source, p.id).toMatch(/^https:\/\/plants\.ces\.ncsu\.edu\/plants\/[a-z0-9-]+\/$/)
+  it('cites an approved source page for every plant (NC State, or Missouri Botanical Garden)', () => {
+    const approved = /^https:\/\/(plants\.ces\.ncsu\.edu\/plants\/[a-z0-9-]+\/|www\.missouribotanicalgarden\.org\/PlantFinder\/PlantFinderDetails\.aspx\?taxonid=\d+)$/
+    for (const p of plants) expect(p.source, p.id).toMatch(approved)
   })
 
   it('has German text for every plant, with matching problem lists', () => {

@@ -751,9 +751,7 @@
   {
    "id": "aloe",
    "name_de": "Echte Aloe",
-   "names_de_alt": [
-    "Aloe vera"
-   ],
+   "names_de_alt": [],
    "name_latin": "Aloe vera",
    "synonyms": [
     "Aloe barbadensis",
@@ -988,9 +986,7 @@
   {
    "id": "phalaenopsis",
    "name_de": "Schmetterlingsorchidee",
-   "names_de_alt": [
-    "Phalaenopsis"
-   ],
+   "names_de_alt": [],
    "name_latin": "Phalaenopsis",
    "synonyms": [
     "Doritaenopsis",
@@ -1678,7 +1674,6 @@
    "id": "birkenfeige",
    "name_de": "Birkenfeige",
    "names_de_alt": [
-    "Ficus benjamina",
     "Benjamini"
    ],
    "name_latin": "Ficus benjamina",
@@ -2369,7 +2364,6 @@
    "id": "duftender-drachenbaum",
    "name_de": "Duftender Drachenbaum",
    "names_de_alt": [
-    "Dracaena fragrans",
     "Dracaena 'Massangeana'"
    ],
    "name_latin": "Dracaena fragrans",
@@ -3088,6 +3082,801 @@
     "grade": "toxic",
     "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0116_bot.htm"
    }
+  },
+  {
+   "id": "silber-monstera",
+   "name_de": "Silber-Monstera",
+   "names_de_alt": [],
+   "name_latin": "Monstera siltepecana",
+   "synonyms": [],
+   "cultivars": [
+    "'El Salvador'"
+   ],
+   "light": "bright, indirect light; direct sun scorches",
+   "water_rule": "Water thoroughly when the top 1-2 inches are dry",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "150-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Yellow leaves: too much or too little water",
+    "Brown tips: low humidity",
+    "Leggy growth: too little light",
+    "Root rot, stem rot, powdery mildew, leaf spot"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/monstera-siltepecana/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Durchdringend gießen, wenn die oberen 2,5–5 cm trocken sind",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gelbe Blätter: zu viel oder zu wenig Wasser",
+     "Braune Spitzen: trockene Luft",
+     "Lange, dünne Triebe: zu wenig Licht",
+     "Wurzel- und Stängelfäule, Mehltau, Blattflecken"
+    ],
+    "size": "150–240 cm",
+    "note": "An einem Moosstab klettert sie hoch und bekommt größere, grünere Blätter mit Löchern; hängend bleiben die Blätter jung und silbrig. Keine kalte Zugluft.",
+    "about": "Kletternde Aufsitzerpflanze aus den Regenwäldern von Südmexiko und Mittelamerika, benannt nach dem Ort Siltepec in Chiapas. Junge Blätter sind silbrig grün mit dunklen Adern; an einer Kletterhilfe werden sie größer, grüner und bekommen Löcher."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "monstera-epipremnoides",
+   "name_de": "Monstera epipremnoides",
+   "names_de_alt": [],
+   "name_latin": "Monstera epipremnoides",
+   "synonyms": [],
+   "cultivars": [
+    "'Esqueleto'"
+   ],
+   "light": "bright indirect or dappled light; direct sun burns the leaves",
+   "water_rule": "Moist, well-drained, rich soil; rainwater or filtered water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "180-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Burned leaves: direct sun",
+    "Yellow leaves: too much or too little water"
+   ],
+   "pests": [
+    "whiteflies",
+    "spider mites",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/monstera-epipremnoides/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt oder gefiltert; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige, humose Erde; am besten Regen- oder gefiltertes Wasser",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Verbrannte Blätter: direkte Sonne",
+     "Gelbe Blätter: zu viel oder zu wenig Wasser"
+    ],
+    "size": "180–240 cm",
+    "note": "Selten im Handel und bei Sammlern begehrt. Am liebsten 18–27 °C, keine Zugluft; Blätter ab und zu feucht abwischen.",
+    "about": "Seltene Kletterpflanze aus den Bergwäldern von Costa Rica und Panama. Ihre bis zu 60 cm langen Blätter sind von vielen großen und kleinen Löchern durchbrochen. Der Artname bedeutet „Epipremnum-ähnlich“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "mini-monstera",
+   "name_de": "Mini-Monstera",
+   "names_de_alt": [
+    "Philodendron Ginny"
+   ],
+   "name_latin": "Rhaphidophora tetrasperma",
+   "synonyms": [],
+   "cultivars": [
+    "'Variegata'"
+   ],
+   "light": "bright, indirect light; a little direct sun is tolerated, too much burns",
+   "water_rule": "Water when the top inch of potting mix is dry",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "60-460",
+   "toxic_to_pets": true,
+   "problems": [
+    "Yellow leaves: overwatering or too little light",
+    "Drooping or curling leaves: too little water",
+    "Brown edges and spots: too little water or humidity",
+    "Root rot, bacterial leaf spot"
+   ],
+   "pests": [
+    "spider mites",
+    "fungus gnats",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/rhaphidophora-tetrasperma/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; etwas direkte Sonne geht, zu viel verbrennt die Blätter",
+    "water_rule": "Gießen, wenn die oberen 2,5 cm trocken sind",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gelbe Blätter: zu viel Wasser oder zu wenig Licht",
+     "Hängende oder eingerollte Blätter: zu wenig Wasser",
+     "Braune Ränder und Flecken: zu wenig Wasser oder trockene Luft",
+     "Wurzelfäule, bakterielle Blattflecken"
+    ],
+    "size": "60–460 cm",
+    "note": "Trotz des Namens keine Monstera, aber aus derselben Familie. Mag 60 % Luftfeuchte und eine Kletterhilfe; keine Zugluft. Beim Anfassen Handschuhe tragen.",
+    "about": "Rankpflanze aus Thailand und Malaysia aus der Familie der Aronstabgewächse. Ihre Blätter haben schon früh Schlitze und Löcher und sehen aus wie eine kleine Monstera, daher der Handelsname. Der Artname tetrasperma heißt „viersamig“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "pfauenpflanze",
+   "name_de": "Pfauenpflanze",
+   "names_de_alt": [
+    "Calathea makoyana"
+   ],
+   "name_latin": "Goeppertia makoyana",
+   "synonyms": [
+    "Calathea makoyana",
+    "Maranta makoyana"
+   ],
+   "cultivars": [],
+   "light": "bright indirect light or partial shade; no direct sun, not too dark",
+   "water_rule": "Moist but not wet; distilled or rain water; water less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Curling leaves: too little water or low humidity",
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Scorched leaves: direct sun",
+    "Faded leaf colour: too little light"
+   ],
+   "pests": [
+    "aphids",
+    "scale",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-makoyana/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; keine direkte Sonne, bei zu wenig Licht verblasst die Zeichnung",
+    "water_rule": "Feucht, aber nie nass halten; destilliertes oder Regenwasser; im Winter weniger gießen",
+    "fertilize": "Alle 4 Wochen in der Wachstumszeit, im Winter nicht",
+    "size": "30–60 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen.",
+    "about": "Staude aus den Regenwäldern im Südosten Brasiliens. Die hellen Blätter mit dunkelgrüner Zeichnung erinnern an Pfauenfedern, unten sind sie rötlich-violett. Benannt ist sie nach der belgischen Gärtnerei Jacob-Makoy, die sie in Kultur brachte.",
+    "propagation_note": "Im späten Frühling teilen; alle zwei Jahre geteilt, bleibt sie kräftig.",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Verbrannte Blätter: direkte Sonne",
+     "Verblasste Farbe: zu wenig Licht"
+    ]
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "calathea-roseopicta",
+   "name_de": "Calathea roseopicta",
+   "names_de_alt": [],
+   "name_latin": "Goeppertia roseopicta",
+   "synonyms": [
+    "Calathea roseopicta",
+    "Maranta roseopicta"
+   ],
+   "cultivars": [
+    "'Cynthia'",
+    "'Dottie'",
+    "'Medallion'",
+    "'Rosy'",
+    "'Surprise Star'"
+   ],
+   "light": "bright, indirect light; direct sun scorches, too little light fades the colours",
+   "water_rule": "Moist but not soggy; rain or distilled water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot: wet leaves when watering or poor air circulation",
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Curling leaves: too little water or low humidity",
+    "Faded leaf colour: too little light",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-roseopicta/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt, bei zu wenig Licht verblassen die Farben",
+    "water_rule": "Feucht, aber nicht nass halten; Regen- oder destilliertes Wasser",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "size": "30–60 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen.",
+    "about": "Immergrüne Staude aus den Regenwäldern im Westen Südamerikas und Brasiliens. Auf den dunkelgrünen Blättern liegen rosa und cremeweiße Streifen wie mit dem Pinsel gemalt, die Unterseite ist rötlich-violett.",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Blätter beim Gießen nass gemacht oder zu wenig Luftbewegung",
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Verblasste Farbe: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne"
+    ]
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "zebra-korbmarante",
+   "name_de": "Zebra-Korbmarante",
+   "names_de_alt": [
+    "Calathea zebrina"
+   ],
+   "name_latin": "Goeppertia zebrina",
+   "synonyms": [
+    "Calathea zebrina",
+    "Maranta zebrina"
+   ],
+   "cultivars": [
+    "'Snow White'"
+   ],
+   "light": "bright indirect light or partial shade; direct sun scorches",
+   "water_rule": "Moist, avoid overwatering; distilled or rain water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot: wet leaves when watering or poor air circulation",
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Curling leaves: too little water or low humidity",
+    "Faded leaf colour: too little light",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-zebrina/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feucht halten, aber nicht zu viel gießen; destilliertes oder Regenwasser",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "size": "30–90 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen. Alle zwei Jahre umtopfen.",
+    "about": "Staude aus den Regenwäldern Brasiliens mit samtigen, dunkelgrünen Blättern und hellgrünen Streifen entlang der Adern. Der Artname zebrina heißt „zebraartig gestreift“.",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Blätter beim Gießen nass gemacht oder zu wenig Luftbewegung",
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Verblasste Farbe: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne"
+    ]
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "calathea-ornata",
+   "name_de": "Calathea ornata",
+   "names_de_alt": [],
+   "name_latin": "Goeppertia ornata",
+   "synonyms": [
+    "Calathea ornata",
+    "Maranta ornata"
+   ],
+   "cultivars": [
+    "'Albolineata'",
+    "'Beauty Star'",
+    "'Roseolineata'",
+    "'Sanderiana'"
+   ],
+   "light": "bright indirect light or partial shade; too much direct sun browns the leaves",
+   "water_rule": "Do not overwater, do not let dry out",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Curling leaves: too little water",
+    "Brown leaves: cold draughts, low humidity or too much direct sun",
+    "Leaf spot: wet leaves or poor air circulation",
+    "Root rot: overwatering"
+   ],
+   "pests": [
+    "spider mites",
+    "thrips",
+    "mealybugs",
+    "whiteflies",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-ornata/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; zu viel direkte Sonne bräunt die Blätter",
+    "water_rule": "Weder zu viel gießen noch austrocknen lassen",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "problems": [
+     "Eingerollte Blätter: zu wenig Wasser",
+     "Braune Blätter: kalte Zugluft, trockene Luft oder zu viel Sonne",
+     "Blattflecken: Blätter nass gemacht oder zu wenig Luftbewegung",
+     "Wurzelfäule: zu viel Wasser"
+    ],
+    "size": "30–90 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen.",
+    "about": "Staude aus den Regenwäldern im Südosten Kolumbiens und Südwesten Venezuelas. Die dunkelgrünen Blätter tragen feine rosaweiße Nadelstreifen, unten sind sie violett. Ornata heißt „geschmückt“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "calathea-crocata",
+   "name_de": "Calathea crocata",
+   "names_de_alt": [],
+   "name_latin": "Goeppertia crocata",
+   "synonyms": [
+    "Calathea crocata"
+   ],
+   "cultivars": [
+    "'Afora'",
+    "'Bicajoux'",
+    "'Candela'",
+    "'Tassmania'",
+    "'Ventura'"
+   ],
+   "light": "partial shade",
+   "water_rule": "Evenly moist, not soggy; distilled or rain water",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "50-85",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Curling leaves: low humidity",
+    "Brown leaf edges and tips: fluoride in tap water"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-crocata/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Halbschatten",
+    "water_rule": "Gleichmäßig feucht, nicht nass halten; destilliertes oder Regenwasser",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Eingerollte Blätter: trockene Luft",
+     "Braune Ränder und Spitzen: Fluorid im Leitungswasser"
+    ],
+    "size": "50–85 cm",
+    "note": "Faltet abends die Blätter zusammen. Gleichmäßig 18–27 °C, keine Zugluft. Ein Terrarium oder eine Glashaube hält die Luft feucht.",
+    "about": "Staude aus den Regenwäldern Brasiliens, bekannt für ihre gelb-orangen, flammenartigen Blüten. Die dunkelgrünen Blätter mit gewelltem Rand sind unten purpurrot."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0350_bot.htm"
+   }
+  },
+  {
+   "id": "calathea-lancifolia",
+   "name_de": "Calathea lancifolia",
+   "names_de_alt": [
+    "Klapperschlangenpflanze"
+   ],
+   "name_latin": "Goeppertia insignis",
+   "synonyms": [
+    "Calathea insignis",
+    "Calathea lancifolia",
+    "Goeppertia lancifolia",
+    "Maranta insignis"
+   ],
+   "cultivars": [
+    "'Fun Star'",
+    "'Saint Paul'",
+    "'Silver Lance'"
+   ],
+   "light": "limited sun to bright shade; morning or diffused sun is fine; no full sun",
+   "water_rule": "Evenly moist, not wet, in spring and summer; water less in winter",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "45",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Fungal leaf spots: wet leaves when watering"
+   ],
+   "pests": [
+    "aphids",
+    "scale",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-insignis/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Wenig Sonne bis heller Schatten; Morgensonne oder gefiltertes Licht ist gut, keine volle Sonne",
+    "water_rule": "Im Frühling und Sommer gleichmäßig feucht, nicht nass; im Winter weniger gießen",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken durch Pilze: Blätter beim Gießen nass gemacht"
+    ],
+    "size": "etwa 45 cm",
+    "note": "Faltet abends die Blätter zusammen. 18–24 °C, keine Zugluft und keine plötzlichen Temperaturwechsel.",
+    "about": "Staude aus den Regenwäldern im Südosten Brasiliens, im Handel meist noch als Calathea lancifolia. Die langen, schmalen Blätter mit welligem Rand tragen dunkle Flecken wie eine Klapperschlange; der Artname insignis heißt „bemerkenswert“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "calathea-rufibarba",
+   "name_de": "Calathea rufibarba",
+   "names_de_alt": [],
+   "name_latin": "Goeppertia rufibarba",
+   "synonyms": [
+    "Calathea rufibarba"
+   ],
+   "cultivars": [
+    "'Blue Grass'",
+    "Color Full® Elger Grass",
+    "Color Full® Soft Kitty™",
+    "Color Full® Xena™",
+    "'Tropistar'",
+    "'Wavestar'"
+   ],
+   "light": "bright, indirect light; direct sun scorches, too little light fades the colour",
+   "water_rule": "Moist but not wet; distilled or rain water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot: wet leaves when watering or poor air circulation",
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Curling leaves: too little water or low humidity",
+    "Faded leaf colour: too little light",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-rufibarba/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt, bei zu wenig Licht verblasst die Farbe",
+    "water_rule": "Feucht, aber nicht nass halten; destilliertes oder Regenwasser",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "size": "60–90 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen.",
+    "about": "Staude aus den Regenwäldern Brasiliens. Stiele und Blattunterseiten sind mit rötlichen Härchen bedeckt, daher der Name: rufus heißt „rot“, barba „Bart“.",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Blätter beim Gießen nass gemacht oder zu wenig Luftbewegung",
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Verblasste Farbe: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne"
+    ]
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "calathea-warszewiczii",
+   "name_de": "Calathea warszewiczii",
+   "names_de_alt": [],
+   "name_latin": "Goeppertia warszewiczii",
+   "synonyms": [
+    "Calathea picta",
+    "Calathea warszewiczii",
+    "Maranta picta",
+    "Maranta warszewiczii"
+   ],
+   "cultivars": [],
+   "light": "bright, indirect light; too much direct sun scorches",
+   "water_rule": "Moist, well-drained, never soggy; distilled or rain water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": 18,
+   "humidity": "high (60 %+)",
+   "growth_rate": null,
+   "size_indoor_cm": "90-120",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot: wet leaves when watering or poor air circulation",
+    "Brown leaf edges and tips: low humidity or fluoride in tap water",
+    "Curling leaves: too little water or low humidity",
+    "Faded leaf colour: too little light",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/goeppertia-warszewiczii/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt; zu viel direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feucht, gut durchlässig, nie nass; destilliertes oder Regenwasser",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "size": "90–120 cm",
+    "note": "Faltet abends die Blätter zusammen und öffnet sie morgens wieder. Gleichmäßig 18–24 °C, keine Zugluft; Blätter ab und zu feucht abwischen. Keine plötzlichen Temperaturwechsel.",
+    "about": "Große Staude aus den Wäldern von Costa Rica und Nicaragua. Die weichen, samtigen Blätter haben ein federartiges Muster, unten sind sie violett und dicht behaart. Benannt ist sie nach dem polnischen Pflanzensammler Józef Warszewicz.",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Blätter beim Gießen nass gemacht oder zu wenig Luftbewegung",
+     "Braune Ränder und Spitzen: trockene Luft oder Fluorid im Leitungswasser",
+     "Eingerollte Blätter: zu wenig Wasser oder trockene Luft",
+     "Verblasste Farbe: zu wenig Licht",
+     "Verbrannte Blätter: direkte Sonne"
+    ]
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "alocasia-calidora",
+   "name_de": "Alocasia 'Calidora'",
+   "names_de_alt": [
+    "Elefantenohr"
+   ],
+   "name_latin": "Alocasia 'Calidora'",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "bright, indirect light",
+   "water_rule": "Moist, well-drained soil; water less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "every 1-2 months in spring and summer, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "150-270",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot and leaf spots: overwatering"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/alocasia-calidora/",
+   "propagation": null,
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Feuchte, gut durchlässige Erde; im Winter weniger gießen",
+    "fertilize": "Alle 1–2 Monate im Frühling und Sommer, im Winter nicht",
+    "problems": [
+     "Wurzelfäule und Blattflecken: zu viel Wasser"
+    ],
+    "size": "150–270 cm",
+    "note": "Wird sehr groß, die Blätter können riesig werden. Mag 18–29 °C; keine kalte Zugluft, keine plötzlichen Temperaturwechsel.",
+    "about": "Hybride aus Alocasia odora und der Sorte 'California', gezüchtet von LariAnn Garner in Florida. Sie wächst aufrecht wie eine Vase und bildet riesige, pfeilförmige, hellgrüne Blätter."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "alocasia-yucatan-princess",
+   "name_de": "Alocasia 'Yucatan Princess'",
+   "names_de_alt": [],
+   "name_latin": "Alocasia sarawakensis 'Yucatan Princess'",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "shaded site; partial shade",
+   "water_rule": "Water regularly; less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "regularly in spring and summer",
+   "temp_min_c": 20,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": "120-240",
+   "toxic_to_pets": true,
+   "problems": [
+    "Crown rot, stem rot and other fungal diseases: overwatering"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/alocasia-sarawakensis-yucatan-princess/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Halbschatten bis Schatten",
+    "water_rule": "Regelmäßig gießen, im Winter weniger",
+    "fertilize": "Regelmäßig im Frühling und Sommer",
+    "problems": [
+     "Kronen- und Stängelfäule, Pilzkrankheiten: zu viel Wasser"
+    ],
+    "size": "120–240 cm",
+    "note": "Am wohlsten bei 20–25 °C. Im Topf bleibt sie meist kleiner als im Freien.",
+    "about": "Sorte von Alocasia sarawakensis, deren Wildform aus Borneo stammt. Die glänzenden, gewellten, graugrünen Blätter stehen auf kräftigen ziegelroten Stielen und sind unten weinrot.",
+    "propagation_note": "Über geteilte Wurzelstöcke."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "alocasia-frydek",
+   "name_de": "Alocasia 'Frydek'",
+   "names_de_alt": [],
+   "name_latin": "Alocasia 'Frydek'",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "part shade or filtered sun",
+   "water_rule": "Moist, rich soil; water regularly, less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "regularly in spring and summer",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": null,
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": true,
+   "problems": [],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=263576",
+   "source_extra": "https://plants.ces.ncsu.edu/plants/alocasia/",
+   "propagation": null,
+   "de": {
+    "light": "Halbschatten oder gefilterte Sonne",
+    "water_rule": "Feuchte, humose Erde; regelmäßig gießen, im Winter weniger",
+    "fertilize": "Regelmäßig im Frühling und Sommer",
+    "problems": [],
+    "size": "60–90 cm",
+    "about": "Gezüchtete Auswahl der Pfeilblätter mit samtigen, dunkelgrünen, herzförmigen Blättern und auffällig weißen Adern. Ausgewachsen wird sie bis zu 90 cm hoch und ebenso breit."
+   },
+   "toxicity_ch": null
   }
  ]
 }
