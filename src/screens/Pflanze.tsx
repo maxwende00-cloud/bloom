@@ -1,8 +1,10 @@
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Pencil, PawPrint, Trash2, TriangleAlert } from 'lucide-react'
-import { DoodleBook, DoodleCamera, DoodleDrop, DoodleLeaf, DoodlePlus } from '../components/Doodle'
+import { Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
+import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus } from '../components/Doodle'
+import PlantSketch from '../components/PlantSketch'
+import PhotoViewer from '../components/PhotoViewer'
 import BackButton from '../components/BackButton'
 import WaterActions from '../components/WaterActions'
 import FertCard from '../components/FertCard'
@@ -17,6 +19,9 @@ import { getSpecies } from '../data/species'
 import { sinceText } from '../lib/format'
 import { dueHeading } from '../lib/dates'
 import { useToday } from '../lib/useToday'
+import { seasonPhase } from '../lib/watering'
+
+const isWinterish = (iso: string) => { const p = seasonPhase(iso); return p === 'winter' || p === 'to-winter' }
 import { intervalFormula, seasonOutlook } from '../lib/explain'
 import { usePhotoUrl } from '../lib/usePhotoUrl'
 import Latin from '../components/Latin'
@@ -27,6 +32,8 @@ export default function Pflanze() {
   const navigate = useNavigate()
   const toast = useToast()
   const [confirmDelete, setConfirmDelete] = useState(false)
+  const [viewing, setViewing] = useState(false)
+  const closeViewer = useCallback(() => setViewing(false), [])
   const today = useToday()
 
   const data = useLiveQuery(async () => {
@@ -73,13 +80,18 @@ export default function Pflanze() {
   return (
     <article className="species-detail">
       <div className={`hero${photoUrl ? ' hero--photo' : ''}`}>
-        {photoUrl && <img src={photoUrl} alt={`Foto von ${plant.nickname}`} />}
+        {photoUrl && (
+          <button type="button" className="hero__photo-button" aria-label={`Foto von ${plant.nickname} ganz ansehen`} onClick={() => setViewing(true)}>
+            <img src={photoUrl} alt={`Foto von ${plant.nickname}`} />
+          </button>
+        )}
         <div className="hero__back"><BackButton fallback="/regal" /></div>
         <Link to={`/pflanze/${plant.id}/bearbeiten`} className="icon-button hero__edit" aria-label="Bearbeiten">
           <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
         </Link>
-        {!photoUrl && <DoodleLeaf size={72} strokeWidth={1.25} aria-hidden="true" />}
+        {!photoUrl && <PlantSketch size={110} />}
       </div>
+      {viewing && photoUrl && <PhotoViewer src={photoUrl} alt={`Foto von ${plant.nickname}`} onClose={closeViewer} />}
 
       <header>
         <h1 className="species-detail__name">{plant.nickname}</h1>
@@ -104,6 +116,7 @@ export default function Pflanze() {
       <div className="chip-row">
         <span className="chip">{room?.name ?? 'Ohne Raum'}</span>
         <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>
+        {plant.onWindowsill && <span className="chip">Fensterbank</span>}
         {!plant.pot.drainage && (
           <span className="chip chip--warn"><TriangleAlert size={14} aria-hidden="true" /> Kein Abzugsloch</span>
         )}
@@ -111,6 +124,17 @@ export default function Pflanze() {
           <span className="chip chip--warn"><PawPrint size={14} aria-hidden="true" /> Giftig für Haustiere</span>
         )}
       </div>
+
+      {plant.onWindowsill && isWinterish(today) && (
+        <p className="hint hint--warn">
+          <Snowflake size={14} aria-hidden="true" />
+          <span>
+            Fensterbank im Winter: Am kalten Glas und über der Fensterbank kühlen Erde und Wurzeln oft stärker ab als die Raumluft.
+            {s?.tempMinC != null ? ` ${s.nameDe} braucht laut Quelle mindestens ${s.tempMinC} °C.` : ''}
+            {' '}Ein Untersetzer aus Kork oder Holz hält Kälte von unten ab; in kalten Nächten lieber ein Stück vom Fenster wegrücken.
+          </span>
+        </p>
+      )}
 
       {s && status && (
         <section className="card">

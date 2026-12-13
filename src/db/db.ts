@@ -1,6 +1,6 @@
 import Dexie, { type EntityTable } from 'dexie'
 
-export type PotMaterial = 'terracotta' | 'plastic' | 'glazed'
+export type PotMaterial = 'terracotta' | 'plastic' | 'glazed' | 'glass'
 
 export interface Pot {
   sizeCm: number
@@ -34,6 +34,8 @@ export interface Plant {
   lastFertilizedOn?: string
   /** After "später" on a fertilizer reminder. */
   fertSnoozedUntil?: string
+  /** Stands on a windowsill (colder at the roots in winter). Optional: older plants have no value. */
+  onWindowsill?: boolean
   /** The example plant added on a fresh install. */
   isExample?: boolean
   createdAt: number
@@ -97,4 +99,5 @@ export const potMaterialLabel: Record<PotMaterial, string> = {
   terracotta: 'Terrakotta',
   plastic: 'Plastik',
   glazed: 'Keramik, glasiert',
+  glass: 'Glas',
 }

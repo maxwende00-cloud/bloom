@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ChevronRight } from 'lucide-react'
-import { DoodleHeart, DoodleLeaf, DoodlePlus } from '../components/Doodle'
+import { DoodleHeart, DoodlePlus } from '../components/Doodle'
+import PlantSketch from '../components/PlantSketch'
 import ScreenHeader from '../components/ScreenHeader'
 import EmptyState from '../components/EmptyState'
 import { PriorityHearts, useOwnedPlants } from '../components/WishBits'
@@ -54,7 +55,7 @@ export default function Wuensche() {
             <li key={w.id}>
               <Link to={`/wunsch/${w.id}`} className="wish-card">
                 <div className="wish-card__top">
-                  <div className="arch wish-card__image"><DoodleLeaf size={24} /></div>
+                  <div className="arch wish-card__image"><PlantSketch size={36} /></div>
                   <div className="wish-card__text">
                     <div className="plant-name">{s.nameDe}</div>
                     <div className="latin-name"><Latin name={s.nameLatin} /></div>

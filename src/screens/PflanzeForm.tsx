@@ -37,6 +37,7 @@ export default function PflanzeForm() {
   const [roomId, setRoomId] = useState('')
   const [newRoom, setNewRoom] = useState('')
   const [pot, setPot] = useState<Pot>({ sizeCm: 14, material: 'plastic', drainage: true })
+  const [onWindowsill, setOnWindowsill] = useState(false)
   const [busy, setBusy] = useState(false)
 
   // Edit mode: load the plant once.
@@ -50,6 +51,7 @@ export default function PflanzeForm() {
       setAcquiredOn(p.acquiredOn)
       setRoomId(p.roomId)
       setPot(p.pot)
+      setOnWindowsill(Boolean(p.onWindowsill))
       setStep(1)
       setLoaded(true)
     })
@@ -84,6 +86,7 @@ export default function PflanzeForm() {
       photo,
       roomId,
       pot,
+      onWindowsill,
       acquiredOn,
     }
     if (editId) {
@@ -246,6 +249,15 @@ export default function PflanzeForm() {
               />
               <button type="submit" className="button button--outline" disabled={!newRoom.trim()}>Anlegen</button>
             </form>
+          </fieldset>
+
+          <fieldset className="field">
+            <legend className="field__label">Steht auf der Fensterbank?</legend>
+            <div className="segmented">
+              <button type="button" className={`segmented__item${onWindowsill ? ' segmented__item--on' : ''}`} aria-pressed={onWindowsill} onClick={() => setOnWindowsill(true)}>Ja</button>
+              <button type="button" className={`segmented__item${!onWindowsill ? ' segmented__item--on' : ''}`} aria-pressed={!onWindowsill} onClick={() => setOnWindowsill(false)}>Nein</button>
+            </div>
+            <span className="field__hint">Im Winter wird es dort an den Wurzeln oft deutlich kälter als im Raum.</span>
           </fieldset>
 
           <PotFields value={pot} onChange={setPot} />

@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Pencil, Trash2 } from 'lucide-react'
-import { DoodleBook, DoodleLeaf, DoodlePot } from '../components/Doodle'
+import { DoodleBook, DoodlePot } from '../components/Doodle'
+import PlantSketch from '../components/PlantSketch'
 import BackButton from '../components/BackButton'
 import { useToast } from '../components/Toast'
 import { FitList, PriorityHearts, priorityLabel, useOwnedPlants } from '../components/WishBits'
@@ -50,7 +51,7 @@ export default function Wunsch() {
         <Link to={`/wunsch/${id}/bearbeiten`} className="icon-button hero__edit" aria-label="Wunsch bearbeiten">
           <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
         </Link>
-        <DoodleLeaf size={72} strokeWidth={1.4} />
+        <PlantSketch size={110} />
       </div>
 
       <header>

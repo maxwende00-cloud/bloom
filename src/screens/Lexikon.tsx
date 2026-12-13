@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronRight, PawPrint, Search } from 'lucide-react'
-import { DoodleLeaf } from '../components/Doodle'
+import PlantSketch from '../components/PlantSketch'
 import ScreenHeader from '../components/ScreenHeader'
 import BackButton from '../components/BackButton'
 import { searchSpecies, species } from '../data/species'
@@ -53,7 +53,7 @@ export default function Lexikon() {
             <li key={s.id}>
               <Link to={`/lexikon/${s.id}`} className="species-row">
                 <div className="arch species-row__image">
-                  <DoodleLeaf size={24} strokeWidth={1.75} aria-hidden="true" />
+                  <PlantSketch size={36} />
                 </div>
                 <div className="species-row__text">
                   <div className="plant-name">{s.nameDe}</div>

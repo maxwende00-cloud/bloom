@@ -4,7 +4,7 @@
  * Interval = base(season) × potFactor × learnedFactor   (CLAUDE.md, docs/konzept.md)
  * - base: the species' start interval for summer (Apr–Sep) or winter (Oct–Mar),
  *   blended linearly over the first 3 weeks after each switch instead of jumping.
- * - pot: terracotta 0.85, plastic/glazed 1.0; under 12 cm 0.85, over 25 cm 1.15.
+ * - pot: terracotta 0.85, plastic/glazed/glass 1.0; under 12 cm 0.85, over 25 cm 1.15.
  * - learned: 0.6–1.6, ×1.1 per "noch feucht", ×0.9 per "war schon trocken".
  * The interval is only the reminder guess; the dryness rule (finger test) decides.
  */

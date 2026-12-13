@@ -12,6 +12,7 @@ import { generalRules, getSpecies, type Species } from '../data/species'
 import { addDays, daysBetween, parseIso } from '../lib/dates'
 import { useToday } from '../lib/useToday'
 import { saveTrip, useTrip } from '../lib/trip'
+import { seasonPhase } from '../lib/watering'
 import { isValidTrip, planTrip, prepDay, tripLength, tripPhase, visitDays, type PlantPlan, type Trip } from '../lib/vacation'
 
 const dayFmt = new Intl.DateTimeFormat('de-DE', { weekday: 'short', day: 'numeric', month: 'short' })
@@ -27,6 +28,11 @@ function checklist(trip: Trip, rows: Row[], needHelp: Row[]): { id: string; text
   const warmest = rows.filter((r) => r.species.tempMinC !== null).sort((a, b) => b.species.tempMinC! - a.species.tempMinC!)[0]
   if (warmest) {
     items.push({ id: 'temp', text: `Heizung nicht zu weit herunterdrehen: ${warmest.plant.nickname} braucht mindestens ${warmest.species.tempMinC} °C.` })
+  }
+  const sill = rows.filter((r) => r.plant.onWindowsill)
+  const phase = seasonPhase(trip.from)
+  if (sill.length && (phase === 'winter' || phase === 'to-winter')) {
+    items.push({ id: 'sill', text: `Bei heruntergedrehter Heizung wird es an der Fensterbank besonders kalt: ${sill.map((r) => r.plant.nickname).join(', ')} ein Stück vom Fenster wegrücken.` })
   }
   const humid = rows.filter((r) => r.species.humidity?.startsWith('hoch'))
   if (humid.length >= 2) {

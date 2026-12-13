@@ -2,7 +2,8 @@ import { Link, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { wishForSpecies } from '../db/wishlist'
 import { Bug, Droplets, ExternalLink, Info, PawPrint, Ruler, Sprout, Sun, Thermometer, TriangleAlert, type LucideIcon } from 'lucide-react'
-import { DoodleDrop, DoodleHeart, DoodleLeaf, DoodlePlus } from '../components/Doodle'
+import { DoodleDrop, DoodleHeart, DoodlePlus } from '../components/Doodle'
+import PlantSketch from '../components/PlantSketch'
 import type { ReactNode } from 'react'
 import BackButton from '../components/BackButton'
 import { generalRules, generalSource, getSpecies } from '../data/species'
@@ -51,7 +52,7 @@ export default function Art() {
     <article className="species-detail">
       <div className="hero">
         <div className="hero__back"><BackButton fallback="/lexikon" /></div>
-        <DoodleLeaf size={72} strokeWidth={1.25} aria-hidden="true" />
+        <PlantSketch size={110} />
       </div>
 
       <header>

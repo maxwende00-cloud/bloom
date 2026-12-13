@@ -2,7 +2,7 @@ import { TriangleAlert } from 'lucide-react'
 import { potMaterialLabel, type Pot, type PotMaterial } from '../db/db'
 
 const POT_SIZES = [9, 12, 14, 17, 21, 24, 28]
-const MATERIALS: PotMaterial[] = ['terracotta', 'plastic', 'glazed']
+const MATERIALS: PotMaterial[] = ['terracotta', 'plastic', 'glazed', 'glass']
 
 /** Pot diameter, material and drainage. Used when adding a plant and when logging a repot. */
 export default function PotFields({ value, onChange }: { value: Pot; onChange: (p: Pot) => void }) {
@@ -41,12 +41,12 @@ export default function PotFields({ value, onChange }: { value: Pot; onChange: (
 
       <fieldset className="field">
         <legend className="field__label">Material</legend>
-        <div className="segmented">
+        <div className="chip-row">
           {MATERIALS.map((m) => (
             <button
               key={m}
               type="button"
-              className={`segmented__item${m === value.material ? ' segmented__item--on' : ''}`}
+              className={`chip chip--toggle${m === value.material ? ' chip--on' : ''}`}
               aria-pressed={m === value.material}
               onClick={() => set({ material: m })}
             >
@@ -54,6 +54,13 @@ export default function PotFields({ value, onChange }: { value: Pot; onChange: (
             </button>
           ))}
         </div>
+        <span className="field__hint">
+          {value.material === 'terracotta'
+            ? 'Ton atmet: Die Erde trocknet schneller, Bloom erinnert etwas früher.'
+            : value.material === 'glass'
+              ? 'Glas lässt kein Wasser durch, wie Plastik. Gläser haben oft kein Abzugsloch.'
+              : 'Hält das Wasser länger als Ton.'}
+        </span>
       </fieldset>
 
       <fieldset className="field">
