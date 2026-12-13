@@ -55,7 +55,7 @@ export default function Wuensche() {
             <li key={w.id}>
               <Link to={`/wunsch/${w.id}`} className="wish-card">
                 <div className="wish-card__top">
-                  <div className="arch wish-card__image"><HangingPlant /></div>
+                  <div className="arch wish-card__image"><HangingPlant seed={w.speciesId} /></div>
                   <div className="wish-card__text">
                     <div className="plant-name">{s.nameDe}</div>
                     <div className="latin-name"><Latin name={s.nameLatin} /></div>

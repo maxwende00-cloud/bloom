@@ -18,6 +18,8 @@ import { formatToday, formatTodayShort, relativeDay } from '../lib/dates'
 import { useToday } from '../lib/useToday'
 import { getName } from '../lib/settings'
 import TripBanner from '../components/TripBanner'
+import { heatingNotes } from '../lib/heating'
+import { Heater } from 'lucide-react'
 import { isRooting } from '../db/db'
 import { rootingText } from '../db/cutting'
 import { seasonPhase, type SeasonPhase, type WaterStatus } from '../lib/watering'
@@ -183,6 +185,9 @@ export default function Heute() {
     ([a], [b]) => (roomById.get(a)?.createdAt ?? Infinity) - (roomById.get(b)?.createdAt ?? Infinity),
   )
 
+  // Heating season: windowsill and radiator plants, with what their source says.
+  const heating = items.flatMap(({ plant, species }) => heatingNotes(plant, species, today).map((note) => ({ plant, note })))
+
   const title =
     plantsWaiting > 0
       ? `${plantsWaiting} ${plantsWaiting === 1 ? 'Pflanze braucht' : 'Pflanzen brauchen'} dich!`
@@ -204,6 +209,19 @@ export default function Heute() {
         )}
         <p className="summary-card__text">{seasonText(phase, items)}</p>
       </section>
+
+      {heating.length > 0 && (
+        <section className="heating-card" aria-label="Heizungszeit">
+          <div className="heating-card__title"><Heater size={16} aria-hidden="true" /> Heizungszeit</div>
+          <ul>
+            {heating.map(({ plant, note }) => (
+              <li key={plant.id + note.kind}>
+                <Link to={`/pflanze/${plant.id}`} className="link">{plant.nickname}</Link>: {note.short}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {due.length > 0 && (
         <>

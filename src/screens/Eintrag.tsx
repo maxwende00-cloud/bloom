@@ -8,7 +8,7 @@ import PlantImage from '../components/PlantImage'
 import PotFields from '../components/PotFields'
 import { useToast } from '../components/Toast'
 import { db, type DiaryType, type Pot } from '../db/db'
-import { addEntry } from '../db/diary'
+import { addEntry, updateEntry } from '../db/diary'
 import { getSpecies } from '../data/species'
 import { diaryMeta, manualTypes } from '../lib/diary'
 import { resizePhoto } from '../lib/image'
@@ -28,8 +28,10 @@ export default function Eintrag() {
   const navigate = useNavigate()
   const toast = useToast()
   const fileInput = useRef<HTMLInputElement>(null)
-  const data = useLiveQuery(async () => ({ plant: await db.plants.get(id) }), [id])
+  const editId = search.get('bearbeiten')
+  const data = useLiveQuery(async () => ({ plant: await db.plants.get(id), entry: editId ? await db.diary.get(editId) : undefined }), [id, editId])
   const plant = data?.plant
+  const editing = data?.entry
 
   const initialType = search.get('typ') as DiaryType | null
   const [type, setType] = useState<DiaryType>(initialType && manualTypes.includes(initialType) ? initialType : 'note')
@@ -44,8 +46,20 @@ export default function Eintrag() {
   useEffect(() => {
     if (!plant) return
     setPot((p) => p ?? plant.pot)
-    setUseAsCover((c) => c || !plant.photo)
-  }, [plant])
+    if (!editId) setUseAsCover((c) => c || !plant.photo)
+  }, [plant, editId])
+
+  // Editing: fill the form from the entry once.
+  const [prefilled, setPrefilled] = useState(false)
+  useEffect(() => {
+    if (!editing || prefilled) return
+    setType(editing.type)
+    setDay(editing.day)
+    setText(editing.text ?? '')
+    setPhoto(editing.photo)
+    setPrefilled(true)
+  }, [editing, prefilled])
+  const autoType = Boolean(editing && !manualTypes.includes(editing.type))
 
   if (!data) return null
   if (!plant) {
@@ -66,6 +80,12 @@ export default function Eintrag() {
   async function save() {
     if (!valid || busy || !plant) return
     setBusy(true)
+    if (editing) {
+      await updateEntry(editing, { day, text, photo, type: autoType ? undefined : type, useAsCover: Boolean(photo) && useAsCover })
+      toast('Eintrag geändert')
+      navigate(-1)
+      return
+    }
     await addEntry({
       plantId: plant.id,
       day,
@@ -85,11 +105,14 @@ export default function Eintrag() {
       <header className="screen-header">
         <div>
           <div className="screen-header__kicker">{plant.nickname}</div>
-          <h1 className="screen-header__title">Neuer Eintrag</h1>
+          <h1 className="screen-header__title">{editId ? 'Eintrag ändern' : 'Neuer Eintrag'}</h1>
         </div>
       </header>
 
       <section className="form-section">
+        {autoType ? (
+          <p className="hint">{diaryMeta[type].label}: Datum und Notiz lassen sich ändern.{(type === 'watered' || type === 'fertilized') && ' Ein anderes Datum verschiebt auch die nächste Erinnerung.'}</p>
+        ) : (
         <fieldset className="field">
           <legend className="field__label">Art des Eintrags</legend>
           <div className="type-grid" role="radiogroup" aria-label="Art des Eintrags">
@@ -111,6 +134,7 @@ export default function Eintrag() {
             })}
           </div>
         </fieldset>
+        )}
 
         <fieldset className="field">
           <legend className="field__label">Foto{type === 'photo' ? '' : ' (optional)'}</legend>
@@ -168,7 +192,7 @@ export default function Eintrag() {
           </div>
         )}
 
-        {type === 'repotted' && pot && (
+        {type === 'repotted' && pot && !editId && (
           <>
             <p className="hint">Neuer Topf? Bloom passt damit auch den Gießabstand an.</p>
             <PotFields value={pot} onChange={setPot} />

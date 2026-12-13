@@ -51,3 +51,21 @@ export async function entriesOf(plantId: string): Promise<DiaryEntry[]> {
   const list = await db.diary.where('plantId').equals(plantId).toArray()
   return list.sort((a, b) => (a.day === b.day ? b.at - a.at : a.day < b.day ? 1 : -1))
 }
+
+/**
+ * Change an entry's day, text, photo or (for hand-written entries) type. A changed watering or
+ * fertilizing day moves the schedule, like deleting does.
+ */
+export async function updateEntry(entry: DiaryEntry, changes: { day: string; text?: string; photo?: Blob; type?: DiaryType; useAsCover?: boolean }): Promise<void> {
+  await db.transaction('rw', db.plants, db.diary, async () => {
+    const next: DiaryEntry = { ...entry, day: changes.day, text: changes.text?.trim() || undefined, photo: changes.photo, type: changes.type ?? entry.type }
+    await db.diary.put(next)
+    const plant = await db.plants.get(entry.plantId)
+    if (!plant) return
+    const updated = { ...plant }
+    if (next.type === 'watered' || entry.type === 'watered') updated.lastWateredOn = await latestDay(plant.id, 'watered')
+    if (next.type === 'fertilized' || entry.type === 'fertilized') updated.lastFertilizedOn = await latestDay(plant.id, 'fertilized')
+    if (changes.useAsCover && changes.photo) updated.photo = changes.photo
+    await db.plants.put(updated)
+  })
+}

@@ -53,7 +53,7 @@ export default function Lexikon() {
             <li key={s.id}>
               <Link to={`/lexikon/${s.id}`} className="species-row">
                 <div className="arch species-row__image">
-                  <HangingPlant />
+                  <HangingPlant seed={s.id} />
                 </div>
                 <div className="species-row__text">
                   <div className="plant-name">{s.nameDe}</div>

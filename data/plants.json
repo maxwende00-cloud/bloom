@@ -20,7 +20,8 @@
   "species": "NC State Extension Gardener Plant Toolbox, one page per plant (see source)",
   "general": "https://hort.extension.wisc.edu/articles/houseplant-care/",
   "names": "https://www.catalogueoflife.org/ (via api.checklistbank.org, dataset 3LR)",
-  "german_names": "https://de.wikipedia.org/"
+  "german_names": "https://de.wikipedia.org/",
+  "toxicity_ch": "Clinitox, Institut für Veterinärpharmakologie und -toxikologie, Universität Zürich (https://www.clinitox.ch); one entry per plant (see toxicity_ch.url)"
  },
  "plants": [
   {
@@ -76,7 +77,11 @@
    "propagation": [
     "stem_cutting",
     "layering"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0110_bot.htm"
+   }
   },
   {
    "id": "monstera-thai-constellation",
@@ -126,7 +131,11 @@
    "propagation": [
     "stem_cutting",
     "layering"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0110_bot.htm"
+   }
   },
   {
    "id": "efeutute",
@@ -187,7 +196,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0111_bot.htm"
+   }
   },
   {
    "id": "bogenhanf",
@@ -249,7 +262,11 @@
    "propagation": [
     "division",
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0550_bot.htm"
+   }
   },
   {
    "id": "gluecksfeder",
@@ -302,7 +319,11 @@
    "propagation": [
     "division",
     "leaf_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "very_strong",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0190_bot.htm"
+   }
   },
   {
    "id": "einblatt",
@@ -359,7 +380,11 @@
    },
    "propagation": [
     "division"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0123_bot.htm"
+   }
   },
   {
    "id": "gruenlilie",
@@ -411,7 +436,11 @@
    "propagation": [
     "division",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0432_bot.htm"
+   }
   },
   {
    "id": "geigenfeige",
@@ -471,7 +500,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0292_bot.htm"
+   }
   },
   {
    "id": "gummibaum",
@@ -528,7 +561,11 @@
     "layering",
     "root_cutting",
     "seed"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0075_bot.htm"
+   }
   },
   {
    "id": "philodendron",
@@ -590,7 +627,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0124_bot.htm"
+   }
   },
   {
    "id": "goldfruchtpalme",
@@ -640,7 +681,8 @@
    "propagation": [
     "division",
     "seed"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "korbmarante",
@@ -703,7 +745,8 @@
    },
    "propagation": [
     "division"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "aloe",
@@ -755,7 +798,11 @@
    },
    "propagation": [
     "division"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0120_bot.htm"
+   }
   },
   {
    "id": "echeverie",
@@ -808,7 +855,8 @@
     "division",
     "leaf_cutting",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "drachenbaum",
@@ -867,7 +915,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0192_bot.htm"
+   }
   },
   {
    "id": "yucca",
@@ -927,7 +979,11 @@
     "stem_cutting",
     "seed",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0422_bot.htm"
+   }
   },
   {
    "id": "phalaenopsis",
@@ -978,7 +1034,11 @@
     "note": "Großblumige weiße Sorten brauchen im Herbst eine Woche lang nachts etwa 13 °C, um Blütenrispen anzusetzen. Morgens mit zimmerwarmem Wasser gießen, gut abtropfen lassen.",
     "about": "Die beliebteste Orchidee im Handel, heimisch im tropischen Asien und Nordostaustralien. In der Natur wächst sie als Aufsitzerpflanze auf Bäumen. Der Name kommt aus dem Griechischen und heißt „mottenähnlich“, wegen der Form der Blüten."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0407_bot.htm"
+   }
   },
   {
    "id": "elefantenfuss",
@@ -1020,7 +1080,11 @@
     "note": "Mag trockene Winter und kommt sogar mit Heizungsluft gut zurecht.",
     "about": "Langsam wachsende Pflanze aus Mexiko, die dort in kargen, steinigen Böden lichter Wälder wächst. In der Natur wird sie bis zu 9 m hoch, im Topf etwa 2 m. Ihr verdickter Stammfuß speichert Wasser, darum verträgt sie Trockenheit sehr gut."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0191_bot.htm"
+   }
   },
   {
    "id": "schusterpalme",
@@ -1074,7 +1138,11 @@
     "note": "Keine ernsthaften Schädlingsprobleme laut Quelle.",
     "about": "Immergrüne Staude aus Japan, die in aufrechten Horsten aus einem Rhizom wächst. Ihre englischen Namen „Gusseisenpflanze“ und „Kneipenpflanze“ verdankt sie ihrer Robustheit gegen Vernachlässigung. Sie gedeiht auch im tiefen Schatten."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0345_bot.htm"
+   }
   },
   {
    "id": "ufopflanze",
@@ -1127,7 +1195,11 @@
    "propagation": [
     "stem_cutting",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0530_bot.htm"
+   }
   },
   {
    "id": "schwertfarn",
@@ -1183,7 +1255,11 @@
     "note": "Am liebsten 16–21 °C und hohe Luftfeuchte, z. B. in Küche oder Bad.",
     "about": "Farn aus dem tropischen und subtropischen Amerika, der am Boden oder auf Bäumen wächst. Der Artname exaltata heißt „sehr hoch“. Er braucht hohe Luftfeuchte, darum fühlt er sich in Küche oder Bad wohl."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0385_bot.htm"
+   }
   },
   {
    "id": "monstera-adansonii",
@@ -1237,7 +1313,8 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "alocasia",
@@ -1292,7 +1369,8 @@
    "propagation": [
     "division",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "paradiesvogelblume",
@@ -1345,7 +1423,8 @@
    },
    "propagation": [
     "division"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "kentia",
@@ -1399,7 +1478,11 @@
    },
    "propagation": [
     "seed"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0377_bot.htm"
+   }
   },
   {
    "id": "peperomie",
@@ -1458,7 +1541,11 @@
    "propagation": [
     "stem_cutting",
     "leaf_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0568_bot.htm"
+   }
   },
   {
    "id": "zebrakraut",
@@ -1518,7 +1605,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0579_bot.htm"
+   }
   },
   {
    "id": "wachsblume",
@@ -1577,7 +1668,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "rare_very_strong",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0228_bot.htm"
+   }
   },
   {
    "id": "birkenfeige",
@@ -1643,7 +1738,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0288_bot.htm"
+   }
   },
   {
    "id": "dieffenbachie",
@@ -1707,7 +1806,11 @@
     "division",
     "stem_cutting",
     "root_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "strong",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0029_bot.htm"
+   }
   },
   {
    "id": "kroton",
@@ -1765,7 +1868,11 @@
     "note": "Giftig für Menschen; der Saft reizt Haut und Schleimhäute und färbt Stoffe dauerhaft. Für Haustiere nennt die Quelle keine Angabe.",
     "about": "Immergrüner Strauch aus der Familie der Wolfsmilchgewächse aus Malaysia, dem Pazifik und Nordaustralien. Die Wildform ist grün, die Hunderte Sorten haben bunte Blätter in vielen Formen. Im Zimmer wird er etwa 90 cm hoch."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0119_bot.htm"
+   }
   },
   {
    "id": "gebetspflanze",
@@ -1824,7 +1931,11 @@
    },
    "propagation": [
     "root_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0384_bot.htm"
+   }
   },
   {
    "id": "flamingoblume",
@@ -1889,7 +2000,11 @@
    "propagation": [
     "division",
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0112_bot.htm"
+   }
   },
   {
    "id": "syngonium",
@@ -1948,7 +2063,11 @@
     "division",
     "stem_cutting",
     "layering"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0122_bot.htm"
+   }
   },
   {
    "id": "strahlenaralie",
@@ -2004,7 +2123,11 @@
    "propagation": [
     "stem_cutting",
     "seed"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0557_bot.htm"
+   }
   },
   {
    "id": "bergpalme",
@@ -2054,7 +2177,11 @@
     "note": "Gegen Spinnmilben helfen Besprühen und Abwischen mit feuchtem Tuch. Fruchtfleisch kann die Haut reizen.",
     "about": "Kleine Palme aus dem Unterholz der Wälder von Südmexiko bis Honduras. Ihr Gattungsname bedeutet etwa „Geschenk vom Boden“, der Artname elegans „elegant“. Sie verträgt auch wenig Licht."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0529_bot.htm"
+   }
   },
   {
    "id": "geldbaum",
@@ -2108,7 +2235,11 @@
    "propagation": [
     "stem_cutting",
     "leaf_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0337_bot.htm"
+   }
   },
   {
    "id": "haworthie",
@@ -2171,7 +2302,8 @@
     "leaf_cutting",
     "seed",
     "offsets"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "weihnachtskaktus",
@@ -2227,7 +2359,11 @@
    "propagation": [
     "stem_cutting",
     "grafting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0525_bot.htm"
+   }
   },
   {
    "id": "duftender-drachenbaum",
@@ -2288,7 +2424,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0315_bot.htm"
+   }
   },
   {
    "id": "nestfarn",
@@ -2344,7 +2484,11 @@
     "note": "Ideal 16–21 °C; unter 4 °C stirbt er. Ein Untersetzer mit nassen Kieseln erhöht die Luftfeuchte.",
     "about": "Tropischer Farn aus Südostasien und Australien, der in Regenwäldern auf Baumstämmen und Ästen wächst. Seine breiten, hellgrünen Wedel erinnern an Bananenblätter. Trockene Luft und Frost verträgt er nicht."
    },
-   "propagation": null
+   "propagation": null,
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0346_bot.htm"
+   }
   },
   {
    "id": "leuchterblume",
@@ -2408,7 +2552,11 @@
     "stem_cutting",
     "layering",
     "seed"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0354_bot.htm"
+   }
   },
   {
    "id": "erbsenpflanze",
@@ -2472,7 +2620,8 @@
    "propagation": [
     "stem_cutting",
     "seed"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "fittonie",
@@ -2533,7 +2682,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0373_bot.htm"
+   }
   },
   {
    "id": "usambaraveilchen",
@@ -2603,7 +2756,11 @@
    },
    "propagation": [
     "leaf_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0372_bot.htm"
+   }
   },
   {
    "id": "flammendes-kaethchen",
@@ -2665,7 +2822,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0133_bot.htm"
+   }
   },
   {
    "id": "glueckskastanie",
@@ -2724,7 +2885,8 @@
     "stem_cutting",
     "layering",
     "seed"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "gefleckte-efeutute",
@@ -2787,7 +2949,8 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": null
   },
   {
    "id": "weihnachtsstern",
@@ -2851,7 +3014,11 @@
    },
    "propagation": [
     "stem_cutting"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "strong",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0074_bot.htm"
+   }
   },
   {
    "id": "alpenveilchen",
@@ -2916,7 +3083,11 @@
    "propagation": [
     "division",
     "seed"
-   ]
+   ],
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0116_bot.htm"
+   }
   }
  ]
 }

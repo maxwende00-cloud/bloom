@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
+import { Heater, Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
 import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus } from '../components/Doodle'
 import HangingPlant from '../components/HangingPlant'
 import PhotoViewer from '../components/PhotoViewer'
@@ -20,9 +20,7 @@ import { getSpecies } from '../data/species'
 import { sinceText } from '../lib/format'
 import { dueHeading } from '../lib/dates'
 import { useToday } from '../lib/useToday'
-import { seasonPhase } from '../lib/watering'
-
-const isWinterish = (iso: string) => { const p = seasonPhase(iso); return p === 'winter' || p === 'to-winter' }
+import { heatingNotes } from '../lib/heating'
 import { intervalFormula, seasonOutlook } from '../lib/explain'
 import { usePhotoUrl } from '../lib/usePhotoUrl'
 import Latin from '../components/Latin'
@@ -93,7 +91,7 @@ export default function Pflanze() {
         <Link to={`/pflanze/${plant.id}/bearbeiten`} className="icon-button hero__edit" aria-label="Bearbeiten">
           <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
         </Link>
-        {!photoUrl && <HangingPlant />}
+        {!photoUrl && <HangingPlant seed={plant.id} />}
       </div>
       {viewing && photoUrl && <PhotoViewer src={photoUrl} alt={`Foto von ${plant.nickname}`} onClose={closeViewer} />}
 
@@ -125,6 +123,7 @@ export default function Pflanze() {
           <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>
         )}
         {plant.onWindowsill && <span className="chip">Fensterbank</span>}
+        {plant.nearRadiator && <span className="chip">An der Heizung</span>}
         {!plant.pot.drainage && !isRooting(plant) && (
           <span className="chip chip--warn"><TriangleAlert size={14} aria-hidden="true" /> Kein Abzugsloch</span>
         )}
@@ -133,16 +132,12 @@ export default function Pflanze() {
         )}
       </div>
 
-      {plant.onWindowsill && isWinterish(today) && (
-        <p className="hint hint--warn">
-          <Snowflake size={14} aria-hidden="true" />
-          <span>
-            Fensterbank im Winter: Am kalten Glas und über der Fensterbank kühlen Erde und Wurzeln oft stärker ab als die Raumluft.
-            {s?.tempMinC != null ? ` ${s.nameDe} braucht laut Quelle mindestens ${s.tempMinC} °C.` : ''}
-            {' '}Ein Untersetzer aus Kork oder Holz hält Kälte von unten ab; in kalten Nächten lieber ein Stück vom Fenster wegrücken.
-          </span>
+      {s && heatingNotes(plant, s, today).map((n) => (
+        <p key={n.kind} className="hint hint--warn">
+          {n.kind === 'sill' ? <Snowflake size={14} aria-hidden="true" /> : <Heater size={14} aria-hidden="true" />}
+          <span>{n.text}</span>
         </p>
-      )}
+      ))}
 
       {(parent || plant.cutting?.from || children.length > 0) && !isRooting(plant) && (
         <p className="family-line small">

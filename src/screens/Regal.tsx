@@ -20,7 +20,7 @@ function PlantCard({ plant, roomName }: { plant: Plant; roomName?: string }) {
   const status = statusOf(plant, today)
   return (
     <Link to={`/pflanze/${plant.id}`} className="plant-card">
-      <PlantImage photo={plant.photo} className="plant-card__image" />
+      <PlantImage photo={plant.photo} className="plant-card__image" seed={plant.id} />
       <div>
         <div className="plant-name plant-name--sm">{plant.nickname}{plant.isExample && <span className="tag tag--example">Beispiel</span>}</div>
         <div className="latin-name latin-name--sm">{s ? <Latin name={s.nameLatin} /> : 'Unbekannte Art'}</div>

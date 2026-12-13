@@ -50,6 +50,7 @@ export default function PflanzeForm() {
   const [newRoom, setNewRoom] = useState('')
   const [pot, setPot] = useState<Pot>({ sizeCm: 14, material: 'plastic', drainage: true })
   const [onWindowsill, setOnWindowsill] = useState(false)
+  const [nearRadiator, setNearRadiator] = useState(false)
   const [busy, setBusy] = useState(false)
 
   // Edit mode: load the plant once.
@@ -64,6 +65,7 @@ export default function PflanzeForm() {
       setRoomId(p.roomId)
       setPot(p.pot)
       setOnWindowsill(Boolean(p.onWindowsill))
+      setNearRadiator(Boolean(p.nearRadiator))
       setStep(1)
       setLoaded(true)
     })
@@ -114,6 +116,7 @@ export default function PflanzeForm() {
       // An Ableger in a glass of water has no pot yet; it gets one when it is potted.
       pot: needsPot ? pot : { sizeCm: 9, material: 'glass', drainage: true },
       onWindowsill,
+      nearRadiator,
       acquiredOn,
       ...(isCutting ? { origin: 'cutting' as const, cutting, parentId: origin === 'own' ? parentId : undefined } : isEdit ? {} : { origin: 'new' as const }),
     }
@@ -195,7 +198,7 @@ export default function PflanzeForm() {
               return (
                 <li key={p.id}>
                   <button type="button" role="option" aria-selected={p.id === parentId} className={`pick-row${p.id === parentId ? ' pick-row--on' : ''}`} onClick={() => setParentId(p.id)}>
-                    <PlantImage photo={p.photo} className="pick-row__image" />
+                    <PlantImage photo={p.photo} className="pick-row__image" seed={p.id} />
                     <span className="pick-row__text">
                       <span className="plant-name plant-name--sm">{p.nickname}</span>
                       <span className="latin-name">{ps ? <Latin name={ps.nameLatin} /> : ''}</span>
@@ -362,6 +365,15 @@ export default function PflanzeForm() {
               <button type="button" className={`segmented__item${!onWindowsill ? ' segmented__item--on' : ''}`} aria-pressed={!onWindowsill} onClick={() => setOnWindowsill(false)}>Nein</button>
             </div>
             <span className="field__hint">Im Winter wird es dort an den Wurzeln oft deutlich kälter als im Raum.</span>
+          </fieldset>
+
+          <fieldset className="field">
+            <legend className="field__label">Steht sie nah an der Heizung?</legend>
+            <div className="segmented">
+              <button type="button" className={`segmented__item${nearRadiator ? ' segmented__item--on' : ''}`} aria-pressed={nearRadiator} onClick={() => setNearRadiator(true)}>Ja</button>
+              <button type="button" className={`segmented__item${!nearRadiator ? ' segmented__item--on' : ''}`} aria-pressed={!nearRadiator} onClick={() => setNearRadiator(false)}>Nein</button>
+            </div>
+            <span className="field__hint">Heizungsluft ist trocken; die Erde trocknet dort schneller aus.</span>
           </fieldset>
 
           {needsPot ? <PotFields value={pot} onChange={setPot} /> : <p className="muted small">Den Topf trägst du ein, sobald der Ableger Wurzeln hat und eingetopft wird.</p>}

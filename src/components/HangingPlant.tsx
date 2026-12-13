@@ -48,7 +48,25 @@ function LeafShape({ x, y, r, s, tone }: Leaf) {
   )
 }
 
-export default function HangingPlant({ className = '' }: { className?: string }) {
+/** Pot glazes: each plant keeps one, picked from its id, so the Regal does not look uniform. */
+const POTS = [
+  { body: '#D39C82', light: '#E2B39C', band: '#BF8569', rim: '#C98E73' }, // terracotta
+  { body: '#A9B98A', light: '#C2CFA8', band: '#8E9E6A', rim: '#9BAB7A' }, // sage
+  { body: '#9DC3D8', light: '#B9D6E5', band: '#7FA9C2', rim: '#8EB6CC' }, // dusty blue
+  { body: '#EBC27D', light: '#F3D6A3', band: '#D9A95C', rim: '#E2B66B' }, // mustard
+  { body: '#E9DDC3', light: '#F4ECDA', band: '#D2C2A2', rim: '#DED0B2' }, // cream
+  { body: '#DCA6A0', light: '#E9C0BB', band: '#C68982', rim: '#D29790' }, // dusty rose
+]
+
+function potFor(seed?: string) {
+  if (!seed) return POTS[0]
+  let h = 0
+  for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0
+  return POTS[h % POTS.length]
+}
+
+export default function HangingPlant({ className = '', seed }: { className?: string; seed?: string }) {
+  const pot = potFor(seed)
   return (
     <svg className={`hanging-plant ${className}`} viewBox="0 0 100 124" aria-hidden="true" focusable="false">
       <g className="hanging-plant__sway">
@@ -57,10 +75,10 @@ export default function HangingPlant({ className = '' }: { className?: string })
         {BACK.map((l, i) => <LeafShape key={`b${i}`} {...l} />)}
         {/* Pot */}
         <g transform="translate(50 73) scale(1.1) translate(-50 -73)">
-        <path d="M35.6 62.4H64.4L61.6 84.6Q50 87.6 38.4 84.6Z" fill="#D39C82" />
-        <path d="M35.6 62.4H44L42.4 86.2Q40 85.6 38.4 84.6Z" fill="#E2B39C" opacity={0.7} />
-        <path d="M38.6 80.4Q50 83.2 61.4 80.4L61.6 84.6Q50 87.6 38.4 84.6Z" fill="#BF8569" />
-        <path d="M34.4 59.6Q50 62.4 65.6 59.6L65 65Q50 67.8 35 65Z" fill="#C98E73" />
+        <path d="M35.6 62.4H64.4L61.6 84.6Q50 87.6 38.4 84.6Z" fill={pot.body} />
+        <path d="M35.6 62.4H44L42.4 86.2Q40 85.6 38.4 84.6Z" fill={pot.light} opacity={0.7} />
+        <path d="M38.6 80.4Q50 83.2 61.4 80.4L61.6 84.6Q50 87.6 38.4 84.6Z" fill={pot.band} />
+        <path d="M34.4 59.6Q50 62.4 65.6 59.6L65 65Q50 67.8 35 65Z" fill={pot.rim} />
         <path d="M35.8 60.4Q50 58.2 64.2 60.4Q50 62.2 35.8 60.4Z" fill="#6B5444" />
         </g>
         {FRONT.map((l, i) => <LeafShape key={`f${i}`} {...l} />)}

@@ -51,7 +51,7 @@ export default function Wunsch() {
         <Link to={`/wunsch/${id}/bearbeiten`} className="icon-button hero__edit" aria-label="Wunsch bearbeiten">
           <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
         </Link>
-        <HangingPlant />
+        <HangingPlant seed={s.id} />
       </div>
 
       <header>

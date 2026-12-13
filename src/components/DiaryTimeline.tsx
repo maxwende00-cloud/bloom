@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { PartyPopper, Trash2 } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { PartyPopper, Pencil, Trash2 } from 'lucide-react'
 import type { DiaryEntry } from '../db/db'
 import { deleteEntry } from '../db/diary'
 import { diaryMeta, type Milestone } from '../lib/diary'
@@ -38,9 +39,14 @@ function EntryRow({ entry, deletable }: { entry: DiaryEntry; deletable: boolean 
             <Icon size={12} strokeWidth={2} aria-hidden="true" /> {dayLabel(entry.day)} · {meta.label}
           </div>
           {deletable && !confirm && (
+            <span className="timeline__tools">
+            <Link to={`/pflanze/${entry.plantId}/eintrag?bearbeiten=${entry.id}`} className="timeline__delete" aria-label={`${meta.label} vom ${dayLabel(entry.day)} ändern`}>
+              <Pencil size={14} aria-hidden="true" />
+            </Link>
             <button type="button" className="timeline__delete" onClick={() => setConfirm(true)} aria-label={`${meta.label} vom ${dayLabel(entry.day)} löschen`}>
               <Trash2 size={14} aria-hidden="true" />
             </button>
+            </span>
           )}
         </div>
         {entry.text && <div className="timeline__text">{entry.text}</div>}

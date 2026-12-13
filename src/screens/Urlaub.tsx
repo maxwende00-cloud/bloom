@@ -219,7 +219,7 @@ export default function Urlaub() {
           <div className="vacation-list">
             {needHelp.map((r) => (
               <Link key={r.plant.id} to={`/pflanze/${r.plant.id}`} className="vacation-plant">
-                <PlantImage photo={r.plant.photo} className="vacation-plant__image" iconSize={20} />
+                <PlantImage photo={r.plant.photo} className="vacation-plant__image" seed={r.plant.id} />
                 <div className="vacation-plant__body">
                   <div className="plant-name plant-name--sm">{r.plant.nickname}</div>
                   <div className="small muted">{r.species.nameDe}{r.room ? ` · ${r.room.name}` : ''}</div>

@@ -36,3 +36,23 @@ export async function deletePlant(id: string): Promise<void> {
 export function allRooms() {
   return db.rooms.orderBy('createdAt').toArray()
 }
+
+/** Rename a room. Returns an error text when another room already has that name. */
+export async function renameRoom(id: string, name: string): Promise<string | null> {
+  const trimmed = name.trim().slice(0, 30)
+  if (!trimmed) return 'Bitte einen Namen eingeben.'
+  const clash = await db.rooms.filter((r) => r.id !== id && r.name.toLocaleLowerCase('de') === trimmed.toLocaleLowerCase('de')).first()
+  if (clash) return `Es gibt schon einen Raum „${clash.name}“.`
+  await db.rooms.update(id, { name: trimmed })
+  return null
+}
+
+/** Delete a room; its plants move to `moveTo` first (required when the room still has plants). */
+export async function deleteRoom(id: string, moveTo?: string): Promise<void> {
+  await db.transaction('rw', db.rooms, db.plants, async () => {
+    const plants = await db.plants.where('roomId').equals(id).toArray()
+    if (plants.length && !moveTo) throw new Error('Room still has plants')
+    for (const p of plants) await db.plants.put({ ...p, roomId: moveTo! })
+    await db.rooms.delete(id)
+  })
+}

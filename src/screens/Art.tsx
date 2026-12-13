@@ -6,7 +6,7 @@ import { DoodleDrop, DoodleHeart, DoodlePlus } from '../components/Doodle'
 import HangingPlant from '../components/HangingPlant'
 import type { ReactNode } from 'react'
 import BackButton from '../components/BackButton'
-import { generalRules, generalSource, getSpecies } from '../data/species'
+import { generalRules, generalSource, getSpecies, toxGradeLabel } from '../data/species'
 import Latin from '../components/Latin'
 import { PropagationInfo } from '../components/Propagation'
 
@@ -53,7 +53,7 @@ export default function Art() {
     <article className="species-detail">
       <div className="hero">
         <div className="hero__back"><BackButton fallback="/lexikon" /></div>
-        <HangingPlant />
+        <HangingPlant seed={s.id} />
       </div>
 
       <header>
@@ -78,11 +78,36 @@ export default function Art() {
       <div className="chip-row">
         <span className={`chip ${s.toxicToPets ? 'chip--warn' : s.toxicToPets === false ? 'chip--ok' : ''}`}>
           <PawPrint size={14} aria-hidden="true" />
-          {s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Haustiere: keine Angabe'}
+          {s.petToxicity.disputed ? 'Haustiere: Quellen uneins' : s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Haustiere: keine Angabe'}
         </span>
         {s.growthRate && <span className="chip">Wachstum {s.growthRate}</span>}
         {s.humidity && <span className="chip">Luftfeuchte {s.humidity}</span>}
       </div>
+
+      {(s.petToxicity.ch || s.petToxicity.us !== null) && (
+        <section className="card tox-card">
+          <div className="card__kicker">Giftigkeit</div>
+          <ul className="tox-list">
+            <li>
+              <span className="tox-list__source">Clinitox (Uni Zürich)</span>
+              {s.petToxicity.ch ? (
+                <a href={s.petToxicity.ch.url} target="_blank" rel="noreferrer" className={`tox-list__value${s.petToxicity.ch.grade === 'none' ? ' tox-list__value--ok' : ' tox-list__value--warn'}`}>
+                  {toxGradeLabel[s.petToxicity.ch.grade]}
+                </a>
+              ) : <span className="tox-list__value muted">nicht verzeichnet</span>}
+            </li>
+            <li>
+              <span className="tox-list__source">NC State Extension</span>
+              <span className={`tox-list__value${s.petToxicity.us === true ? ' tox-list__value--warn' : s.petToxicity.us === false ? ' tox-list__value--ok' : ' muted'}`}>
+                {s.petToxicity.us === true ? 'giftig für Haustiere' : s.petToxicity.us === false ? 'ungiftig für Haustiere' : 'keine Angabe'}
+              </span>
+            </li>
+          </ul>
+          {s.petToxicity.disputed && (
+            <p className="small">Die Quellen sind sich nicht einig. Bloom warnt deshalb vorsichtshalber, wenn Tiere bei dir leben.</p>
+          )}
+        </section>
+      )}
 
       <section className="card">
         <div className="card__kicker">Gießen</div>

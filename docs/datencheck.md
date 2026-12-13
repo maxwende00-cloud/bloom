@@ -115,3 +115,18 @@ Tools and rules for adding plants later: `scripts/datacheck/README.md`.
 - `de.propagation_note`: nur wo die Pflanzenseite selbst einen Tipp gibt (13 Pflanzen), in eigenen Worten.
 - Anleitungen (Steckling, Blattsteckling, Kindel, Teilung, Absenker, Stammstücke, Blattstücke beim Bogenhanf) und Pflege während der Bewurzelung: zusammengefasst aus dem NC State Extension Gardener Handbook, Kapitel 13 „Propagation“ (https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation). Die älteren Einzelpublikationen zu Stecklingen sind dort zurückgezogen.
 - Bewurzeln im Wasserglas behandelt die Quelle nicht; die App sagt das, statt Pflegetipps zu erfinden.
+
+
+## Giftigkeit: zweite Quelle Clinitox (Dez. 2026)
+
+Clinitox ist die tiermedizinische Giftpflanzen-Datenbank des Instituts für Veterinärpharmakologie und -toxikologie der Universität Zürich (https://www.clinitox.ch). Für jede Pflanze ist die Einstufung mit Link gespeichert (`toxicity_ch`).
+
+- 40 von 50 Pflanzen sind dort verzeichnet (teils unter älteren Namen: Sansevieria, Schefflera, Saintpaulia, Dracaena marginata, Yucca elephantipes, Ceropegia linearis subsp. woodii).
+- Nicht verzeichnet: Goldfruchtpalme, Korbmarante, Echeverie, Monstera adansonii, Alocasia × mortfontanensis, Paradiesvogelblume, Haworthie (nur H. fasciata), Erbsenpflanze, Glückskastanie, Gefleckte Efeutute. Dort gilt weiter NC State.
+- Übereinstimmung mit NC State: 32 Pflanzen. Unterschiede:
+  - Geldbaum und Yucca: NC State giftig, Clinitox ungiftig.
+  - Elefantenfuß: NC State ungiftig, Clinitox giftig.
+  - Wachsblume: NC State ungiftig, Clinitox „in Ausnahmefällen sehr stark giftig“.
+  - Kroton (giftig), Gebetspflanze, Nestfarn, Leuchterblume (ungiftig): NC State ohne Angabe, Clinitox füllt die Lücke.
+- Regel in der App: Warnung, wenn Clinitox giftig sagt oder die Quellen uneins sind; die Lexikon-Seite zeigt beide Einstufungen.
+- Pflegedaten: Clinitox enthält nur Giftigkeit. Eine vergleichbare deutschsprachige, wissenschaftliche Quelle mit Pflegeangaben pro Art gibt es nicht; die Pflegedaten bleiben bei NC State (und UW-Madison).

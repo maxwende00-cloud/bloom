@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronRight, Monitor, Moon, Pencil, Sun } from 'lucide-react'
-import { DoodleBook, DoodleFlower, DoodleSuitcase } from '../components/Doodle'
+import { DoodleBook, DoodleFlower, DoodlePot, DoodleSuitcase } from '../components/Doodle'
 import { useTrip } from '../lib/trip'
 import { parseIso } from '../lib/dates'
 
@@ -80,6 +80,14 @@ export default function Profil() {
           <span className="menu__text">
             <span className="menu__title">Lexikon</span>
             <span className="menu__sub">{species.length} Pflanzen mit Pflegewissen</span>
+          </span>
+          <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
+        </Link>
+        <Link to="/raeume" className="menu__item">
+          <span className="menu__icon menu__icon--rooms"><DoodlePot size={20} strokeWidth={1.75} aria-hidden="true" /></span>
+          <span className="menu__text">
+            <span className="menu__title">Räume</span>
+            <span className="menu__sub">Umbenennen, löschen, neu anlegen</span>
           </span>
           <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
         </Link>

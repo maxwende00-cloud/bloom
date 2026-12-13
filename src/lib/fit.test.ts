@@ -38,8 +38,17 @@ describe('Passt das zu mir?', () => {
     expect(r.items.map((i) => i.text)).toEqual(expect.arrayContaining(['Gummibaum steht schon in deinem Regal: Gustav.', 'Kann im Zimmer bis 300 cm groß werden.']))
   })
 
-  it('says so when the source has no pet information', () => {
-    expect(checkFit(sp('kroton'), [], 'cat').items[0]).toEqual({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, sagt die Quelle nicht.' })
+  it('says so when no source has pet information', () => {
+    const unknown = { ...sp('kroton'), toxicToPets: null, petToxicity: { ch: null, us: null, disputed: false } }
+    expect(checkFit(unknown, [], 'cat').items[0]).toEqual({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, sagen die Quellen nicht.' })
+  })
+
+  it('warns cautiously when the two toxicity sources disagree', () => {
+    // Geldbaum: NC State says toxic to pets, Clinitox (Zürich) says non-toxic.
+    const s = sp('geldbaum')
+    expect(s.petToxicity.disputed).toBe(true)
+    expect(s.toxicToPets).toBe(true)
+    expect(checkFit(s, [], 'cat').items[0].tone).toBe('warn')
   })
 
   it('reads the largest size from the text', () => {

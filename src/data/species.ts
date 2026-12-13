@@ -5,6 +5,34 @@
  */
 import raw from '../../data/plants.json'
 import type { PropagationMethod } from './propagation'
+
+/** Clinitox (University of Zurich, veterinary toxicology) grading. */
+export type ToxGrade = 'none' | 'weak' | 'toxic' | 'strong' | 'very_strong' | 'rare_very_strong'
+
+export const toxGradeLabel: Record<ToxGrade, string> = {
+  none: 'ungiftig',
+  weak: 'schwach giftig',
+  toxic: 'giftig',
+  strong: 'stark giftig',
+  very_strong: 'sehr stark giftig',
+  rare_very_strong: 'in Ausnahmefällen sehr stark giftig',
+}
+
+export interface PetToxicity {
+  /** Clinitox grading, when the plant has an entry there. */
+  ch: { grade: ToxGrade; url: string } | null
+  /** NC State page: toxic to pets yes/no, null when it says nothing. */
+  us: boolean | null
+  /** Both sources cover it and they disagree. */
+  disputed: boolean
+}
+
+function petFields(us: boolean | null, ch: { grade: ToxGrade; url: string } | null): { toxicToPets: boolean | null; petToxicity: PetToxicity } {
+  const chToxic = ch ? ch.grade !== 'none' : null
+  const disputed = us !== null && chToxic !== null && us !== chToxic
+  const toxicToPets = chToxic === true || us === true ? true : chToxic === false || us === false ? false : null
+  return { toxicToPets, petToxicity: { ch, us, disputed } }
+}
 import de from '../../data/plants.de.json'
 import { fertPlanFor, type FertPlan } from './fertilize'
 
@@ -35,8 +63,13 @@ export interface Species {
   growthRate: string | null
   /** German, with unit, e.g. "60–300 cm"; null when the source gives no indoor size. */
   sizeText: string | null
-  /** true / false as stated by the source; null when the source says nothing about pets. */
+  /**
+   * Whether to warn pet owners. Combines both sources, cautiously: true if Clinitox (Zürich) rates the
+   * plant toxic, or if the sources disagree; false only when no source calls it toxic; null when
+   * neither source covers it. Details for display in `petToxicity`.
+   */
   toxicToPets: boolean | null
+  petToxicity: PetToxicity
   problems: string[]
   pests: string[]
   note?: string
@@ -98,7 +131,7 @@ function toSpecies(p: RawPlant): Species {
     humidity: p.humidity ? (deDict.humidity[p.humidity] ?? p.humidity) : null,
     growthRate: p.growth_rate ? (deDict.growth_rate[p.growth_rate] ?? p.growth_rate) : null,
     sizeText: sizeText(p),
-    toxicToPets: p.toxic_to_pets ?? null,
+    ...petFields(p.toxic_to_pets ?? null, (p.toxicity_ch as { grade: ToxGrade; url: string } | null) ?? null),
     problems: p.de.problems,
     pests: p.pests.map(pest),
     note: p.de.note,

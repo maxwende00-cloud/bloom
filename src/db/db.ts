@@ -47,6 +47,8 @@ export interface Plant {
   fertSnoozedUntil?: string
   /** Stands on a windowsill (colder at the roots in winter). Optional: older plants have no value. */
   onWindowsill?: boolean
+  /** Stands next to a radiator (dry, warm air in the heating season). Optional like onWindowsill. */
+  nearRadiator?: boolean
   /** 'cutting' for an Ableger; undefined (older plants) or 'new' for a plant bought or given as is. */
   origin?: 'new' | 'cutting'
   /** For an Ableger taken from one of the user's own plants: that plant's id (family tree later). */
