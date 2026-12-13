@@ -15,7 +15,7 @@ export type FertPlan =
   | { kind: 'none'; note: string }
 
 const GENERAL = 'Allgemeine Regel: alle 1–2 Monate in der Wachstumszeit'
-const NO_FREQUENCY = 'Die Quelle nennt keine Häufigkeit, darum gilt die allgemeine Regel.'
+const NO_FREQUENCY = 'Für sie gilt die allgemeine Regel: alle 1–2 Monate in der Wachstumszeit.'
 
 export const fertPlans: Record<string, FertPlan> = {
   'general rule: every 1-2 months spring to autumn, none in winter': { kind: 'interval', days: 45, source: GENERAL },
@@ -37,11 +37,11 @@ export const fertPlans: Record<string, FertPlan> = {
     kind: 'interval', days: 14, source: 'Zweimal im Monat mit halber Dosis', note: 'Alternativ wöchentlich mit einem Viertel der Dosis.',
   },
   'regularly in spring and summer': {
-    kind: 'interval', days: 45, source: 'Regelmäßig im Frühling und Sommer', note: 'Die Quelle nennt keinen genauen Rhythmus, darum gilt die allgemeine Regel (alle 1–2 Monate).',
+    kind: 'interval', days: 45, source: 'Regelmäßig im Frühling und Sommer', note: 'Bloom erinnert nach der allgemeinen Regel alle 1–2 Monate.',
   },
   'infrequently; slow-release fertilizer is ideal': {
     kind: 'season-start', source: 'Selten; ideal ist Langzeitdünger',
-    note: 'Die Quelle empfiehlt seltenes Düngen mit Langzeitdünger. Bloom erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
+    note: 'Am besten selten düngen, mit Langzeitdünger. Bloom erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.',
   },
   // Two feedings: new shoots in spring, then end of summer.
   'light feeding after new shoots form and at the end of summer': {
@@ -49,11 +49,11 @@ export const fertPlans: Record<string, FertPlan> = {
   },
   'weekly liquid fertilizer in the growing season': { kind: 'interval', days: 7, source: 'Wöchentlich Flüssigdünger in der Wachstumszeit' },
   'periodically in the growing season, none in winter': {
-    kind: 'interval', days: 45, source: 'Gelegentlich in der Wachstumszeit', note: 'Die Quelle nennt keinen genauen Rhythmus, darum gilt die allgemeine Regel (alle 1–2 Monate).',
+    kind: 'interval', days: 45, source: 'Gelegentlich in der Wachstumszeit', note: 'Bloom erinnert nach der allgemeinen Regel alle 1–2 Monate.',
   },
   'monthly dilute liquid fertilizer during active growth': { kind: 'interval', days: 30, source: 'Monatlich verdünnter Flüssigdünger' },
   // Cyclamen grows in winter and rests in summer, and the source gives no fertilizer advice.
-  'source gives no fertilizer advice': { kind: 'none', note: 'Die Quelle gibt keine Düngeempfehlung, darum keine Erinnerung.' },
+  'source gives no fertilizer advice': { kind: 'none', note: 'Zum Düngen gibt es noch keine Infos, darum keine Erinnerung.' },
 }
 
 export function fertPlanFor(fertilizeText: string): FertPlan | undefined {

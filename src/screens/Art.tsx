@@ -1,12 +1,12 @@
 import { Link, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { wishForSpecies } from '../db/wishlist'
-import { Bug, Droplets, ExternalLink, Info, PawPrint, Ruler, Sprout, Sun, Thermometer, TriangleAlert, type LucideIcon } from 'lucide-react'
+import { Bug, Droplets, Info, PawPrint, Ruler, Sprout, Sun, Thermometer, TriangleAlert, type LucideIcon } from 'lucide-react'
 import { DoodleDrop, DoodleHeart, DoodlePlus } from '../components/Doodle'
 import HangingPlant from '../components/HangingPlant'
 import type { ReactNode } from 'react'
 import BackButton from '../components/BackButton'
-import { generalRules, generalSource, getSpecies, toxGradeLabel } from '../data/species'
+import { generalRules, getSpecies, toxGradeLabel, type Species } from '../data/species'
 import Latin from '../components/Latin'
 import { PropagationInfo } from '../components/Propagation'
 
@@ -34,6 +34,14 @@ function WishButton({ speciesId }: { speciesId: string }) {
       <DoodleHeart size={16} /> Wünschen
     </Link>
   )
+}
+
+/** "Schwach giftig", "Ungiftig", ...: the finer grading where there is one. */
+function petVerdict(s: Species): string {
+  const g = s.petToxicity.ch?.grade
+  if (s.petToxicity.disputed) return 'Vorsichtshalber als giftig behandeln'
+  if (g) return toxGradeLabel[g].charAt(0).toUpperCase() + toxGradeLabel[g].slice(1)
+  return s.toxicToPets ? 'Giftig' : 'Ungiftig'
 }
 
 export default function Art() {
@@ -78,33 +86,20 @@ export default function Art() {
       <div className="chip-row">
         <span className={`chip ${s.toxicToPets ? 'chip--warn' : s.toxicToPets === false ? 'chip--ok' : ''}`}>
           <PawPrint size={14} aria-hidden="true" />
-          {s.petToxicity.disputed ? 'Haustiere: Quellen uneins' : s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Haustiere: keine Angabe'}
+          {s.petToxicity.disputed ? 'Vorsicht bei Haustieren' : s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Haustiere: noch keine Infos'}
         </span>
         {s.growthRate && <span className="chip">Wachstum {s.growthRate}</span>}
         {s.humidity && <span className="chip">Luftfeuchte {s.humidity}</span>}
       </div>
 
-      {(s.petToxicity.ch || s.petToxicity.us !== null) && (
+      {s.toxicToPets !== null && (
         <section className="card tox-card">
-          <div className="card__kicker">Giftigkeit</div>
-          <ul className="tox-list">
-            <li>
-              <span className="tox-list__source">Clinitox (Uni Zürich)</span>
-              {s.petToxicity.ch ? (
-                <a href={s.petToxicity.ch.url} target="_blank" rel="noreferrer" className={`tox-list__value${s.petToxicity.ch.grade === 'none' ? ' tox-list__value--ok' : ' tox-list__value--warn'}`}>
-                  {toxGradeLabel[s.petToxicity.ch.grade]}
-                </a>
-              ) : <span className="tox-list__value muted">nicht verzeichnet</span>}
-            </li>
-            <li>
-              <span className="tox-list__source">NC State Extension</span>
-              <span className={`tox-list__value${s.petToxicity.us === true ? ' tox-list__value--warn' : s.petToxicity.us === false ? ' tox-list__value--ok' : ' muted'}`}>
-                {s.petToxicity.us === true ? 'giftig für Haustiere' : s.petToxicity.us === false ? 'ungiftig für Haustiere' : 'keine Angabe'}
-              </span>
-            </li>
-          </ul>
+          <div className="card__kicker">Giftigkeit für Haustiere</div>
+          <p className={`tox-verdict${s.toxicToPets ? ' tox-verdict--warn' : ' tox-verdict--ok'}`}>
+            {petVerdict(s)}
+          </p>
           {s.petToxicity.disputed && (
-            <p className="small">Die Quellen sind sich nicht einig. Bloom warnt deshalb vorsichtshalber, wenn Tiere bei dir leben.</p>
+            <p className="small">Die Angaben dazu gehen auseinander. Bloom behandelt sie deshalb vorsichtshalber als giftig, wenn Tiere bei dir leben.</p>
           )}
         </section>
       )}
@@ -141,13 +136,13 @@ export default function Art() {
         <CareRow icon={Sun} label="Licht">{s.light}</CareRow>
         <CareRow icon={Sprout} label="Düngen">{s.fertilize}</CareRow>
         <CareRow icon={Thermometer} label="Mindesttemperatur">
-          {s.tempMinC !== null ? `${s.tempMinC} °C` : <span className="muted">keine Angabe in der Quelle</span>}
+          {s.tempMinC !== null ? `${s.tempMinC} °C` : <span className="muted">noch keine Infos</span>}
         </CareRow>
         <CareRow icon={Ruler} label="Größe im Zimmer">
-          {s.sizeText ?? <span className="muted">keine Angabe in der Quelle</span>}
+          {s.sizeText ?? <span className="muted">noch keine Infos</span>}
         </CareRow>
         {!s.humidity && (
-          <CareRow icon={Droplets} label="Luftfeuchte"><span className="muted">keine Angabe in der Quelle</span></CareRow>
+          <CareRow icon={Droplets} label="Luftfeuchte"><span className="muted">noch keine Infos</span></CareRow>
         )}
       </section>
 
@@ -164,7 +159,7 @@ export default function Art() {
             )
           })}
         </ul>
-        {s.problems.length === 0 && <p className="muted small">Die Quelle nennt keine typischen Probleme.</p>}
+        {s.problems.length === 0 && <p className="muted small">Noch keine typischen Probleme bekannt.</p>}
         {s.pests.length > 0 && (
           <>
             <div className="card__kicker card__kicker--sub"><Bug size={14} aria-hidden="true" /> Schädlinge</div>
@@ -186,25 +181,6 @@ export default function Art() {
         </section>
       )}
 
-      <footer className="sources">
-        Quellen:{' '}
-        <a href={s.source} target="_blank" rel="noreferrer" className="link">
-          NC State Extension <ExternalLink size={12} aria-hidden="true" />
-        </a>
-        {', '}
-        {s.sourceExtra && (
-          <>
-            <a href={s.sourceExtra} target="_blank" rel="noreferrer" className="link">
-              UW-Madison ({s.nameLatin.split(' ').slice(0, 2).join(' ')}) <ExternalLink size={12} aria-hidden="true" />
-            </a>
-            {', '}
-          </>
-        )}
-        <a href={generalSource} target="_blank" rel="noreferrer" className="link">
-          UW-Madison (allgemein) <ExternalLink size={12} aria-hidden="true" />
-        </a>
-        . Stand der Daten: 12. Dezember 2026.
-      </footer>
     </article>
   )
 }

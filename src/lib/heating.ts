@@ -34,7 +34,7 @@ export function heatingNotes(plant: Plant, s: Species, today: string): HeatingNo
       short: s.tempMinC != null ? `Fensterbank: kalte Wurzeln, braucht mind. ${s.tempMinC} °C` : 'Fensterbank: kalte Wurzeln möglich',
       text:
         'Fensterbank im Winter: Am kalten Glas und über der Fensterbank kühlen Erde und Wurzeln oft stärker ab als die Raumluft.' +
-        (s.tempMinC != null ? ` ${s.nameDe} braucht laut Quelle mindestens ${s.tempMinC} °C.` : '') +
+        (s.tempMinC != null ? ` ${s.nameDe} braucht mindestens ${s.tempMinC} °C.` : '') +
         ' Ein Untersetzer aus Kork oder Holz hält Kälte von unten ab; in kalten Nächten lieber ein Stück vom Fenster wegrücken.',
     })
   }
@@ -42,14 +42,14 @@ export function heatingNotes(plant: Plant, s: Species, today: string): HeatingNo
     let extra = ''
     let short = 'Heizung: trockene Luft'
     if (awayFromHeating(s)) {
-      extra = ` Laut Quelle sollte ${s.nameDe} nicht an der Heizung stehen.`
-      short = 'Heizung: laut Quelle besser woanders'
+      extra = ` ${s.nameDe} sollte nicht an der Heizung stehen.`
+      short = 'Heizung: steht besser woanders'
     } else if (needsHumidity(s)) {
-      extra = ` ${s.nameDe} braucht laut Quelle hohe Luftfeuchte: lieber ein Stück weg von der Heizung.`
+      extra = ` ${s.nameDe} braucht hohe Luftfeuchte: lieber ein Stück weg von der Heizung.`
       short = 'Heizung: braucht hohe Luftfeuchte'
     } else if (fineWithHeating(s)) {
-      extra = ` ${s.nameDe} kommt laut Quelle gut mit Heizungsluft zurecht.`
-      short = 'Heizung: kommt laut Quelle damit klar'
+      extra = ` ${s.nameDe} kommt gut mit Heizungsluft zurecht.`
+      short = 'Heizung: kommt damit gut klar'
     }
     notes.push({
       kind: 'radiator',

@@ -768,3 +768,6 @@ a.tox-list__value { text-decoration: underline; text-underline-offset: 3px; }
 .suggestion__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .suggestion__foot .button { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; }
 .chip--xs { padding: 2px 8px; font-size: 11px; }
+.tox-verdict { margin: 0; font-weight: 700; font-size: 16px; }
+.tox-verdict--warn { color: var(--warn-text, var(--rost)); }
+.tox-verdict--ok { color: var(--moos); }

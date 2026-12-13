@@ -7,7 +7,7 @@ import type { Plant, Pot } from '../db/db'
 import { markRooted, rootingDays } from '../db/cutting'
 import type { Species } from '../data/species'
 import {
-  CUTTING_METHODS, METHOD_ORDER, PROPAGATION_SOURCE, WATER_GLASS_NOTE, methodLabel, methodSteps, rootingCare, speciesSteps,
+  CUTTING_METHODS, METHOD_ORDER, WATER_GLASS_NOTE, methodLabel, methodSteps, rootingCare, speciesSteps,
 } from '../data/propagation'
 import { parseIso } from '../lib/dates'
 
@@ -41,7 +41,7 @@ function HowTo({ s }: { s: Species }) {
   )
 }
 
-/** Lexikon and plant page: how this plant is propagated, from its source. */
+/** Lexikon and plant page: how this plant is propagated. */
 export function PropagationInfo({ s, plantId }: { s: Species; plantId?: string }) {
   const methods = methodsOf(s)
   const [open, setOpen] = useState(false)
@@ -51,7 +51,7 @@ export function PropagationInfo({ s, plantId }: { s: Species; plantId?: string }
       {methods.length ? (
         <div className="chip-row chip-row--tight">{methods.map((m) => <span key={m} className="chip">{methodLabel[m]}</span>)}</div>
       ) : (
-        <p className="muted small">Keine Angabe in der Quelle.</p>
+        <p className="muted small">Dazu gibt es noch keine Infos.</p>
       )}
       {s.propagationNote && <p className="small">{s.propagationNote}</p>}
       {methods.some((m) => CUTTING_METHODS.has(m)) && (
@@ -67,7 +67,6 @@ export function PropagationInfo({ s, plantId }: { s: Species; plantId?: string }
           <DoodleSprout size={16} aria-hidden="true" /> Ableger eintragen
         </Link>
       )}
-      <a className="source-link small" href={PROPAGATION_SOURCE} target="_blank" rel="noreferrer">Quelle: NC State Extension, Gardener Handbook „Propagation“ und Pflanzenseite</a>
     </section>
   )
 }
@@ -128,7 +127,6 @@ export function CuttingCard({ plant, s, parent, today }: { plant: Plant; s: Spec
           <DoodlePot size={16} aria-hidden="true" /> Hat Wurzeln: eintopfen
         </button>
       )}
-      <a className="source-link small" href={PROPAGATION_SOURCE} target="_blank" rel="noreferrer">Quelle: NC State Extension, Gardener Handbook „Propagation“</a>
     </section>
   )
 }

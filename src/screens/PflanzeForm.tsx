@@ -252,7 +252,7 @@ export default function PflanzeForm() {
             ))}
             {results.length === 0 && <li className="muted center">Keine Pflanze gefunden.</li>}
           </ul>
-          <p className="muted small">Deine Art fehlt? Das Lexikon wächst; Neuzugänge kommen nur mit Quelle dazu.</p>
+          <p className="muted small">Deine Art fehlt? Das Lexikon wächst stetig.</p>
         </section>
       )}
 

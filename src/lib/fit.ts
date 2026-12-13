@@ -51,7 +51,7 @@ export function checkFit(wish: Species, owned: OwnedPlant[], pets: Pets | undefi
 
   // 1. Pets
   if (wish.petToxicity.disputed) {
-    if (pets !== 'none') items.push({ tone: 'warn', text: 'Bei der Giftigkeit für Haustiere sind sich die Quellen uneins. Vorsichtshalber außer Reichweite stellen.' })
+    if (pets !== 'none') items.push({ tone: 'warn', text: 'Bei der Giftigkeit für Haustiere gehen die Angaben auseinander. Vorsichtshalber außer Reichweite stellen.' })
   } else if (wish.toxicToPets) {
     if (pets && pets !== 'none') items.push({ tone: 'warn', text: `Giftig für Haustiere: nichts für ${petWord[pets]}, oder nur außer Reichweite.` })
     else if (pets === 'none') items.push({ tone: 'info', text: 'Giftig für Haustiere. Bei dir sind keine Tiere eingetragen.' })
@@ -59,7 +59,7 @@ export function checkFit(wish: Species, owned: OwnedPlant[], pets: Pets | undefi
   } else if (wish.toxicToPets === false && pets && pets !== 'none') {
     items.push({ tone: 'good', text: `Ungiftig für Haustiere, also okay für ${petWord[pets]}.` })
   } else if (wish.toxicToPets === null && pets !== 'none') {
-    items.push({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, sagen die Quellen nicht.' })
+    items.push({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, wissen wir noch nicht.' })
   }
 
   // 2. Already owned

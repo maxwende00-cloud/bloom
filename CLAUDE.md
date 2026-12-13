@@ -13,12 +13,15 @@ Everyone's plants, diary and wishes live in IndexedDB on their own device; an up
 - The example plant is only added on an empty device and never again.
 - Installed apps request persistent storage on start (src/lib/install.ts) so the browser does not evict the data.
 
+## Wording rule (Max, Dec 2026)
+The app never mentions sources: no "laut Quelle", no source names (NC State, Clinitox, UW-Madison), no source links in the UI. Information is stated plainly; where data is missing the app says "noch keine Infos". Sources stay in the data files and docs/datencheck.md for checking. src/data/wording.test.ts fails if a forbidden word appears in plant texts or app strings.
+
 ## Fixed decisions
 - UI language: German. Code, comments and commit messages: English.
 - Everything is free: no paid APIs, no accounts, no backend. All data stays on the device (IndexedDB), with JSON export/import as backup.
 - No AI features for now. Photo diagnosis = camera photo + questions matched against the symptom data in data/plants.json.
 - Room floor plan, window direction and light factor are v2, not MVP.
-- Plant data lives in data/plants.json (50 plants, each checked against its NC State Extension page, Monstera also UW-Madison; report in docs/datencheck.md). Never invent care data: a field the source does not cover stays null and the app shows "keine Angabe". German text sits in each plant's `de` block (`de.about`: 2-3 sentences on origin, growth and name, written in our own words from the plant's NC State page, shown in the Lexikon and on plant pages); shared labels in data/plants.de.json. Latin names follow the Catalogue of Life; German names German Wikipedia. Tools and rules for new plants: scripts/datacheck/.
+- Plant data lives in data/plants.json (50 plants, each checked against its NC State Extension page, Monstera also UW-Madison; report in docs/datencheck.md). Never invent care data: a field the source does not cover stays null and the app shows "noch keine Infos". German text sits in each plant's `de` block (`de.about`: 2-3 sentences on origin, growth and name, written in our own words from the plant's NC State page, shown in the Lexikon and on plant pages); shared labels in data/plants.de.json. Latin names follow the Catalogue of Life; German names German Wikipedia. Tools and rules for new plants: scripts/datacheck/.
 - Watering logic: the plant's dryness rule (finger test) is the truth; `start_interval_days` is only the first reminder guess, adjusted by season (summer Apr-Sep, winter Oct-Mar, eased over 3 weeks), pot factor and a learned factor (0.6-1.6, +-10 % per "noch feucht" / "war trocken").
 
 ## Stack (proposed, change if Max prefers)

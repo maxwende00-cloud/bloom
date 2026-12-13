@@ -38,14 +38,14 @@ const humid = (s: Species) => Boolean(s.humidity?.startsWith('hoch'))
 
 /** Easy, well-known picks for an empty or small shelf, each with a line backed by its data. */
 export const POPULAR: { id: string; reason: string }[] = [
-  { id: 'efeutute', reason: 'Der Klassiker unter den Rankpflanzen: hält laut Quelle auch lange Zeit mit wenig Licht durch.' },
+  { id: 'efeutute', reason: 'Der Klassiker unter den Rankpflanzen: hält auch lange Zeit mit wenig Licht durch.' },
   { id: 'gruenlilie', reason: 'Bringt den Nachwuchs gleich mit: An langen Ausläufern wachsen kleine Kindel zum Weiterverschenken.' },
   { id: 'ufopflanze', reason: 'Runde Blätter wie kleine Ufos, und sie bildet Kindel, mit denen du Freunde beglücken kannst.' },
-  { id: 'bogenhanf', reason: 'Kommt laut Quelle sogar mit sehr wenig Licht aus: ideal für die Ecke, in der sonst nichts wächst.' },
+  { id: 'bogenhanf', reason: 'Kommt sogar mit sehr wenig Licht aus: ideal für die Ecke, in der sonst nichts wächst.' },
   { id: 'schusterpalme', reason: 'Ihr englischer Spitzname heißt „Gusseisenpflanze“, so robust ist sie, sogar im Schatten.' },
   { id: 'monstera', reason: 'Die mit den Löchern: In der Natur klettert sie bis zu 20 m hoch, bei dir bleibt sie bei etwa 2 m.' },
   { id: 'geldbaum', reason: 'Wächst mit den Jahren zu einem kleinen Baum, und aus einem einzigen Blatt wird leicht eine neue Pflanze.' },
-  { id: 'kentia', reason: 'Laut Quelle sehr robust: verträgt wenig Licht, Heizungsluft und Trockenheit.' },
+  { id: 'kentia', reason: 'Sehr robust: verträgt wenig Licht, Heizungsluft und Trockenheit.' },
 ]
 
 interface Match { score: number; kind: string; variants: string[]; buddy: string }

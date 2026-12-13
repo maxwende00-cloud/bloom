@@ -80,4 +80,4 @@ export const rootingCare: string[] = [
   'Eintopfen, wenn sich Wurzeln (und neue Triebe) gebildet haben.',
 ]
 
-export const WATER_GLASS_NOTE = 'Für das Bewurzeln im Wasserglas gibt die Quelle keine Pflegeangaben. Bloom erinnert dich deshalb nicht ans Gießen; schau einfach regelmäßig nach den Wurzeln.'
+export const WATER_GLASS_NOTE = 'Zum Bewurzeln im Wasserglas gibt es noch keine Pflegetipps. Bloom erinnert dich deshalb nicht ans Gießen; schau einfach regelmäßig nach den Wurzeln.'

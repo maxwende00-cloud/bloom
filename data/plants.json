@@ -64,9 +64,9 @@
    "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
    "source_extra": "https://hort.extension.wisc.edu/articles/monstera-deliciosa/",
    "de": {
-    "light": "Mittlere Helligkeit, keine direkte Sonne (NC State); laut UW-Madison im Sommer hell, im Winter auch direkte Sonne",
+    "light": "Mittlere Helligkeit, keine direkte Sonne; im Sommer hell, im Winter verträgt sie auch direkte Sonne",
     "water_rule": "Durchdringend gießen, dann das obere Viertel bis Drittel der Erde abtrocknen lassen; im Winter weniger",
-    "fertilize": "Regelmäßig von Frühling bis Herbst (UW-Madison)",
+    "fertilize": "Regelmäßig von Frühling bis Herbst",
     "problems": [
      "Blätter „schwitzen“: Erde zu feucht, Gefahr von Wurzelfäule",
      "Braune Blattränder: Luftfeuchtigkeit zu niedrig",
@@ -120,12 +120,12 @@
    "de": {
     "light": "Mehr Licht als die grüne Monstera (panaschierte Sorten brauchen mehr Sonne), aber keine direkte Mittagssonne",
     "water_rule": "Wie die Art: durchdringend gießen, dann das obere Viertel bis Drittel abtrocknen lassen; im Winter weniger",
-    "fertilize": "Regelmäßig von Frühling bis Herbst (UW-Madison, für die Art)",
+    "fertilize": "Regelmäßig von Frühling bis Herbst, wie die Art",
     "problems": [
      "Blätter „schwitzen“: Erde zu feucht, Gefahr von Wurzelfäule",
      "Braune Blattränder: Luftfeuchtigkeit zu niedrig"
     ],
-    "note": "Sorte von Monstera deliciosa mit cremeweiß marmoriertem Muster (NC State: „wie ein Sternbild“, selten). Pflege wie die Art; Wuchs und Größe der Sorte nennt die Quelle nicht.",
+    "note": "Sorte von Monstera deliciosa mit cremeweiß marmoriertem Muster, wie ein Sternbild; selten. Pflege wie die Art; zu Wuchs und Größe der Sorte gibt es noch keine Infos.",
     "about": "Sorte der Monstera deliciosa mit cremeweiß gesprenkelten Blättern, die an einen Sternenhimmel erinnern. Wuchs und Pflege entsprechen der Art; panaschierte Sorten brauchen aber mehr Licht als rein grüne."
    },
    "propagation": [
@@ -253,7 +253,7 @@
    "de": {
     "light": "Nur einen Teil des Tages direkte Sonne (2–6 Std.); verträgt sehr wenig Licht",
     "water_rule": "Von Frühling bis Herbst zwischen dem Gießen abtrocknen lassen; im Winter nur alle 1–2 Monate",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser"
     ],
@@ -488,7 +488,7 @@
    "de": {
     "light": "Hell, indirekt oder Halbschatten; vor Nachmittagssonne schützen",
     "water_rule": "Feucht, aber gut durchlässig; empfindlich gegen zu viel Wasser",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Blattfall: zu viel oder zu wenig Wasser",
      "Braune Flecken: Temperaturschwankungen an Heizung oder Lüftung",
@@ -550,7 +550,7 @@
    "de": {
     "light": "Hell, indirekt oder Halbschatten; vor Nachmittagssonne schützen",
     "water_rule": "Regelmäßig gießen, aber nicht zu viel; von Herbst bis Ende Winter deutlich weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Verträgt keine Zugluft und keine Kälte: am liebsten immer am selben Platz"
     ],
@@ -617,7 +617,7 @@
    "de": {
     "light": "Mittleres Licht, verträgt auch wenig Licht",
     "water_rule": "Erde leicht feucht halten; im Winter weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: Erde zu nass",
      "Blattflecken"
@@ -671,11 +671,11 @@
    "de": {
     "light": "Heller Standort, indirektes Licht",
     "water_rule": "In der Wachstumszeit feucht, aber nicht nass halten",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Alle 2–3 Jahre umtopfen"
     ],
-    "note": "Für Tiere laut Quelle ungiftig, aber das Palmherz (Triebspitze) enthält Blausäure-Verbindungen und ist für Menschen giftig.",
+    "note": "Für Tiere ungiftig, aber das Palmherz (Triebspitze) enthält Blausäure-Verbindungen und ist für Menschen giftig.",
     "about": "Mehrstämmige Palme aus Madagaskar, die in der Natur bis zu 9 m hoch wird. Der Artname lutescens heißt „gelb werdend“ und bezieht sich auf die gelblichen Stiele, Blattrippen und Blüten. Die Früchte erinnern an eine Schmetterlingspuppe, daher der Gattungsname."
    },
    "propagation": [
@@ -789,7 +789,7 @@
    "de": {
     "light": "Volle Sonne bis Halbschatten",
     "water_rule": "Erde zwischen dem Gießen ganz abtrocknen lassen; im Winter seltener; am besten Tontopf mit mehreren Abzugslöchern",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser",
      "Blattflecken, Aloe-Rost, Rußtau"
@@ -844,7 +844,7 @@
    "de": {
     "light": "Volle Sonne bis Halbschatten",
     "water_rule": "Mag trockene, gut durchlässige Erde; zu viel Wasser ist das häufigste Problem",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Zu viel Wasser: das häufigste Problem"
     ],
@@ -965,7 +965,7 @@
    "de": {
     "light": "Volle Sonne (verträgt Halbschatten)",
     "water_rule": "Verträgt Trockenheit; zu viel Wasser ist das Problem",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser",
      "Schäden, Absterben: kalte Zugluft oder plötzliche Temperaturwechsel"
@@ -1073,7 +1073,7 @@
    "de": {
     "light": "Volle Sonne, sonniges Fenster",
     "water_rule": "Im Sommer durchdringend gießen, dazwischen austrocknen lassen; im Winter stark reduzieren",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Stammfäule, bakterielle Blattstreifen, Blattflecken"
     ],
@@ -1131,11 +1131,11 @@
    "de": {
     "light": "Halbschatten bis Schatten; verträgt keine direkte Sonne",
     "water_rule": "Von Frühling bis Herbst regelmäßig, im Winter sparsam gießen; verträgt Trockenheit",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Verträgt keine direkte Sonne"
     ],
-    "note": "Keine ernsthaften Schädlingsprobleme laut Quelle.",
+    "note": "Keine ernsthaften Schädlingsprobleme.",
     "about": "Immergrüne Staude aus Japan, die in aufrechten Horsten aus einem Rhizom wächst. Ihre englischen Namen „Gusseisenpflanze“ und „Kneipenpflanze“ verdankt sie ihrer Robustheit gegen Vernachlässigung. Sie gedeiht auch im tiefen Schatten."
    },
    "propagation": null,
@@ -1182,7 +1182,7 @@
    "de": {
     "light": "Hell, indirekt",
     "water_rule": "Feuchte, gut durchlässige Erde; zu viel Wasser führt zu Wurzelfäule",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Lange, dünne Triebe: zu wenig Licht",
      "Blattflecken: nasse Blätter",
@@ -1247,7 +1247,7 @@
    "de": {
     "light": "Hell, indirekt",
     "water_rule": "Feucht halten, nie austrocknen lassen; im Winter (Ruhezeit) weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser im Winter",
      "Dunkelbraune Punkte in Reihen unter den Wedeln: Sporen, normal"
@@ -1302,7 +1302,7 @@
    "de": {
     "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
     "water_rule": "Feuchte, gut durchlässige Erde",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser",
      "Blattflecken: Wasser auf den Blättern, wenig Luftbewegung",
@@ -1358,7 +1358,7 @@
    "de": {
     "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
     "water_rule": "Feuchte, gut durchlässige Erde; im Winter weniger gießen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule und bakterielle Stängelfäule: zu viel Wasser"
     ],
@@ -1530,7 +1530,7 @@
    "de": {
     "light": "Hell, indirekt; verträgt monatelang wenig Licht; starke direkte Sonne verbrennt die Blätter",
     "water_rule": "Mag eher trockene Erde; verträgt weder nasse noch sehr trockene Erde",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Gelbe Blätter, Wurzelfäule: zu viel Wasser (das Hauptproblem)",
      "Verbrannte Blätter: zu starke oder direkte Sonne"
@@ -1593,7 +1593,7 @@
    "de": {
     "light": "Am besten gefilterte Sonne; volle Sonne gibt die kräftigste Farbe; bei wenig Licht verliert sie untere Blätter und Farbe",
     "water_rule": "Regelmäßig gießen, aber zwischendurch abtrocknen lassen; im Winter weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzel- und Stängelfäule: nasse Erde",
      "Blattflecken, Pilzkrankheiten: zu dicht oder nasse Blätter",
@@ -1657,7 +1657,7 @@
    "de": {
     "light": "Das ganze Jahr hell, indirekt",
     "water_rule": "Zwischen dem Gießen abtrocknen lassen; zu nass oder zu trocken lässt Blätter fallen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Blattfall: Erde zu nass oder zu trocken",
      "Schock durch kaltes Wasser: immer zimmerwarm gießen",
@@ -1794,7 +1794,7 @@
    "de": {
     "light": "Indirektes Licht; vor direkter Sonne schützen",
     "water_rule": "Durchdringend gießen und erst wieder, wenn die oberen 2,5 cm ganz trocken sind",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu früh nachgegossen",
      "Pilzbedingte Blattflecken, Blattbrand"
@@ -1859,13 +1859,13 @@
    "de": {
     "light": "Hell mit etwas direkter Sonne für die schönsten Farben; verliert bei zu viel Schatten untere Blätter",
     "water_rule": "Von Frühling bis Herbst reichlich, im Winter sparsam gießen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Spinnmilben",
      "Verliert untere Blätter: zu viel Schatten"
     ],
     "size": "drinnen bis 90 cm",
-    "note": "Giftig für Menschen; der Saft reizt Haut und Schleimhäute und färbt Stoffe dauerhaft. Für Haustiere nennt die Quelle keine Angabe.",
+    "note": "Giftig für Menschen; der Saft reizt Haut und Schleimhäute und färbt Stoffe dauerhaft.",
     "about": "Immergrüner Strauch aus der Familie der Wolfsmilchgewächse aus Malaysia, dem Pazifik und Nordaustralien. Die Wildform ist grün, die Hunderte Sorten haben bunte Blätter in vielen Formen. Im Zimmer wird er etwa 90 cm hoch."
    },
    "propagation": null,
@@ -1920,7 +1920,7 @@
    "de": {
     "light": "Hell, indirekt; verträgt wenig bis mittleres Licht; direkte Sonne bleicht die Blätter",
     "water_rule": "In der Wachstumszeit gleichmäßig feucht halten; im Winter mehr abtrocknen lassen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Verbrannte Blätter: Fluorid oder zu viel Dünger",
      "Verblasste Farbe: zu wenig Licht oder Nährstoffe",
@@ -2050,8 +2050,8 @@
    "source": "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/",
    "de": {
     "light": "Hell, aber schattig; direkte Sonne verbrennt oder bleicht die Blätter",
-    "water_rule": "Die Quelle nennt keine Gießregel; Erde soll feucht sein. Blattwerk nutzt die allgemeine Fingerprobe.",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "water_rule": "Erde feucht halten; vor dem Gießen die Fingerprobe machen.",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Verbrannte oder ausgebleichte Blätter: direkte Sonne",
      "Bakterielle Blattflecken, Weichfäule"
@@ -2113,11 +2113,11 @@
    "de": {
     "light": "Gefiltertes Licht (z. B. hinter Gardine) 3–4 Stunden am Süd-, West- oder Ostfenster; drinnen verbrennt helles direktes Licht die Blätter",
     "water_rule": "Erde abtrocknen lassen, dann durchdringend wässern",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Blattfall: Erde zu nass oder zu trocken"
     ],
-    "note": "Laut Quelle für Hunde und Katzen ernsthaft giftig (alle Pflanzenteile). Im Topf 120–180 cm hoch.",
+    "note": "Für Hunde und Katzen ernsthaft giftig (alle Pflanzenteile). Im Topf 120–180 cm hoch.",
     "about": "Immergrüner Strauch aus Taiwan und Hainan aus der Familie der Araliengewächse. Im Freien wird er in Florida 3 bis 4,5 m hoch, im Topf 1,2 bis 1,8 m. Die Blätter stehen wie die Speichen eines Schirms."
    },
    "propagation": [
@@ -2226,9 +2226,9 @@
    "de": {
     "light": "Sonniger Platz mit etwas Nachmittagsschatten; helles Licht ist wichtig",
     "water_rule": "Mäßig gießen, wenn die Erde trocken ist; von Herbst bis Ende Winter weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [],
-    "note": "Mag durchschnittliche bis kühle Zimmertemperaturen. Probleme und Schädlinge nennt die Quelle nicht.",
+    "note": "Mag durchschnittliche bis kühle Zimmertemperaturen.",
     "about": "Sukkulenter Strauch aus Südafrika aus der Familie der Dickblattgewächse. Crassus heißt „dick“, ovata „eiförmig“, beides beschreibt die fleischigen Blätter. Mit den Jahren wächst er wie ein kleiner Baum.",
     "propagation_note": "Lässt sich leicht über Blattstecklinge vermehren."
    },
@@ -2286,7 +2286,7 @@
    "de": {
     "light": "Hell, indirekt (schönste Zeichnung); verträgt etwas wenig Licht; direkte Sonne verbrennt die Blätter",
     "water_rule": "Nicht zu viel gießen; zwischendurch abtrocknen lassen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: zu viel Wasser",
      "Blattflecken, Pilzbefall: nasse Erde oder Wasser auf den Blättern",
@@ -2414,7 +2414,7 @@
    "de": {
     "light": "Hell bis mittel, gefiltert; direkte Sonne verbrennt; bei zu wenig Licht werden die Blätter schmal",
     "water_rule": "In der Wachstumszeit feucht halten, im Winter weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Braune Blattspitzen: trockene Luft (Heizperiode)",
      "Braune Blätter: Fluorid oder Salzablagerungen"
@@ -2537,7 +2537,7 @@
    "de": {
     "light": "Hell, indirekt; zu viel Sonne verbrennt die Blätter; große Abstände zwischen den Blättern heißen zu wenig Licht",
     "water_rule": "Zwischen dem Gießen ganz austrocknen lassen; im Winter (Ruhezeit) noch weniger",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule und gelbe Blätter: zu viel Wasser",
      "Welke Blätter: zu wenig Wasser",
@@ -2606,7 +2606,7 @@
    "de": {
     "light": "Drinnen hell und indirekt; direkte Sonne verbrennt die Blätter",
     "water_rule": "Verträgt seltenes Gießen, darf aber nie ganz austrocknen; zu viel Wasser führt zu Wurzelfäule",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: nasse Erde",
      "Welke: zu viel oder zu wenig Wasser",
@@ -2670,7 +2670,7 @@
    "de": {
     "light": "Hell bis mittel; direkte Sonne verbrennt die Blätter",
     "water_rule": "Etwa zweimal pro Woche gießen; zu trocken welkt sie stark, erholt sich aber nach dem Gießen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Blätter schrumpeln und fallen: trockene Luft, Zugluft oder direkte Sonne",
      "Wurzelfäule, gelbe Blätter: zu viel Wasser",
@@ -2744,7 +2744,7 @@
    "de": {
     "light": "Hell, gefiltert",
     "water_rule": "Feuchte Erde; von unten gießen, Blätter trocken halten, Oberfläche vor dem nächsten Gießen antrocknen lassen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Zu viel Wasser: Problem Nummer eins",
      "Kronen- und Wurzelfäule, Grauschimmel",
@@ -2811,7 +2811,7 @@
    "de": {
     "light": "Hell, indirekt oder Halbschatten, nachmittags Schatten; für Blüten täglich 6–8 Stunden helles Licht",
     "water_rule": "Verträgt Trockenheit: zwischendurch abtrocknen lassen, dann durchdringend gießen",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzel- oder Stängelfäule: zu viel Wasser",
      "Mehltau: wenig Luftbewegung",
@@ -2871,14 +2871,14 @@
    "de": {
     "light": "Indirektes Licht oder ein Mix aus Sonne und Schatten; direkte Sonne verbrennt die Blätter",
     "water_rule": "Feuchte, gut durchlässige Erde; Staunässe verträgt sie nicht",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: Staunässe",
      "Blattfall: Erde zu trocken",
      "Gelbe Blätter: zu trockene Luft oder Nährstoffmangel",
      "Brennfleckenkrankheit, Mehltau"
     ],
-    "note": "Mag 18–24 °C und feuchte Luft. Laut Quelle ein Problem für Katzen; die Samen gelten als möglicherweise giftig.",
+    "note": "Mag 18–24 °C und feuchte Luft. Für Katzen problematisch; die Samen gelten als möglicherweise giftig.",
     "about": "Baum aus Sümpfen, Flussufern und Regenwäldern von Südmexiko bis Brasilien. Der Artname aquatica heißt „im Wasser lebend“. In der Natur wird sie bis zu 18 m hoch, im Zimmer meist 1,8 bis 2,4 m; die biegsamen Stämme werden oft geflochten."
    },
    "propagation": [
@@ -2937,7 +2937,7 @@
    "de": {
     "light": "Hell, indirekt; keine direkte Sonne",
     "water_rule": "Feuchte, gut durchlässige Erde",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzelfäule: schlecht durchlässige oder nasse Erde",
      "Gelbe Blätter: zu viel Wasser",
@@ -3003,7 +3003,7 @@
    "de": {
     "light": "Halbschatten",
     "water_rule": "Gießen, wenn die Oberfläche trocken ist, aber nicht zu viel",
-    "fertilize": "Quelle nennt keinen Rhythmus; allgemeine Regel: alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
     "problems": [
      "Wurzel- und Stängelfäule: zu viel Wasser",
      "Brüchige Triebe: vorsichtig behandeln"
@@ -3070,7 +3070,7 @@
    "de": {
     "light": "Hell, indirekt; bei wenig Licht wird sie schwach, blüht klein und blass",
     "water_rule": "Nur gießen, wenn sich die Erde trocken anfühlt; am Topfrand oder von unten, nie auf die Knolle; in der Sommerruhe viel weniger",
-    "fertilize": "Die Quelle gibt keine Düngeempfehlung",
+    "fertilize": "Zum Düngen gibt es noch keine Infos",
     "problems": [
      "Knollenfäule: Wasser auf die Knolle",
      "Blätter vergilben und fallen im Sommer: normale Ruhezeit",

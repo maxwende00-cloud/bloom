@@ -40,7 +40,7 @@ describe('Passt das zu mir?', () => {
 
   it('says so when no source has pet information', () => {
     const unknown = { ...sp('kroton'), toxicToPets: null, petToxicity: { ch: null, us: null, disputed: false } }
-    expect(checkFit(unknown, [], 'cat').items[0]).toEqual({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, sagen die Quellen nicht.' })
+    expect(checkFit(unknown, [], 'cat').items[0]).toEqual({ tone: 'info', text: 'Ob sie für Haustiere giftig ist, wissen wir noch nicht.' })
   })
 
   it('warns cautiously when the two toxicity sources disagree', () => {
