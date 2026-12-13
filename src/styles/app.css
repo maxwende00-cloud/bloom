@@ -661,4 +661,10 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .photo-viewer__close { position: absolute; top: calc(14px + env(safe-area-inset-top)); right: 14px; width: 44px; height: 44px; border: 0; border-radius: var(--pebble-2); background: rgba(251, 246, 233, 0.16); color: #FBF6E9; display: flex; align-items: center; justify-content: center; cursor: pointer; }
 @keyframes viewer-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .photo-viewer { animation: none; } }
-.plant-sketch { color: var(--moos); }
+/* Placeholder: a plant hanging on its cord from the top edge of the image area. */
+.arch { position: relative; }
+.hanging-plant { position: absolute; top: 0; left: 50%; height: 94%; width: auto; aspect-ratio: 100 / 124; transform: translateX(-50%); overflow: visible; pointer-events: none; }
+.hero > .hanging-plant { height: 96%; }
+.hanging-plant__sway { transform-origin: 50px 0; animation: plant-sway 7s ease-in-out infinite; }
+@keyframes plant-sway { 0%, 100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.6deg); } }
+@media (prefers-reduced-motion: reduce) { .hanging-plant__sway { animation: none; } }

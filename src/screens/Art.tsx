@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { wishForSpecies } from '../db/wishlist'
 import { Bug, Droplets, ExternalLink, Info, PawPrint, Ruler, Sprout, Sun, Thermometer, TriangleAlert, type LucideIcon } from 'lucide-react'
 import { DoodleDrop, DoodleHeart, DoodlePlus } from '../components/Doodle'
-import PlantSketch from '../components/PlantSketch'
+import HangingPlant from '../components/HangingPlant'
 import type { ReactNode } from 'react'
 import BackButton from '../components/BackButton'
 import { generalRules, generalSource, getSpecies } from '../data/species'
@@ -52,7 +52,7 @@ export default function Art() {
     <article className="species-detail">
       <div className="hero">
         <div className="hero__back"><BackButton fallback="/lexikon" /></div>
-        <PlantSketch size={110} />
+        <HangingPlant />
       </div>
 
       <header>

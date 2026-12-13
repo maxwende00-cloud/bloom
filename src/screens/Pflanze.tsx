@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
 import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus } from '../components/Doodle'
-import PlantSketch from '../components/PlantSketch'
+import HangingPlant from '../components/HangingPlant'
 import PhotoViewer from '../components/PhotoViewer'
 import BackButton from '../components/BackButton'
 import WaterActions from '../components/WaterActions'
@@ -89,7 +89,7 @@ export default function Pflanze() {
         <Link to={`/pflanze/${plant.id}/bearbeiten`} className="icon-button hero__edit" aria-label="Bearbeiten">
           <Pencil size={20} strokeWidth={1.75} aria-hidden="true" />
         </Link>
-        {!photoUrl && <PlantSketch size={110} />}
+        {!photoUrl && <HangingPlant />}
       </div>
       {viewing && photoUrl && <PhotoViewer src={photoUrl} alt={`Foto von ${plant.nickname}`} onClose={closeViewer} />}
 
