@@ -6,7 +6,7 @@ const tabs: { to: string; key: string; label: string; icon: DoodleIcon; alsoActi
   { to: '/heute', key: 'heute', label: 'Heute', icon: DoodleSun },
   { to: '/regal', key: 'regal', label: 'Regal', icon: DoodlePot, alsoActive: ['/pflanze'] },
   { to: '/wuensche', key: 'wuensche', label: 'Wünsche', icon: DoodleHeart, alsoActive: ['/wuensche/', '/wunsch/'] },
-  { to: '/profil', key: 'profil', label: 'Profil', icon: DoodlePerson, alsoActive: ['/lexikon'] },
+  { to: '/profil', key: 'profil', label: 'Profil', icon: DoodlePerson, alsoActive: ['/lexikon', '/urlaub'] },
 ]
 
 export default function BottomNav() {

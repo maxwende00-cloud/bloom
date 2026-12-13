@@ -51,6 +51,7 @@ Everyone's plants, diary and wishes live in IndexedDB on their own device; an up
 - Backup: one JSON file (`app: "blattwerk"`, `format: 1`) with rooms, plants, diary and the theme; photos inline as base64 data URLs. Import validates first, then replaces or merges (merge matches rooms by name). Bump `BACKUP_FORMAT` in src/lib/backup.ts and keep reading old formats when the data model changes. Last backup time lives in localStorage (`blattwerk.lastBackup`).
 - Profile name: Profil → "Dein Name" (localStorage `blattwerk.name`, max 30 chars); once set, the card shows the name as text beside the initial with a pencil button to edit, greets on Heute and Profil, included in backups.
 - Regal: one continuous 2-column grid (left to right), plants ordered by room; with several rooms each card names its room, the room tabs filter.
+- Urlaubsmodus (/urlaub, Profil menu): trip in localStorage `blattwerk.vacation` {from, to, sitter, done} (src/lib/trip.ts). src/lib/vacation.ts plans it: everything is checked the day before leaving, then the normal interval says who manages alone and which days the sitter waters (`dry_fully` plants: finger test first). No water amounts (not in the sources): the sitter sheet gives each plant's water rule. Share via the share sheet or clipboard, print with print CSS. Heute shows a banner 14 days before, while away and 3 days after the return.
 - Wunschliste: store `wishlist` (priority 1-3, target price, note). "Passt das zu mir?" (src/lib/fit.ts) only compares facts from the species data plus the pets setting (Profil, localStorage `blattwerk.pets`); light matching waits for v2 rooms. "Gekauft" opens the add-plant form with `?wunsch=`; on save the note becomes the first diary entry and the wish is removed. Backups include the wishlist and pets (older backups without them still load).
 - Installable app (PWA): vite-plugin-pwa in vite.config.ts (manifest, offline precache, `registerType: 'prompt'` with UpdatePrompt banner). Icons are generated from public/app-icon.svg (no SVG filters there) with `npx pwa-assets-generator`. `base: './'` so the build runs from any sub-path. Install card in Profil (src/lib/install.ts). The service worker only runs in the production build: test with `npm run build` + `npm run preview` (port 4173). Installing on a phone needs HTTPS hosting.
 - Dev only: `?heute=2026-06-10` in the URL pretends it is that day (season testing).
@@ -65,4 +66,5 @@ Everyone's plants, diary and wishes live in IndexedDB on their own device; an up
 6. Plant diary (auto entries for watering/fertilizing, manual photo/notes)
 7. JSON backup export/import
 Done after the MVP: Wunschliste (v0.2).
-Later: Urlaubsmodus, Foto-Diagnose (symptom database), photo comparison, then v2 room map.
+Done: Urlaubsmodus (v0.3).
+Later: Foto-Diagnose (symptom database), photo comparison, then v2 room map.

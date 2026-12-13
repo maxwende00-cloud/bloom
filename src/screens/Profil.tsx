@@ -1,7 +1,12 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronRight, Monitor, Moon, Pencil, Sun } from 'lucide-react'
-import { DoodleBook, DoodleFlower } from '../components/Doodle'
+import { DoodleBook, DoodleFlower, DoodleSuitcase } from '../components/Doodle'
+import { useTrip } from '../lib/trip'
+import { parseIso } from '../lib/dates'
+
+const tripFmt = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'short' })
+const tripDate = (iso: string) => tripFmt.format(parseIso(iso))
 import ScreenHeader from '../components/ScreenHeader'
 import BackupCard from '../components/BackupCard'
 import InstallCard from '../components/InstallCard'
@@ -21,6 +26,7 @@ export default function Profil() {
   const [theme, setTheme] = useThemePref()
   const [pets, setPets] = usePets()
   const [name, setName] = useName()
+  const trip = useTrip()
   const shown = name.trim()
   const [editing, setEditing] = useState(false)
   const [draft, setDraft] = useState('')
@@ -77,6 +83,14 @@ export default function Profil() {
           </span>
           <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
         </Link>
+        <Link to="/urlaub" className="menu__item">
+          <span className="menu__icon menu__icon--trip"><DoodleSuitcase size={20} strokeWidth={1.75} aria-hidden="true" /></span>
+          <span className="menu__text">
+            <span className="menu__title">Urlaubsmodus</span>
+            <span className="menu__sub">{trip ? `Weg vom ${tripDate(trip.from)} bis ${tripDate(trip.to)}` : 'Wer gießt, wenn du weg bist?'}</span>
+          </span>
+          <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
+        </Link>
       </nav>
 
       <h2 className="section-label">Einstellungen</h2>
@@ -126,7 +140,6 @@ export default function Profil() {
 
       <BackupCard theme={theme} onTheme={setTheme} />
 
-      <p className="muted small">Der Urlaubsmodus kommt später hierher.</p>
     </>
   )
 }

@@ -22,6 +22,7 @@ const Tagebuch = lazy(() => import('./screens/Tagebuch'))
 const Eintrag = lazy(() => import('./screens/Eintrag'))
 const Wunsch = lazy(() => import('./screens/Wunsch'))
 const WunschForm = lazy(() => import('./screens/WunschForm'))
+const Urlaub = lazy(() => import('./screens/Urlaub'))
 
 export default function App() {
   const { pathname } = useLocation()
@@ -55,6 +56,7 @@ export default function App() {
                 <Route path="/wunsch/:id/bearbeiten" element={<WunschForm />} />
                 <Route path="/profil" element={<Profil />} />
                 <Route path="/lexikon" element={<Lexikon />} />
+                <Route path="/urlaub" element={<Urlaub />} />
                 <Route path="/lexikon/:id" element={<Art />} />
                 <Route path="*" element={<Navigate to="/heute" replace />} />
               </Routes>

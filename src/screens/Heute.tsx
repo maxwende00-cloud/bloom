@@ -17,6 +17,7 @@ import { dueReason } from '../lib/explain'
 import { formatToday, formatTodayShort, relativeDay } from '../lib/dates'
 import { useToday } from '../lib/useToday'
 import { getName } from '../lib/settings'
+import TripBanner from '../components/TripBanner'
 import { seasonPhase, type SeasonPhase, type WaterStatus } from '../lib/watering'
 import { num } from '../lib/format'
 import Latin from '../components/Latin'
@@ -98,6 +99,7 @@ export default function Heute() {
   const phase = seasonPhase(today)
   const winterish = phase === 'winter' || phase === 'to-winter'
   const header = (
+    <>
     <ScreenHeader
       kicker={greetName ? `Hallo ${greetName}! · ${formatTodayShort(today)}` : formatToday(today)}
       title="Heute"
@@ -108,6 +110,8 @@ export default function Heute() {
         </span>
       }
     />
+    <TripBanner today={today} />
+    </>
   )
   if (!data) return header
 
