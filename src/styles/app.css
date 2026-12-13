@@ -271,6 +271,9 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .plant-card__image { height: 120px; border-radius: 60px 60px 12px 12px; }
 .plant-card .plant-name, .plant-card .latin-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .plant-name--sm { font-size: 16px; }
+.about-text { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--moos); }
+.about-card { background: var(--karte); border-radius: var(--radius-card); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.about-card__title { margin: 0; font-family: var(--font-brand); font-weight: 650; font-size: 17px; }
 .card.profile-card { display: flex; flex-direction: row; align-items: flex-start; gap: 14px; }
 .profile-card__avatar { flex-shrink: 0; width: 56px; height: 54px; border-radius: var(--pebble-3); transform: rotate(-3deg); background: var(--salbei); color: var(--tinte); display: flex; align-items: center; justify-content: center; font-family: var(--font-brand); font-weight: 650; font-size: 26px; }
 .profile-card__field { flex: 1; min-width: 0; }

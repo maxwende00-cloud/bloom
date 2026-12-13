@@ -8,7 +8,7 @@ import { addDays, todayIso } from '../lib/dates'
 import { uid } from '../lib/id'
 
 const FLAG = 'blattwerk.exampleSeeded'
-export const EXAMPLE_SPECIES = 'monstera-thai-constellation'
+export const EXAMPLE_SPECIES = 'efeutute'
 
 export async function ensureExamplePlant(): Promise<void> {
   if (localStorage.getItem(FLAG)) return
@@ -22,13 +22,13 @@ export async function ensureExamplePlant(): Promise<void> {
   const plant: Plant = {
     id: uid(),
     speciesId: EXAMPLE_SPECIES,
-    nickname: 'Stella',
+    nickname: 'Didem',
     roomId: room.id,
-    pot: { sizeCm: 21, material: 'plastic', drainage: true },
+    pot: { sizeCm: 14, material: 'plastic', drainage: true },
     acquiredOn: addDays(today, -380),
     learnedFactor: 1,
-    // Winter interval is 14 days: due today, so the Heute tab shows her right away.
-    lastWateredOn: addDays(today, -14),
+    // Efeutute winter interval is 12 days: due today, so the Heute tab shows her right away.
+    lastWateredOn: addDays(today, -12),
     isExample: true,
     createdAt: Date.now(),
   }
@@ -38,10 +38,10 @@ export async function ensureExamplePlant(): Promise<void> {
   })
   const diary: DiaryEntry[] = [
     entry(380, 'note', 'Beispielpflanze: So sieht ein Tagebuch aus. Gießen und Düngen trägt Bloom selbst ein; Fotos, neue Blätter und Notizen kannst du ergänzen.'),
-    entry(42, 'watered'),
-    entry(28, 'watered'),
-    entry(20, 'new_leaf', 'Neues Blatt mit cremeweißen Sprenkeln'),
-    entry(14, 'watered'),
+    entry(36, 'watered'),
+    entry(24, 'watered'),
+    entry(18, 'new_leaf', 'Neues Blatt an der längsten Ranke'),
+    entry(12, 'watered'),
   ]
   await db.transaction('rw', db.plants, db.diary, async () => {
     await db.plants.add(plant)

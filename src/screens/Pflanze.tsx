@@ -94,6 +94,13 @@ export default function Pflanze() {
         </p>
       )}
 
+      {s && (
+        <section className="about-card" aria-label={`Über ${s.nameDe}`}>
+          <h2 className="about-card__title">Über {plant.nickname === s.nameDe ? 'diese Pflanze' : `${s.nameDe}`}</h2>
+          <p className="about-text">{s.about}</p>
+        </section>
+      )}
+
       <div className="chip-row">
         <span className="chip">{room?.name ?? 'Ohne Raum'}</span>
         <span className="chip">Topf {plant.pot.sizeCm} cm {potMaterialLabel[plant.pot.material]}</span>

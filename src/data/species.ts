@@ -39,6 +39,8 @@ export interface Species {
   problems: string[]
   pests: string[]
   note?: string
+  /** A few sentences about the plant (origin, growth, name), written from its source page. */
+  about: string
   source: string
   sourceExtra?: string
 }
@@ -46,7 +48,7 @@ export interface Species {
 type RawPlant = (typeof raw.plants)[number] & {
   cultivar_of?: string
   source_extra?: string
-  de: { light: string; water_rule: string; fertilize: string; problems: string[]; size?: string; note?: string }
+  de: { light: string; water_rule: string; fertilize: string; problems: string[]; size?: string; note?: string; about: string }
 }
 
 const deDict = de as unknown as {
@@ -95,6 +97,7 @@ function toSpecies(p: RawPlant): Species {
     problems: p.de.problems,
     pests: p.pests.map(pest),
     note: p.de.note,
+    about: p.de.about,
     source: p.source,
     sourceExtra: p.source_extra,
   }

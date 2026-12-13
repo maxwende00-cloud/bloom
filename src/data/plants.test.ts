@@ -81,4 +81,10 @@ describe('botanical name typesetting', async () => {
     expect(latinParts('Dracaena reflexa var. angustifolia').map((p) => p.italic)).toEqual([true, false, true])
     expect(latinParts('Alocasia × mortfontanensis').map((p) => p.text)).toEqual(['Alocasia', ' ×', ' mortfontanensis'])
   })
+  it('gives every plant a short German portrait', () => {
+    for (const s of species) {
+      expect(s.about, s.id).toMatch(/\S/)
+      expect(s.about.length, s.id).toBeLessThan(400)
+    }
+  })
 })

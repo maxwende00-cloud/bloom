@@ -64,6 +64,8 @@ export default function Art() {
         )}
       </header>
 
+      <p className="about-text">{s.about}</p>
+
       <div className="action-row">
         <Link to={`/regal/neu?art=${s.id}`} className="button button--primary">
           <DoodlePlus size={16} aria-hidden="true" /> In mein Regal
