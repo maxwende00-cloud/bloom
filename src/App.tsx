@@ -5,7 +5,7 @@ import AppBar from './components/AppBar'
 import UpdatePrompt from './components/UpdatePrompt'
 import ErrorBoundary from './components/ErrorBoundary'
 import { DoodleFilters } from './components/Doodle'
-import buddyUrl from './assets/sprout-buddy.svg'
+import SproutBuddy from './components/SproutBuddy'
 import { ToastProvider } from './components/Toast'
 // The daily screens load with the app; everything else is split off and loaded on first use
 // (the service worker precaches those chunks too, so they still open instantly offline).
@@ -34,8 +34,8 @@ export default function App() {
   return (
     <ToastProvider>
       <DoodleFilters />
-      {/* The sprout buddy peeks over the bottom navigation, behind the content (decorative). */}
-      <img className="backdrop-buddy" src={buddyUrl} alt="" aria-hidden="true" />
+      {/* The sprout buddy stands on the bottom navigation, in front of the content. */}
+      <SproutBuddy />
       <div className="app">
         <main className="app-main">
           {isTab && <AppBar />}

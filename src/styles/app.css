@@ -609,7 +609,17 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
   bottom: calc(var(--nav-height) + env(safe-area-inset-bottom));
   right: calc(50% - (4 * var(--nav-item-w) + 6px + 24px) / 2 + 30px);
 }
-:root[data-theme="dark"] .backdrop-buddy { filter: brightness(0.85); }
+:root[data-theme="dark"] .backdrop-buddy .buddy-art { filter: brightness(0.85); }
+.buddy-art { display: block; width: 100%; height: auto; }
+/* Easter egg: the top of his head is tappable (the rest of him lets taps through). */
+.buddy-pat { position: absolute; left: 20%; top: 0; width: 60%; height: 52%; padding: 0; border: 0; border-radius: 50% 50% 40% 40%; background: transparent; cursor: pointer; pointer-events: auto; -webkit-tap-highlight-color: transparent; }
+.buddy-pat:focus-visible { outline: 2px solid var(--senf); outline-offset: 2px; }
+.backdrop-buddy--happy .buddy-art { animation: buddy-wiggle 0.5s ease-in-out; transform-origin: 50% 100%; }
+.buddy-heart { position: absolute; left: 50%; top: -6px; width: 22px; height: 20px; margin-left: -11px; fill: var(--koralle); animation: buddy-heart 1.6s ease-out forwards; }
+@keyframes buddy-heart { 0% { opacity: 0; transform: translateY(8px) scale(0.4); } 20% { opacity: 1; transform: translateY(0) scale(1.1); } 35% { transform: translateY(-4px) scale(1); } 100% { opacity: 0; transform: translateY(-30px) scale(0.9); } }
+@keyframes buddy-wiggle { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-3deg); } 65% { transform: rotate(2.5deg); } }
+@media (prefers-reduced-motion: reduce) { .backdrop-buddy--happy .buddy-art { animation: none; } .buddy-heart { animation: buddy-heart-still 1.6s forwards; } }
+@keyframes buddy-heart-still { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
 .error-detail { font-family: ui-monospace, monospace; font-size: 11px; margin: 4px 0 0; word-break: break-word; }
 
 /* Urlaubsmodus */
