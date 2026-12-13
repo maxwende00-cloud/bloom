@@ -70,6 +70,16 @@ export async function storageStatus(): Promise<{ persisted: boolean; usedMb?: nu
   return { persisted, usedMb: est?.usage !== undefined ? Math.round((est.usage / 1024 / 1024) * 10) / 10 : undefined }
 }
 
+/**
+ * Installed app: ask once per start for durable storage, so the browser never clears the plants
+ * to free space. Chrome grants it silently for installed apps; browser tabs are left alone
+ * (Firefox would show a permission prompt there; the Profil card offers it instead).
+ */
+export function protectStorageWhenInstalled(): void {
+  const standalone = window.matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone
+  if (standalone) void navigator.storage?.persist?.()
+}
+
 export async function requestPersistence(): Promise<boolean> {
   return navigator.storage?.persist ? navigator.storage.persist() : false
 }

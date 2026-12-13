@@ -5,6 +5,14 @@ The app was called Blattwerk until Dec 2026. Internal names keep the old spellin
 Mobile-first web app (PWA) to track houseplants: what you own, where it stands, when to water and fertilize, and why.
 Owner: Max. Planning happened in the "Coding" project; the full concept is in docs/konzept.md.
 
+## Updates must never lose data (rule from Max, Dec 2026)
+Everyone's plants, diary and wishes live in IndexedDB on their own device; an update only swaps the app files and must keep all of it.
+- Schema changes only ADD a new `this.version(n+1)` in src/db/db.ts. Never edit or delete an existing version block or store, never rename the database. If a field changes shape, migrate it in an `.upgrade()` that keeps the data.
+- src/db/upgrade.test.ts opens a first-release database with the current schema and must keep passing unchanged; extend it for each new version.
+- Never change the app's address (https://maxwende00-cloud.github.io/bloom/): data belongs to the origin and path, so a new URL starts with an empty app. Same for the localStorage keys `blattwerk.*`.
+- The example plant is only added on an empty device and never again.
+- Installed apps request persistent storage on start (src/lib/install.ts) so the browser does not evict the data.
+
 ## Fixed decisions
 - UI language: German. Code, comments and commit messages: English.
 - Everything is free: no paid APIs, no accounts, no backend. All data stays on the device (IndexedDB), with JSON export/import as backup.
@@ -21,7 +29,8 @@ Owner: Max. Planning happened in the "Coding" project; the full concept is in do
 
 ## Design ("Botanisches Journal")
 - Name and logo: "Bloom" set in Schoolbell (`--font-wordmark`); logo is a hand-drawn five-petal flower (DoodleFlower) on a cream disc in an olive pebble (`--oliv` #6E7D4B). App icons are generated from public/app-icon.svg.
-- Background character: an original "sprout buddy" (src/assets/sprout-buddy.svg) peeks over the bottom nav behind the content. Do not replace it with third-party characters (e.g. Smiski): the app is public.
+- Sprout buddy: an original character (src/assets/sprout-buddy.svg) standing on the bottom nav, always in front of the content (z-index 12, taps pass through); pages end with `--buddy-room` of extra space so the last card can scroll past him.
+- Startup screen: #splash in index.html (logo, Schoolbell wordmark, "Deine Zimmerpflanzen"), shown for at least 2 s (src/lib/splash.ts). Do not replace it with third-party characters (e.g. Smiski): the app is public.
 - Tokens: design/tokens.css. Fonts: Fraunces (plant names, headings), Inter (UI).
 - Palette "Kraftpapier" (Dec 2026, from a sticker/kraft-paper reference): cream background #F3EAD3, sage-olive #8E9E6A, apricot #F2B865, dusty blue #8DB9D3, terracotta #DE6F55, dark olive text #3A4429. Token names stayed (moos, senf, wasser, ...), only values changed; see design/tokens.css.
 - Coloured fills (apricot, sage, blue) always take `--tinte` (dark olive ink) for text and icons; terracotta takes `--creme`; destructive buttons use `--rost` with `--creme`. Avoid hard-coded colours in CSS: use tokens.
@@ -32,6 +41,7 @@ Owner: Max. Planning happened in the "Coding" project; the full concept is in do
 
 ## Implementation notes
 - Fonts: Shantell Sans (Arrow Type, weight 650) via `--font-brand` for the app name, h1 titles and plant names, chosen to match the hand-drawn icons (Charm was tried first and felt too fancy). Latin names stay Fraunces italic; UI text is Inter. One token in src/styles/app.css switches it.
+- Dark mode: never let a dark-theme override repaint a coloured fill (active nav pebble, buttons); ink icons on dark fills become invisible. Scope such rules with :not(.active).
 - Theme: System / Hell / Dunkel in Profil. Stored in localStorage (`blattwerk.theme`) so index.html can set `data-theme` before first paint; dark styles use `:root[data-theme="dark"]`, not media queries.
 - Fertilizer plans: src/data/fertilize.ts maps each `fertilize` text in plants.json to a reminder (or kind "none"); a test fails if a plant's text has no plan. src/data/plants.test.ts guards the data (German text, pests, sources, unique names).
 - Example plant: "Stella" (Monstera 'Thai Constellation') is added once on an empty device (src/db/example.ts, flag `blattwerk.exampleSeeded`).

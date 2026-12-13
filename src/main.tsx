@@ -10,11 +10,13 @@ import '../design/tokens.css'
 import './styles/app.css'
 import App from './App'
 import { initTheme } from './lib/theme'
-import { initInstallCapture } from './lib/install'
+import { initInstallCapture, protectStorageWhenInstalled } from './lib/install'
 import { ensureExamplePlant } from './db/example'
+import { hideSplash } from './lib/splash'
 
 initTheme()
 initInstallCapture()
+protectStorageWhenInstalled()
 void ensureExamplePlant()
 
 createRoot(document.getElementById('root')!).render(
@@ -24,3 +26,4 @@ createRoot(document.getElementById('root')!).render(
     </HashRouter>
   </StrictMode>,
 )
+hideSplash()

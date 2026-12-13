@@ -22,8 +22,27 @@
     <meta name="apple-mobile-web-app-title" content="Bloom" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>Bloom</title>
+    <style>
+      /* Startup screen: painted before any JavaScript, removed by src/lib/splash.ts. */
+      #splash { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: #F3EAD3; color: #3A4429; transition: opacity 0.5s ease, visibility 0.5s; }
+      :root[data-theme="dark"] #splash { background: #191B12; color: #EFE7D1; }
+      #splash img { width: 116px; height: 116px; animation: splash-pop 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.3) both, splash-sway 2.6s ease-in-out 0.7s infinite; }
+      #splash .splash__name { font-family: 'Schoolbell', cursive; font-size: 52px; line-height: 1; opacity: 0; transform: translateY(6px); transition: opacity 0.4s ease, transform 0.4s ease; }
+      #splash .splash__tag { font: 500 14px/1.4 system-ui, sans-serif; opacity: 0; transition: opacity 0.4s ease 0.25s; color: inherit; }
+      #splash.splash--ready .splash__name { opacity: 1; transform: none; }
+      #splash.splash--ready .splash__tag { opacity: 0.7; }
+      #splash.splash--out { opacity: 0; visibility: hidden; }
+      @keyframes splash-pop { from { transform: scale(0.6) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+      @keyframes splash-sway { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-5deg); } }
+      @media (prefers-reduced-motion: reduce) { #splash img { animation: none; } #splash .splash__name { transform: none; } }
+    </style>
   </head>
   <body>
+    <div id="splash" aria-hidden="true">
+      <img src="icon.svg" alt="" />
+      <div class="splash__name">Bloom</div>
+      <div class="splash__tag">Deine Zimmerpflanzen</div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

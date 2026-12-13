@@ -8,6 +8,8 @@
   /* Schoolbell (Font Diner): the hand-written "Bloom" wordmark. */
   --font-wordmark: "Schoolbell", "Shantell Sans Variable", cursive;
   --nav-height: 72px;
+  /* Extra space at the end of each page, so the last card can scroll up past the sprout buddy. */
+  --buddy-room: 84px;
   color-scheme: light;
 }
 :root[data-theme="dark"] { color-scheme: dark; }
@@ -39,7 +41,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 }
 .app-main {
   flex: 1;
-  padding: calc(28px + env(safe-area-inset-top)) 20px calc(var(--nav-height) + 24px + env(safe-area-inset-bottom));
+  padding: calc(28px + env(safe-area-inset-top)) 20px calc(var(--nav-height) + 24px + var(--buddy-room) + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -512,7 +514,7 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .type-tile:nth-child(5) .type-tile__icon { border-radius: var(--pebble-2); }
 .type-tile--on .type-tile__icon { background: var(--salbei-hell); }
 @media (prefers-reduced-motion: reduce) { .bottom-nav__item.active .bottom-nav__pill, .fab, .logo-pebble { transform: none; } }
-:root[data-theme="dark"] .bottom-nav__pill { background: var(--papier); }
+:root[data-theme="dark"] .bottom-nav__item:not(.active) .bottom-nav__pill { background: var(--papier); color: var(--moos-2); }
 
 /* ---------- Wunschliste ---------- */
 .hearts { display: inline-flex; gap: 1px; vertical-align: middle; }
@@ -577,13 +579,14 @@ h1, h2, h3 { font-family: var(--font-brand); font-weight: 650; margin: 0; }
 .install-steps__icon { display: inline-flex; vertical-align: -2px; color: var(--wasser-text); }
 
 /* ---------- Sprout buddy (background character) ---------- */
+/* The sprout buddy sits ON the bottom navigation, in front of the content: text and cards scroll
+   behind him. Taps go through him (pointer-events: none). Above the nav (10), below toasts (20). */
 .backdrop-buddy {
-  position: fixed; z-index: 0; pointer-events: none; user-select: none;
+  position: fixed; z-index: 12; pointer-events: none; user-select: none;
   width: 116px; height: auto;
   /* Hands rest on the top edge of the bottom navigation. */
   bottom: calc(var(--nav-bar-height, 78px) + env(safe-area-inset-bottom) - 6px);
   right: max(14px, calc(50vw - 240px + 14px));
-  opacity: 0.85;
 }
-:root[data-theme="dark"] .backdrop-buddy { opacity: 0.55; }
+:root[data-theme="dark"] .backdrop-buddy { filter: brightness(0.85); }
 .error-detail { font-family: ui-monospace, monospace; font-size: 11px; margin: 4px 0 0; word-break: break-word; }
