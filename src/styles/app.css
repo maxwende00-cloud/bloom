@@ -780,8 +780,9 @@ a.tox-list__value { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Pflanzen-Check: chat with the sprout buddy */
 .plant-check { padding-bottom: var(--buddy-room); }
-.check-cta { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: var(--pebble-2); background: color-mix(in srgb, var(--koralle) 22%, var(--karte)); border: 1.5px solid color-mix(in srgb, var(--koralle) 55%, transparent); color: var(--moos); text-decoration: none; }
-.check-cta:hover { background: color-mix(in srgb, var(--koralle) 30%, var(--karte)); }
+.check-cta { display: flex; align-items: center; gap: 12px; padding: 14px 18px 14px 14px; border-radius: 30px 38px 32px 40px / 34px 28px 38px 30px; background: color-mix(in srgb, var(--senf) 30%, var(--karte)); border: 1.5px solid color-mix(in srgb, var(--senf) 70%, transparent); color: var(--moos); text-decoration: none; }
+.check-cta:hover { background: color-mix(in srgb, var(--senf) 40%, var(--karte)); }
+:root[data-theme="dark"] .check-cta { background: color-mix(in srgb, var(--senf) 16%, var(--karte)); }
 .check-cta:focus-visible { outline: 2px solid var(--senf); outline-offset: 2px; }
 .check-cta .buddy-avatar { flex: none; }
 .check-cta__text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }

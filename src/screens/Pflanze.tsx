@@ -143,15 +143,6 @@ export default function Pflanze() {
         </p>
       ))}
 
-      <Link to={`/check?pflanze=${plant.id}`} className="check-cta">
-        <BuddyAvatar size={52} />
-        <span className="check-cta__text">
-          <span className="check-cta__title">Was fehlt {plant.nickname}?</span>
-          <span className="check-cta__sub">Gelbe Blätter, braune Spitzen, Schädlinge? Frag den kleinen Sprössling.</span>
-        </span>
-        <ChevronRight size={20} strokeWidth={1.75} aria-hidden="true" />
-      </Link>
-
       {(parent || plant.cutting?.from || children.length > 0) && !isRooting(plant) && (
         <p className="family-line small">
           {parent && <>Ableger von <Link to={`/pflanze/${parent.id}`} className="link">{parent.nickname}</Link>. </>}
@@ -211,6 +202,17 @@ export default function Pflanze() {
       )}
 
       {s && !isRooting(plant) && <FertCard plant={plant} species={s} today={today} />}
+
+      {!isRooting(plant) && (
+        <Link to={`/check?pflanze=${plant.id}`} className="check-cta">
+        <BuddyAvatar size={52} />
+        <span className="check-cta__text">
+          <span className="check-cta__title">Was fehlt {plant.nickname}?</span>
+          <span className="check-cta__sub">Gelbe Blätter, braune Spitzen, Schädlinge? Frag den kleinen Sprössling.</span>
+        </span>
+        <ChevronRight size={20} strokeWidth={1.75} aria-hidden="true" />
+        </Link>
+      )}
 
       {s && !isRooting(plant) && <PropagationInfo s={s} plantId={plant.id} />}
 
