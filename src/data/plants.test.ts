@@ -8,10 +8,10 @@ const plants = raw.plants as Raw[]
 const levels = Object.keys(raw.dryness_check_levels)
 
 describe('plant data', () => {
-  it('has 64 plants with unique ids and Latin names', () => {
-    expect(plants).toHaveLength(64)
-    expect(new Set(plants.map((p) => p.id)).size).toBe(64)
-    expect(new Set(plants.map((p) => p.name_latin)).size).toBe(64)
+  it('has 100 plants with unique ids and Latin names', () => {
+    expect(plants).toHaveLength(100)
+    expect(new Set(plants.map((p) => p.id)).size).toBe(100)
+    expect(new Set(plants.map((p) => p.name_latin)).size).toBe(100)
   })
 
   it('cites an approved source page for every plant (NC State, or Missouri Botanical Garden)', () => {
@@ -59,7 +59,8 @@ describe('plant data', () => {
 
 describe('search', () => {
   it('finds plants by old Latin names and other German names', () => {
-    expect(searchSpecies('Sansevieria').map((s) => s.id)).toEqual(['bogenhanf'])
+    // Both former Sansevierias: Bogenhanf (S. trifasciata) and Dracaena angolensis (S. cylindrica).
+    expect(searchSpecies('Sansevieria').map((s) => s.id)).toEqual(expect.arrayContaining(['bogenhanf', 'zylinder-bogenhanf']))
     expect(searchSpecies('Saintpaulia').map((s) => s.id)).toEqual(['usambaraveilchen'])
     expect(searchSpecies('Dypsis').map((s) => s.id)).toEqual(['goldfruchtpalme'])
     expect(searchSpecies('friedenslilie').map((s) => s.id)).toEqual(['einblatt'])

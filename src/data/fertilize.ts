@@ -37,6 +37,9 @@ export const fertPlans: Record<string, FertPlan> = {
     kind: 'interval', days: 14, source: 'Zweimal im Monat mit halber Dosis', note: 'Alternativ wöchentlich mit einem Viertel der Dosis.',
   },
   'every 1-2 months in spring and summer, none in winter': { kind: 'interval', days: 45, source: 'Alle 1–2 Monate im Frühling und Sommer' },
+  'lightly once or twice in the growing season': { kind: 'interval', days: 90, source: 'Ein- bis zweimal in der Wachstumszeit, schwach dosiert' },
+  'slow-release fertilizer in the growing season': { kind: 'season-start', source: 'Langzeitdünger in der Wachstumszeit', note: 'Bloom erinnert einmal zum Start der Wachstumszeit; Menge nach Packung.' },
+  'four times a year in the growing season': { kind: 'interval', days: 45, source: 'Viermal in der Wachstumszeit' },
   'regularly in spring and summer': {
     kind: 'interval', days: 45, source: 'Regelmäßig im Frühling und Sommer', note: 'Bloom erinnert nach der allgemeinen Regel alle 1–2 Monate.',
   },

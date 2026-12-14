@@ -3877,6 +3877,2049 @@
     "about": "Gezüchtete Auswahl der Pfeilblätter mit samtigen, dunkelgrünen, herzförmigen Blättern und auffällig weißen Adern. Ausgewachsen wird sie bis zu 90 cm hoch und ebenso breit."
    },
    "toxicity_ch": null
+  },
+  {
+   "id": "philodendron-erubescens",
+   "name_de": "Philodendron erubescens",
+   "names_de_alt": [],
+   "name_latin": "Philodendron erubescens",
+   "synonyms": [],
+   "cultivars": [
+    "'Green Emerald'",
+    "'Pink Princess'",
+    "'Prince of Orange'",
+    "'Red Emerald'",
+    "'Tangerine'",
+    "'White Princess'"
+   ],
+   "light": "partial shade, no direct sun",
+   "water_rule": "Moist, well-drained, rich soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot: water on the leaves"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/philodendron-erubescens/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Halbschatten, keine direkte Sonne",
+    "water_rule": "Feuchte, gut durchlässige, humose Erde",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: Wasser auf den Blättern; besser direkt auf die Erde gießen"
+    ],
+    "note": "Mag 18–29 °C, keine kalte Zugluft.",
+    "about": "Kletterpflanze aus Kolumbien, die in den Regenwäldern bis zu 18 m hoch wird. Blätter, Stiele und Hochblatt sind rötlich überhaucht; erubescens heißt „errötend“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "philodendron-birkin",
+   "name_de": "Philodendron 'Birkin'",
+   "names_de_alt": [],
+   "name_latin": "Philodendron 'Birkin'",
+   "synonyms": [],
+   "cultivars": [],
+   "light": "bright, filtered light; too much sun scorches",
+   "water_rule": "Moist, well-drained soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": "slow",
+   "size_indoor_cm": "15-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot and yellow leaves: overwatering",
+    "Leaf spots: wet leaves when watering",
+    "Less variegation, leggy growth or small leaves: too little light",
+    "Brown leaf tips: low humidity"
+   ],
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/philodendron-birkin/",
+   "propagation": null,
+   "de": {
+    "light": "Hell, gefiltert; zu viel Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule und gelbe Blätter: zu viel Wasser",
+     "Blattflecken: Blätter beim Gießen nass gemacht",
+     "Weniger Zeichnung, lange Triebe oder kleine Blätter: zu wenig Licht",
+     "Braune Spitzen: trockene Luft"
+    ],
+    "size": "15–90 cm",
+    "note": "Mag 18–29 °C und 50–60 % Luftfeuchte, zum Beispiel im Bad.",
+    "about": "Kompakte, aufrechte Sorte mit glänzend dunkelgrünen Blättern und feinen cremeweißen Nadelstreifen. Vermutlich eine seltene Mutation von Philodendron 'Rojo Congo'. Sie wächst langsam."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "baum-philodendron",
+   "name_de": "Baum-Philodendron",
+   "names_de_alt": [],
+   "name_latin": "Philodendron bipinnatifidum",
+   "synonyms": [
+    "Philodendron selloanum",
+    "Thaumatophyllum bipinnatifidum"
+   ],
+   "cultivars": [],
+   "light": "bright light; tolerates low light; full sun scorches",
+   "water_rule": "Moist, well-drained soil; does not tolerate drought; flush the soil regularly or use distilled water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "medium",
+   "growth_rate": "medium",
+   "size_indoor_cm": "120-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: soil too wet",
+    "Smaller leaves with fewer lobes: low light or overwatering",
+    "Scorched leaves: full sun"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "thrips",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/philodendron-bipinnatifidum/",
+   "propagation": null,
+   "de": {
+    "light": "Hell; verträgt auch wenig Licht, volle Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde, nicht austrocknen lassen; Erde ab und zu durchspülen oder destilliertes Wasser nehmen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu nasse Erde",
+     "Kleinere Blätter mit weniger Einschnitten: zu wenig Licht oder zu viel Wasser",
+     "Verbrannte Blätter: volle Sonne"
+    ],
+    "size": "120–300 cm",
+    "note": "Verträgt keine Salzablagerungen in der Erde. Bildet Luftwurzeln, die Wasser aufnehmen.",
+    "about": "Großer, aufrechter Strauch aus Bolivien, Brasilien und Argentinien, botanisch heute auch Thaumatophyllum genannt. Seine Blätter sind tief eingeschnitten, daher der Artname bipinnatifidum. Er wird 1,2 bis 3 m hoch und breit."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0299_bot.htm"
+   }
+  },
+  {
+   "id": "epipremnum-pinnatum",
+   "name_de": "Epipremnum pinnatum",
+   "names_de_alt": [],
+   "name_latin": "Epipremnum pinnatum",
+   "synonyms": [
+    "Monstera pinnata",
+    "Philodendron pinnatum",
+    "Pothos pinnatus",
+    "Rhaphidophora pinnata"
+   ],
+   "cultivars": [
+    "'Albo-Variegata'",
+    "'Baltic Blue'",
+    "'Cebu Blue'",
+    "'Marble King'",
+    "'Skeleton Key'"
+   ],
+   "light": "bright, indirect light",
+   "water_rule": "Moist, well-drained, rich soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "medium",
+   "growth_rate": "medium",
+   "size_indoor_cm": "240-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Fungal and bacterial disease, root rot: overwatering"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "thrips",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/epipremnum-pinnatum/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Feuchte, gut durchlässige, humose Erde",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Pilz- und Bakterienbefall, Wurzelfäule: zu viel Wasser"
+    ],
+    "size": "Ranken 240–300 cm",
+    "note": "Sehr widerstandsfähig gegen Krankheiten. Mag es warm.",
+    "about": "Kräftige Kletterpflanze, verbreitet von Indien über Südostasien bis Australien. Im Regenwald klettert sie Baumstämme hoch; ihre Blätter werden in Segmente geteilt wie eine Feder, daher pinnatum. Im Zimmer ranken die Triebe 2,4 bis 3 m."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "scindapsus-treubii",
+   "name_de": "Scindapsus treubii",
+   "names_de_alt": [],
+   "name_latin": "Scindapsus treubii",
+   "synonyms": [
+    "Pothos enderianus"
+   ],
+   "cultivars": [
+    "'Dark Form'",
+    "'Moonlight'"
+   ],
+   "light": "bright indirect or filtered light; direct sun scorches",
+   "water_rule": "Water when the soil is half to almost completely dry; no overwatering",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Scorched leaves: direct sun"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/scindapsus-treubii/",
+   "propagation": [
+    "layering",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt oder gefiltert; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Gießen, wenn die Erde zur Hälfte bis fast ganz trocken ist; nicht zu viel gießen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Verbrannte Blätter: direkte Sonne"
+    ],
+    "note": "Am wohlsten bei 18–24 °C. Rankt hängend, an einem Stab oder quer über ein Regal.",
+    "about": "Pflegeleichte Rankpflanze aus den Regenwäldern von Malaysia und Indonesien. Bekannt sind die seltenen Sorten 'Moonlight' mit milchig-grünen und 'Dark Form' mit dunklen Blättern."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "herz-hoya",
+   "name_de": "Herz-Hoya",
+   "names_de_alt": [],
+   "name_latin": "Hoya kerrii",
+   "synonyms": [],
+   "cultivars": [
+    "'Variegata'"
+   ],
+   "light": "bright, filtered light",
+   "water_rule": "Let dry somewhat between waterings; room-temperature water",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: too much water in too large a pot",
+    "Thin, brown or wrinkled leaves: too dry between waterings",
+    "Few flowers: overwatering"
+   ],
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/hoya-kerrii/",
+   "propagation": [
+    "leaf_cutting",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, gefiltert",
+    "water_rule": "Zwischen dem Gießen etwas abtrocknen lassen; zimmerwarmes Wasser nehmen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser in zu großem Topf",
+     "Dünne, braune oder runzlige Blätter: zu lange zu trocken",
+     "Wenig Blüten: zu viel Wasser"
+    ],
+    "note": "Mag es warm und feucht, etwa in Küche oder Bad. Kaltes Wasser schockt sie.",
+    "about": "Wachsblume mit dicken, herzförmigen Blättern, oft als einzelnes Blatt im Topf verkauft. Benannt nach dem irischen Pflanzensammler Arthur Kerr, der in Thailand sammelte.",
+    "propagation_note": "Ein einzelnes Blatt ohne Stängelstück wächst kaum weiter; für einen Steckling ein Stück Trieb mitnehmen."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "hoya-pubicalyx",
+   "name_de": "Hoya pubicalyx",
+   "names_de_alt": [],
+   "name_latin": "Hoya pubicalyx",
+   "synonyms": [],
+   "cultivars": [
+    "'Splash'"
+   ],
+   "light": "bright, filtered light, about 6 hours a day; at most 2 hours of morning sun",
+   "water_rule": "Let dry out between waterings; less in autumn and winter; filtered or rain water",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "high (60 %+)",
+   "growth_rate": "rapid",
+   "size_indoor_cm": null,
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot and leaf drop: too much water",
+    "Reddish leaves: lots of direct sun (a natural sun screen)"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "whiteflies"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/hoya-pubicalyx/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, gefiltert, etwa 6 Stunden am Tag; höchstens 2 Stunden Morgensonne",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen, im Herbst und Winter weniger; gefiltertes oder Regenwasser",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule und Blattfall: zu viel Wasser",
+     "Rötliche Blätter: viel direkte Sonne (ein natürlicher Sonnenschutz)"
+    ],
+    "note": "Mag 60–70 % Luftfeuchte. Nicht an Heizung oder Lüftungsschlitze stellen.",
+    "about": "Wachsblume aus den Regenwäldern der Philippinen. Mit genug Licht bekommen die Blätter einen silbrig-rosa Schimmer. Der Artname weist auf den behaarten Kelch hin."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "gluecksbambus",
+   "name_de": "Glücksbambus",
+   "names_de_alt": [],
+   "name_latin": "Dracaena sanderiana",
+   "synonyms": [
+    "Dracaena braunii",
+    "Pleomele braunii",
+    "Pleomele sanderiana"
+   ],
+   "cultivars": [
+    "'Silver Ribbon'",
+    "'White Stripe'"
+   ],
+   "light": "bright, indirect light; tolerates shade",
+   "water_rule": "Moist potting mix, or in chlorine-free water changed weekly",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Yellow leaves, rotting stems: overwatering",
+    "Brown leaf tips: low humidity"
+   ],
+   "pests": [
+    "mealybugs",
+    "mites",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; verträgt Schatten",
+    "water_rule": "Feuchte Erde, oder in chlorfreiem Wasser, das jede Woche gewechselt wird",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gelbe Blätter, faulende Stängel: zu viel Wasser",
+     "Braune Blattspitzen: trockene Luft"
+    ],
+    "note": "Kein echter Bambus. Wächst auch im Wasser; dann schwach dosiert düngen.",
+    "about": "Kein Bambus, sondern ein Drachenbaum aus dem tropischen Westafrika. Die aufrechten Stängel tragen weit gestellte, schmale grüne Blätter. Benannt nach dem Orchideengärtner Henry Sander."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "kletterfeige",
+   "name_de": "Kletterfeige",
+   "names_de_alt": [],
+   "name_latin": "Ficus pumila",
+   "synonyms": [],
+   "cultivars": [
+    "'Curly'",
+    "'Minima'",
+    "'Quercifolia'",
+    "'Variegata'"
+   ],
+   "light": "bright indirect light or part shade; no afternoon sun",
+   "water_rule": "Water regularly in the growing season, less from autumn to late winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [],
+   "pests": [
+    "scale",
+    "aphids",
+    "mealybugs",
+    "thrips",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/ficus-pumila/",
+   "propagation": null,
+   "de": {
+    "light": "Hell, indirekt oder Halbschatten; keine Nachmittagssonne",
+    "water_rule": "In der Wachstumszeit regelmäßig gießen, von Herbst bis Ende Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "note": "Klettert mit Haftwurzeln an rauen Flächen hoch und kann dort festwachsen.",
+    "about": "Kletternde Feige aus China und Ostasien. Pumila heißt „klein“, was nur im Vergleich zu den meist baumgroßen Feigen stimmt. Sie wächst schnell und bedeckt feuchte Flächen rasch."
+   },
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0293_bot.htm"
+   }
+  },
+  {
+   "id": "efeu",
+   "name_de": "Efeu",
+   "names_de_alt": [
+    "Gemeiner Efeu"
+   ],
+   "name_latin": "Hedera helix",
+   "synonyms": [
+    "Hedera communis",
+    "Hedera poetica"
+   ],
+   "cultivars": [
+    "'Arborescens'",
+    "'Baltica'",
+    "'Bulgaria'",
+    "'Buttercup'",
+    "'Glacier'",
+    "'Gnome'",
+    "'Gold Child'",
+    "'Green California'",
+    "'Hibernica'",
+    "'Ivalace'",
+    "'Midas Touch'",
+    "'Variegated'"
+   ],
+   "light": "tolerates deep shade to sun",
+   "water_rule": "No watering rule; finger test",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": null,
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaf spots, bacterial leaf spot, stem rot, powdery mildew"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "mites",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/hedera-helix/",
+   "propagation": [
+    "division",
+    "root_cutting",
+    "seed",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Verträgt tiefen Schatten bis Sonne",
+    "water_rule": "Gießen, wenn die oberen 2–3 cm trocken sind",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattflecken, bakterielle Blattflecken, Stängelfäule, Mehltau"
+    ],
+    "note": "Hautkontakt kann reizen. Draußen breitet er sich stark aus.",
+    "about": "Kletterpflanze aus Europa bis Russland. Im Alter bildet er nicht kletternde Triebe mit grünlich-weißen Blüten und giftigen blauschwarzen Beeren. Im Topf bleibt er eine Ranke."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0032_bot.htm"
+   }
+  },
+  {
+   "id": "peperomia-caperata",
+   "name_de": "Peperomia caperata",
+   "names_de_alt": [],
+   "name_latin": "Peperomia caperata",
+   "synonyms": [
+    "Peperomia argentea"
+   ],
+   "cultivars": [
+    "'Abricos'",
+    "'Burbella'",
+    "'Burgundy'",
+    "'Emerald Ripple'",
+    "'Frost'",
+    "'Pink Lady'",
+    "'Quito'",
+    "'Red Luna'",
+    "'Red Ripple'",
+    "'Rosso'",
+    "'Silver'",
+    "'Variegata'"
+   ],
+   "light": "medium light, e.g. through a thin curtain; tolerates low light for months",
+   "water_rule": "Let the soil dry between waterings; neither wet nor very dry",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "low to medium",
+   "growth_rate": null,
+   "size_indoor_cm": "15-20",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: use porous, well-draining soil",
+    "Leaf spot occasionally"
+   ],
+   "pests": [
+    "whiteflies",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/peperomia-caperata/",
+   "propagation": [
+    "leaf_cutting",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Mittleres Licht, etwa durch eine dünne Gardine; verträgt monatelang wenig Licht",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen; weder nass noch sehr trocken",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: lockere, durchlässige Erde nehmen",
+     "Gelegentlich Blattflecken"
+    ],
+    "size": "15–20 cm",
+    "note": "Verträgt keine starke Zugluft. Gedeiht auch unter Bürolicht.",
+    "about": "Kleine, buschige Peperomie aus dem Südosten Brasiliens mit tief gefurchten, herzförmigen Blättern. Darüber stehen cremefarbene Blütenähren.",
+    "propagation_note": "Über Blatt- oder Triebstecklinge im Frühling."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0587_bot.htm"
+   }
+  },
+  {
+   "id": "wassermelonen-peperomie",
+   "name_de": "Wassermelonen-Peperomie",
+   "names_de_alt": [],
+   "name_latin": "Peperomia argyraea",
+   "synonyms": [
+    "Peperomia argyreia",
+    "Peperomia arifolia var argyreia",
+    "Peperomia sandersii"
+   ],
+   "cultivars": [
+    "'Costa Rica'",
+    "'Harmony'"
+   ],
+   "light": "bright, indirect light",
+   "water_rule": "Water when the top feels dry; less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "20",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Wilting: too little water"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/peperomia-argyraea/",
+   "propagation": [
+    "division",
+    "leaf_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Gießen, wenn die Erde oben trocken ist; im Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Welke: zu wenig Wasser"
+    ],
+    "size": "bis 20 cm",
+    "note": "Verträgt keine nasse oder sehr trockene Erde und keine kalte Zugluft.",
+    "about": "Buschige Peperomie aus Südamerika. Die wachsartigen Blätter sind gestreift wie die Schale einer Wassermelone, daher ihr Name. Sie wird bis zu 20 cm hoch."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0594_bot.htm"
+   }
+  },
+  {
+   "id": "pilea-cadierei",
+   "name_de": "Pilea cadierei",
+   "names_de_alt": [],
+   "name_latin": "Pilea cadierei",
+   "synonyms": [],
+   "cultivars": [
+    "'Ellen'",
+    "'Minima'"
+   ],
+   "light": "bright, indirect light; no full sun",
+   "water_rule": "Water moderately in the growing season, less from autumn to late winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "23-30",
+   "toxic_to_pets": null,
+   "problems": [
+    "Root rot: overwatering or poor drainage",
+    "Powdery mildew: high humidity with little air movement"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "aphids",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/pilea-cadierei/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; keine volle Sonne",
+    "water_rule": "In der Wachstumszeit mäßig gießen, von Herbst bis Ende Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser oder schlechter Abfluss",
+     "Mehltau: feuchte Luft ohne Luftbewegung"
+    ],
+    "size": "23–30 cm",
+    "note": "Triebspitzen auskneifen hält sie kompakt. Junge Pflanzen haben die schönsten Blätter.",
+    "about": "Buschige Staude aus China und Vietnam. Ihre Blätter tragen silbrige Flecken, die an die Schale einer Wassermelone erinnern. Sie bleibt etwa 30 cm hoch.",
+    "propagation_note": "Im zeitigen Frühling Stecklinge nehmen; so bleibt sie jung und schön."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "oxalis-triangularis",
+   "name_de": "Oxalis triangularis",
+   "names_de_alt": [],
+   "name_latin": "Oxalis triangularis",
+   "synonyms": [
+    "Oxalis regnellii"
+   ],
+   "cultivars": [
+    "'Atropurpurea'",
+    "'Charmed Wine'",
+    "'Ebony'",
+    "'Fanny'",
+    "'Francis'",
+    "'Mijke'"
+   ],
+   "light": "full sun to partial shade",
+   "water_rule": "Let the surface dry between waterings",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "15-45",
+   "toxic_to_pets": true,
+   "problems": [],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/oxalis-triangularis/",
+   "propagation": [
+    "division",
+    "seed"
+   ],
+   "de": {
+    "light": "Volle Sonne bis Halbschatten",
+    "water_rule": "Oberfläche zwischen dem Gießen abtrocknen lassen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "size": "15–45 cm",
+    "note": "Kann im Herbst, bei Hitze oder Trockenheit eine Ruhepause einlegen: dann weniger gießen und auf neue Triebe warten.",
+    "about": "Staude aus Südamerika aus der Familie der Sauerkleegewächse. Die Blättchen sind dreieckig, daher triangularis. Sie wächst aus Rhizomen, die Wasser und Nährstoffe speichern.",
+    "propagation_note": "Durch Teilen des Rhizoms oder abgebrochene Speicherschuppen, aus denen neue Pflanzen wachsen."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "stromanthe",
+   "name_de": "Stromanthe thalia",
+   "names_de_alt": [],
+   "name_latin": "Stromanthe thalia",
+   "synonyms": [
+    "Stromanthe sanguinea",
+    "Stromanthe spectabilis"
+   ],
+   "cultivars": [
+    "'Magic Star'",
+    "'Triostar'"
+   ],
+   "light": "partial to dappled shade; direct sun scorches",
+   "water_rule": "Moist, well-drained soil; does not tolerate drying out",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 8,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": null,
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": null,
+   "problems": [
+    "Root and stem rot: overwatering"
+   ],
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/stromanthe-thalia/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Halbschatten bis lichter Schatten; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige Erde; nicht austrocknen lassen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzel- und Stängelfäule: zu viel Wasser"
+    ],
+    "size": "60–90 cm",
+    "note": "Braucht hohe Luftfeuchte und Wärme.",
+    "about": "Staude aus den Regenwäldern Brasiliens. Ihre langen, glänzenden Blätter sind oben dunkelgrün und unten weinrot. Thalia kommt aus dem Griechischen und heißt „blühen“.",
+    "propagation_note": "Im Frühling teilen, bevor das neue Wachstum beginnt."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "ctenanthe",
+   "name_de": "Ctenanthe oppenheimiana",
+   "names_de_alt": [],
+   "name_latin": "Ctenanthe oppenheimiana",
+   "synonyms": [
+    "Calathea oppenheimiana",
+    "Maranta herderiana",
+    "Maranta oppenheimiana",
+    "Phyllodes oppenheimiana"
+   ],
+   "cultivars": [
+    "'Tricolor'"
+   ],
+   "light": "bright, indirect light",
+   "water_rule": "Moist, well-drained soil; distilled or filtered water",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "monthly in the growing season",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "50-100",
+   "toxic_to_pets": null,
+   "problems": [
+    "Brown edges and curled leaves: too little water",
+    "Yellow leaves: overwatering",
+    "Brown tips: minerals and salts from tap water"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/ctenanthe-oppenheimiana/",
+   "propagation": [
+    "division",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt",
+    "water_rule": "Feuchte, gut durchlässige Erde; destilliertes oder gefiltertes Wasser",
+    "fertilize": "Monatlich in der Wachstumszeit",
+    "problems": [
+     "Braune Ränder und eingerollte Blätter: zu wenig Wasser",
+     "Gelbe Blätter: zu viel Wasser",
+     "Braune Spitzen: Mineralien und Salze aus Leitungswasser"
+    ],
+    "size": "50–100 cm",
+    "note": "Mag es warm, geschützt, schattig und feucht.",
+    "about": "Buschige Staude aus dem Nordosten Brasiliens. Der Name kommt vom griechischen ktenos für „Kamm“. Sie wird bis etwa 1 m hoch."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "lanzenrosette",
+   "name_de": "Lanzenrosette",
+   "names_de_alt": [],
+   "name_latin": "Aechmea fasciata",
+   "synonyms": [
+    "Billbergia fasciata",
+    "Bromelia fasciata",
+    "Platyaechmea fasciiata"
+   ],
+   "cultivars": [
+    "'Primera'",
+    "'Purpurea'",
+    "'Variegated'"
+   ],
+   "light": "bright, indirect light to partial shade",
+   "water_rule": "Evenly moist, well-drained mix; keep about 2.5 cm of water in the central cup and change it monthly; less in winter",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 6,
+    "winter": 10,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root rot: overwatering",
+    "Leaf spot and crown rot",
+    "Brown leaf tips: too little water or cold"
+   ],
+   "pests": [
+    "scale",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/aechmea-fasciata/",
+   "propagation": [
+    "division",
+    "offsets"
+   ],
+   "de": {
+    "light": "Hell, indirekt bis Halbschatten",
+    "water_rule": "Gleichmäßig feucht; im Trichter etwa 2,5 cm Wasser stehen lassen und monatlich wechseln; im Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken und Kronenfäule",
+     "Braune Blattspitzen: zu wenig Wasser oder Kälte"
+    ],
+    "size": "30–90 cm",
+    "note": "Mag 18–24 °C. Erde wie für Orchideen.",
+    "about": "Aufsitzerpflanze aus den feuchten Tropen im Südosten Brasiliens. Ihre gebänderten Blätter bilden eine Rosette wie eine Vase, in deren Mitte Wasser steht.",
+    "propagation_note": "Die Mutterpflanze bildet vor dem Absterben Kindel; umsetzen, wenn sie etwa 15 cm groß sind."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0405_bot.htm"
+   }
+  },
+  {
+   "id": "guzmanie",
+   "name_de": "Guzmanie",
+   "names_de_alt": [],
+   "name_latin": "Guzmania lingulata",
+   "synonyms": [
+    "Tillandsia clavata",
+    "Tillandsia lingulata"
+   ],
+   "cultivars": [
+    "'Francesca'"
+   ],
+   "light": "part to full shade; does well under artificial light",
+   "water_rule": "Water sparingly at the roots; keep water in the central cup, especially in summer",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Leaf spots"
+   ],
+   "pests": [
+    "scale",
+    "spider mites",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/guzmania-lingulata/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Halbschatten bis Schatten; gedeiht auch unter Kunstlicht",
+    "water_rule": "An den Wurzeln sparsam gießen; im Trichter Wasser stehen lassen, besonders im Sommer",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattflecken"
+    ],
+    "size": "30–60 cm",
+    "note": "Erde für Bromelien oder Orchideen.",
+    "about": "Aufsitzerpflanze aus den Regenwäldern des tropischen Amerikas und der Karibik. Sie gehört zur Familie der Ananasgewächse und trägt einen leuchtend roten Blütenstand."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "klivie",
+   "name_de": "Klivie",
+   "names_de_alt": [],
+   "name_latin": "Clivia miniata",
+   "synonyms": [
+    "Imantophyllum miniatum"
+   ],
+   "cultivars": [
+    "'Golden Dragon'",
+    "'Good Hope'",
+    "'Longwood Debutante'",
+    "'Longwood Fireworks'",
+    "'Longwood Sunrise'"
+   ],
+   "light": "morning sun or dappled shade",
+   "water_rule": "Water early in the day; good air circulation",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "45-60",
+   "toxic_to_pets": true,
+   "problems": [
+    "Crown rot: overwatering",
+    "Rust and other leaf diseases: watering from above"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale",
+    "mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/clivia-miniata/",
+   "propagation": [
+    "division",
+    "seed"
+   ],
+   "de": {
+    "light": "Morgensonne oder lichter Schatten",
+    "water_rule": "Morgens gießen; für gute Luftbewegung sorgen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Kronenfäule: zu viel Wasser",
+     "Rost und andere Blattkrankheiten: von oben gegossen"
+    ],
+    "size": "45–60 cm",
+    "note": "Blüht am besten nach ein bis zwei Monaten Ruhe mit Nachttemperaturen unter 10 °C.",
+    "about": "Staude aus den Wäldern Südafrikas und Eswatinis, die an eine Amaryllis erinnert. Miniata heißt „zinnoberrot“ und meint ihre orangeroten Blüten."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0118_bot.htm"
+   }
+  },
+  {
+   "id": "affenschwanz",
+   "name_de": "Sedum morganianum",
+   "names_de_alt": [
+    "Affenschwanz"
+   ],
+   "name_latin": "Sedum morganianum",
+   "synonyms": [],
+   "cultivars": [
+    "'Burrito'"
+   ],
+   "light": "high light, at least part sun",
+   "water_rule": "Let dry out between waterings; lukewarm water; less in winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "lightly once or twice in the growing season",
+   "temp_min_c": 4,
+   "humidity": null,
+   "growth_rate": "medium",
+   "size_indoor_cm": "60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Pests and diseases from overwatering"
+   ],
+   "pests": [
+    "slugs",
+    "snails"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/sedum-morganianum/",
+   "propagation": [
+    "division",
+    "leaf_cutting",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Viel Licht, mindestens etwas Sonne",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen; lauwarmes Wasser; im Winter weniger",
+    "fertilize": "Ein- bis zweimal in der Wachstumszeit, schwach dosiert",
+    "problems": [
+     "Schädlinge und Krankheiten durch zu viel Wasser"
+    ],
+    "size": "Triebe bis 60 cm",
+    "note": "Flacher Topf, frische Luft. Abgefallene Blätter bewurzeln sich leicht.",
+    "about": "Sukkulente aus Mexiko mit hängenden Trieben voller dicker, blaugrüner Blätter. Am schönsten in einer Ampel."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0565_bot.htm"
+   }
+  },
+  {
+   "id": "opuntia-microdasys",
+   "name_de": "Opuntia microdasys",
+   "names_de_alt": [],
+   "name_latin": "Opuntia microdasys",
+   "synonyms": [
+    "Cactus microdasys",
+    "Opuntia microdasys subvar. albiflora",
+    "Opuntia microdasys var. albispina",
+    "Opuntia microdasys var. pallida",
+    "Opuntia pulvinata"
+   ],
+   "cultivars": [
+    "'Albata'",
+    "'Caress'"
+   ],
+   "light": "full sun to partial shade",
+   "water_rule": "Let the soil dry out completely; very little water in winter",
+   "dryness_check": "dry_fully",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 35,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 10,
+   "humidity": "low",
+   "growth_rate": "slow",
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Root or stem rot: overwatering or poor drainage"
+   ],
+   "pests": [
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/opuntia-microdasys/",
+   "propagation": [
+    "seed",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Volle Sonne bis Halbschatten",
+    "water_rule": "Erde ganz durchtrocknen lassen; im Winter sehr wenig Wasser",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzel- oder Stammfäule: zu viel Wasser oder schlechter Abfluss"
+    ],
+    "size": "60–90 cm",
+    "note": "Im Winter kühl bei 10–18 °C. Die feinen Borsten haben Widerhaken und lösen sich bei der kleinsten Berührung.",
+    "about": "Kaktus aus Nordmexiko und Arizona mit flachen, ovalen Gliedern voller weißer Punkte aus feinen Borsten. Der Name bedeutet „sehr kleine, zottige Haare“.",
+    "propagation_note": "Im Frühling ein Glied abbrechen und in durchlässiger Erde bewurzeln."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "christusdorn",
+   "name_de": "Christusdorn",
+   "names_de_alt": [],
+   "name_latin": "Euphorbia milii",
+   "synonyms": [
+    "Euphorbia breonii"
+   ],
+   "cultivars": [
+    "'Century'",
+    "'Cherokee'",
+    "'Crimson Splash'",
+    "'Full of Money'",
+    "'Peppermint Candy'",
+    "'Pink Jewel'",
+    "'Red Hot'",
+    "'White Lightning'"
+   ],
+   "light": "sunny spot",
+   "water_rule": "Dry to moderately moist, well-drained soil",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 2,
+   "humidity": null,
+   "growth_rate": null,
+   "size_indoor_cm": "60",
+   "toxic_to_pets": true,
+   "problems": [
+    "Leaf spots, stem and root rot, grey mould",
+    "Leaf drop before the winter rest: normal"
+   ],
+   "pests": [
+    "scale",
+    "mealybugs",
+    "thrips",
+    "mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/euphorbia-milii/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Sonniger Platz",
+    "water_rule": "Trockene bis mäßig feuchte, gut durchlässige Erde",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattflecken, Stängel- und Wurzelfäule, Grauschimmel",
+     "Blattfall vor der Winterruhe: normal"
+    ],
+    "size": "bis 60 cm",
+    "note": "Mit Handschuhen anfassen: Der Milchsaft reizt Haut und Augen.",
+    "about": "Dorniger Strauch aus Madagaskar, der dort bis 1,8 m hoch wird, im Zimmer meist unter 60 cm. Benannt nach Baron Milius, Gouverneur der Insel Bourbon.",
+    "propagation_note": "Stecklinge erst einsetzen, wenn der Milchsaft angetrocknet ist."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0089_bot.htm"
+   }
+  },
+  {
+   "id": "frauenhaarfarn",
+   "name_de": "Frauenhaarfarn",
+   "names_de_alt": [],
+   "name_latin": "Adiantum raddianum",
+   "synonyms": [],
+   "cultivars": [
+    "'Brilliantelse'",
+    "'Fragrantissimum'",
+    "'Fritz Lüthi'",
+    "'Kensington Gem'",
+    "'Microphyllum'",
+    "'Red Venus'",
+    "'Variegatum'"
+   ],
+   "light": "partial shade to shade; not too dark, no full sun",
+   "water_rule": "Moist to wet soil; never let the roots dry out",
+   "dryness_check": "moist",
+   "start_interval_days": {
+    "summer": 4,
+    "winter": 7,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": null,
+   "problems": [],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/adiantum-raddianum/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Halbschatten bis Schatten; nicht zu dunkel, keine volle Sonne",
+    "water_rule": "Feuchte bis nasse Erde; Wurzeln nie austrocknen lassen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "size": "30–60 cm",
+    "note": "Fühlt sich im feuchteren Bad oder in einem Terrarium wohl.",
+    "about": "Farn aus dem tropischen Amerika und der Karibik mit zarten, wasserabweisenden Wedeln. Der Gattungsname heißt „unbenetzt“; der Artname ehrt den Botaniker Giuseppe Raddi."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "geweihfarn",
+   "name_de": "Geweihfarn",
+   "names_de_alt": [],
+   "name_latin": "Platycerium bifurcatum",
+   "synonyms": [
+    "Acrostichum bifurcatum",
+    "Alcicornium bifurcatum"
+   ],
+   "cultivars": [
+    "'Netherlands'"
+   ],
+   "light": "dappled light to partial shade",
+   "water_rule": "Water the crown regularly, let the roots dry slightly but never completely",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": false,
+   "problems": [
+    "Black spots: humidity too high"
+   ],
+   "pests": [
+    "spider mites",
+    "aphids",
+    "mealybugs"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/platycerium-bifurcatum/",
+   "propagation": [
+    "division",
+    "offsets"
+   ],
+   "de": {
+    "light": "Lichter Schatten bis Halbschatten",
+    "water_rule": "Regelmäßig an der Basis gießen; Wurzeln leicht, aber nie ganz abtrocknen lassen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Schwarze Flecken: Luft zu feucht"
+    ],
+    "size": "60–90 cm",
+    "note": "Im Topf lässt er sich gut von unten gießen.",
+    "about": "Farn von Java bis Neukaledonien, dessen gegabelte Wedel an ein Geweih erinnern. Der Gattungsname heißt „flaches Horn“, bifurcatum „zweifach gegabelt“.",
+    "propagation_note": "Bildet aus den Rhizomen Kindel; große Pflanzen lassen sich teilen."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0390_bot.htm"
+   }
+  },
+  {
+   "id": "zierspargel",
+   "name_de": "Feder-Spargel",
+   "names_de_alt": [
+    "Zierspargel"
+   ],
+   "name_latin": "Asparagus setaceus",
+   "synonyms": [
+    "Asparagopsis setacea",
+    "Asparagus plumosus",
+    "Protasparagus plumosus"
+   ],
+   "cultivars": [],
+   "light": "bright, indirect light; no direct sun",
+   "water_rule": "Regular watering from spring to autumn, sparingly in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 13,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "60-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Yellow, falling needles: too little light or water",
+    "Root rot: overwatering",
+    "Leaf spot: wet foliage, poor air circulation",
+    "Brown tips: low humidity"
+   ],
+   "pests": [
+    "slugs",
+    "mealybugs",
+    "spider mites",
+    "aphids"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/",
+   "propagation": [
+    "division",
+    "seed"
+   ],
+   "de": {
+    "light": "Hell, indirekt; keine direkte Sonne",
+    "water_rule": "Von Frühling bis Herbst regelmäßig gießen, im Winter sparsam",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gelbe, fallende Nadeln: zu wenig Licht oder Wasser",
+     "Wurzelfäule: zu viel Wasser",
+     "Blattflecken: nasse Triebe, wenig Luftbewegung",
+     "Braune Spitzen: trockene Luft"
+    ],
+    "size": "60–90 cm",
+    "note": "Am liebsten 13–21 °C. Triebspitzen zurückschneiden hält ihn in Form.",
+    "about": "Kletterpflanze aus Äthiopien bis Südafrika mit zarten, farnartigen Trieben, aber kein Farn. Der Artname setaceus heißt „borstig“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "steckenpalme",
+   "name_de": "Rhapis excelsa",
+   "names_de_alt": [
+    "Steckenpalme"
+   ],
+   "name_latin": "Rhapis excelsa",
+   "synonyms": [
+    "Rhapis flabelliformis"
+   ],
+   "cultivars": [],
+   "light": "indirect light; tolerates deep shade",
+   "water_rule": "Regular watering, less in winter; well-drained soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "slow-release fertilizer in the growing season",
+   "temp_min_c": 10,
+   "humidity": "low",
+   "growth_rate": "slow",
+   "size_indoor_cm": "120-370",
+   "toxic_to_pets": false,
+   "problems": [
+    "Mild leaf spot"
+   ],
+   "pests": [
+    "mites",
+    "mealybugs",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/rhapis-excelsa/",
+   "propagation": [
+    "division",
+    "seed"
+   ],
+   "de": {
+    "light": "Indirektes Licht; verträgt tiefen Schatten",
+    "water_rule": "Regelmäßig gießen, im Winter weniger; gut durchlässige Erde",
+    "fertilize": "Langzeitdünger in der Wachstumszeit",
+    "problems": [
+     "Leichte Blattflecken"
+    ],
+    "size": "120–370 cm",
+    "note": "Verträgt kurze kalte Zugluft, gut für Plätze nahe der Tür.",
+    "about": "Palme aus dem Unterholz der feuchten Wälder Südchinas und Vietnams. Sie bildet aus unterirdischen Rhizomen viele einzelne Stämme; excelsa heißt „hoch“."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "palmfarn",
+   "name_de": "Japanischer Sagopalmfarn",
+   "names_de_alt": [
+    "Palmfarn"
+   ],
+   "name_latin": "Cycas revoluta",
+   "synonyms": [
+    "Cycas inermis",
+    "Cycas miquelii",
+    "Cycas taitungensis",
+    "Epicycas miquelii"
+   ],
+   "cultivars": [],
+   "light": "bright, indirect light; filtered sun 4-6 hours; harsh sun damages",
+   "water_rule": "Moist, well-drained soil; no overwatering",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": -9,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "90-300",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering or poor drainage"
+   ],
+   "pests": [
+    "scale",
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/cycas-revoluta/",
+   "propagation": [
+    "seed",
+    "offsets"
+   ],
+   "de": {
+    "light": "Hell, indirekt, 4–6 Stunden gefilterte Sonne; pralle Sonne schadet",
+    "water_rule": "Feuchte, gut durchlässige Erde; nicht zu viel gießen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser oder schlechter Abfluss"
+    ],
+    "size": "90–300 cm",
+    "note": "Wächst sehr langsam. Stark giftig für Tiere und Menschen.",
+    "about": "Keine Palme, sondern ein urtümlicher Palmfarn aus Japan und den Ryukyu-Inseln. Er wächst extrem langsam und braucht 50 Jahre und mehr für 3 m Höhe."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0117_bot.htm"
+   }
+  },
+  {
+   "id": "koenigswein",
+   "name_de": "Cissus alata",
+   "names_de_alt": [
+    "Königswein",
+    "Cissus rhombifolia"
+   ],
+   "name_latin": "Cissus alata",
+   "synonyms": [
+    "Cissus rhombifolia"
+   ],
+   "cultivars": [
+    "'Ellen Danica'",
+    "'Mandianna'"
+   ],
+   "light": "bright, indirect light; tolerates many light levels",
+   "water_rule": "Let dry out between waterings; consistent moisture spring to autumn, less in winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 10,
+    "winter": 16,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "four times a year in the growing season",
+   "temp_min_c": 10,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": "120-300",
+   "toxic_to_pets": false,
+   "problems": [
+    "Pale leaves: too little fertilizer (dark green means enough)"
+   ],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/cissus-alata/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; verträgt verschiedenste Lichtverhältnisse",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen; von Frühling bis Herbst gleichmäßig, im Winter weniger",
+    "fertilize": "Viermal in der Wachstumszeit",
+    "problems": [
+     "Blasse Blätter: zu wenig Dünger (dunkelgrün heißt genug)"
+    ],
+    "size": "120–300 cm",
+    "note": "Mag durchschnittliche bis kühle Zimmertemperaturen.",
+    "about": "Rankpflanze aus dem tropischen Amerika von Mexiko bis Bolivien, verwandt mit der Weinrebe. Im Handel meist noch als Cissus rhombifolia."
+   },
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0447_bot.htm"
+   }
+  },
+  {
+   "id": "bubikopf",
+   "name_de": "Bubikopf",
+   "names_de_alt": [],
+   "name_latin": "Parietaria soleirolii",
+   "synonyms": [
+    "Soleirolia soleirolii",
+    "Helxine soleirolii"
+   ],
+   "cultivars": [
+    "'Aurea'",
+    "'Golden Queen'",
+    "'Silver Queen'",
+    "'Variegata'"
+   ],
+   "light": "bright, indirect light; direct sun scorches",
+   "water_rule": "Moist, well-drained, fertile soil",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 5,
+    "winter": 9,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "rapid",
+   "size_indoor_cm": "8-15",
+   "toxic_to_pets": false,
+   "problems": [],
+   "pests": [
+    "aphids",
+    "whiteflies",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/soleirolia-soleirolii/",
+   "propagation": [
+    "division"
+   ],
+   "de": {
+    "light": "Hell, indirekt; direkte Sonne verbrennt die Blätter",
+    "water_rule": "Feuchte, gut durchlässige, nährstoffreiche Erde",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "size": "8–15 cm",
+    "note": "Breite, flache Schale. In Terrarien verdrängt er mit der Zeit andere Pflanzen.",
+    "about": "Niedriges Polster aus winzigen Blättchen, heimisch im westlichen Mittelmeerraum auf Korsika, Sardinien und in Italien. Aus jedem Triebstück wächst er wieder nach."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0609_bot.htm"
+   }
+  },
+  {
+   "id": "senecio-radicans",
+   "name_de": "Curio radicans",
+   "names_de_alt": [],
+   "name_latin": "Curio radicans",
+   "synonyms": [
+    "Cacalia radicans",
+    "Kleinia adenocalyx",
+    "Senecio radicans"
+   ],
+   "cultivars": [],
+   "light": "bright, indirect light; no full sun",
+   "water_rule": "Water only when the top half of the soil is dry; drought tolerant",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Brown or reddish leaves: sunburn"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/curio-radicans/",
+   "propagation": [
+    "seed",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; keine volle Sonne",
+    "water_rule": "Erst gießen, wenn die obere Hälfte der Erde trocken ist; verträgt Trockenheit",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Braune oder rötliche Blätter: Sonnenbrand"
+    ],
+    "size": "Triebe 30–90 cm",
+    "note": "Kein Frost.",
+    "about": "Sukkulente Hängepflanze aus Südafrika mit bananenförmigen Blättern, deren durchscheinendes „Fenster“ Licht ins Blattinnere lässt. Radicans heißt „wurzelnd“, denn die Triebe bewurzeln sich überall."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "kolbenfaden",
+   "name_de": "Kolbenfaden",
+   "names_de_alt": [],
+   "name_latin": "Aglaonema",
+   "synonyms": [],
+   "cultivars": [
+    "'Crete'",
+    "'Frasher'",
+    "'Maria'",
+    "'Pseudobracteatum'",
+    "'Silver Bay'",
+    "'Treubii'",
+    "'White Rajah'",
+    "'BJ Freeman'",
+    "'Curtissii'",
+    "'Ernesto'",
+    "'Silver King'",
+    "'Tricolor'",
+    "'Butterfly'",
+    "'Chocolate'",
+    "'Cutlass'",
+    "'Diamond Bay'",
+    "'Emerald Bay'",
+    "'Favonian'",
+    "'Golden Fluorite'",
+    "'Golden Madonna'",
+    "'Green Bowl'",
+    "'Green Papaya'",
+    "'Harlequin'",
+    "'Jubilee'",
+    "'Lady Valentine'",
+    "'Lucky Red'",
+    "'Pink Dalmation'",
+    "'Prestige'",
+    "'Red Anjamani'",
+    "'Red Emerald'",
+    "'Red Gold'",
+    "'Red Ruby'",
+    "'Red Zircon'",
+    "'Siam Aurora'",
+    "'Silver Queen'",
+    "'Sparkling Sarah'",
+    "'Spring Snow'",
+    "'Suzy'",
+    "'Tigress'",
+    "'Wishes'"
+   ],
+   "light": "diffuse sun or good indirect light; fine for low light",
+   "water_rule": "Moist from spring to autumn, let dry between waterings, less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": "30-50",
+   "toxic_to_pets": null,
+   "problems": [
+    "Root rot: overwatering; avoid cold water",
+    "Brown leaves: very dry air or draughts"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/aglaonema/",
+   "propagation": [
+    "division",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Gefilterte Sonne oder gutes indirektes Licht; geht auch an dunkleren Plätzen",
+    "water_rule": "Von Frühling bis Herbst feucht, zwischendurch antrocknen lassen; im Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser; kein kaltes Wasser",
+     "Braune Blätter: sehr trockene Luft oder Zugluft"
+    ],
+    "size": "30–50 cm",
+    "note": "Mag feuchte Luft, verträgt aber auch trockenere.",
+    "about": "Buschige Staude aus Südostasien bis Neuguinea, ähnlich der Dieffenbachie. Die lanzettlichen Blätter sind oft weiß, silbern, rosa oder rot gezeichnet."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "pandapflanze",
+   "name_de": "Kalanchoe tomentosa",
+   "names_de_alt": [],
+   "name_latin": "Kalanchoe tomentosa",
+   "synonyms": [
+    "Bryophyllum triangulare"
+   ],
+   "cultivars": [
+    "'Chocolate Soldier'",
+    "'Cinnamon'",
+    "'Teddy Bear'"
+   ],
+   "light": "bright, indirect light, at least 6 hours; protect from hot sun",
+   "water_rule": "Let the soil dry out between waterings",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 28,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 16,
+   "humidity": "low",
+   "growth_rate": "slow",
+   "size_indoor_cm": "30-90",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot, yellow or mushy leaves: overwatering",
+    "Shrivelled leaves: too little water",
+    "Leggy growth: too little light"
+   ],
+   "pests": [
+    "mealybugs",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/kalanchoe-tomentosa/",
+   "propagation": [
+    "leaf_cutting",
+    "stem_cutting",
+    "offsets"
+   ],
+   "de": {
+    "light": "Hell, indirekt, mindestens 6 Stunden; vor heißer Sonne schützen",
+    "water_rule": "Zwischen dem Gießen abtrocknen lassen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule, gelbe oder matschige Blätter: zu viel Wasser",
+     "Runzlige Blätter: zu wenig Wasser",
+     "Lange, dünne Triebe: zu wenig Licht"
+    ],
+    "size": "30–90 cm",
+    "note": "Am wohlsten bei 16–24 °C, verträgt keine große Hitze.",
+    "about": "Sukkulente aus Madagaskar aus der Familie der Dickblattgewächse. Ihre Blätter sind mit feinem, weißem Filz bedeckt; tomentosa heißt „filzig behaart“.",
+    "propagation_note": "Schwerer zu vermehren als andere Sukkulenten; am besten über Blattstecklinge oder Seitentriebe."
+   },
+   "toxicity_ch": null
+  },
+  {
+   "id": "zylinder-bogenhanf",
+   "name_de": "Dracaena angolensis",
+   "names_de_alt": [],
+   "name_latin": "Dracaena angolensis",
+   "synonyms": [
+    "Sansevieria cylindrica",
+    "Sansevieria cylindrica var. patula"
+   ],
+   "cultivars": [
+    "'Boncel'"
+   ],
+   "light": "dappled light to partial shade; only morning sun outdoors",
+   "water_rule": "Water about every 2 weeks in summer, monthly in winter",
+   "dryness_check": "dry_between",
+   "start_interval_days": {
+    "summer": 14,
+    "winter": 30,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 13,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "15-210",
+   "toxic_to_pets": true,
+   "problems": [],
+   "pests": [],
+   "source": "https://plants.ces.ncsu.edu/plants/dracaena-angolensis/",
+   "propagation": [
+    "leaf_cutting"
+   ],
+   "de": {
+    "light": "Lichter Schatten bis Halbschatten; draußen nur Morgensonne",
+    "water_rule": "Im Sommer etwa alle 2 Wochen, im Winter monatlich gießen",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [],
+    "size": "15–210 cm",
+    "note": "Kakteenerde. Oft als geflochtene oder bemalte Blattstücke verkauft.",
+    "about": "Sukkulente aus Afrika mit runden, gestreiften Blättern, die aus einer Rosette wachsen; früher Sansevieria cylindrica. Angolensis heißt „aus Angola“.",
+    "propagation_note": "Aus dem Fuß bewurzelter Blattstücke wachsen mit der Zeit neue Pflanzen."
+   },
+   "toxicity_ch": {
+    "grade": "weak",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0549_bot.htm"
+   }
+  },
+  {
+   "id": "rhoeo",
+   "name_de": "Purpurblättrige Dreimasterblume",
+   "names_de_alt": [
+    "Rhoeo"
+   ],
+   "name_latin": "Tradescantia spathacea",
+   "synonyms": [
+    "Ephemerum bicolor",
+    "Rhoeo discolor",
+    "Rhoeo spathacea",
+    "Tradescantia discolor"
+   ],
+   "cultivars": [
+    "'Dwarf'",
+    "'Tricolor'",
+    "'Vittata'"
+   ],
+   "light": "plenty of bright, indirect light",
+   "water_rule": "Let the top 2.5-5 cm dry between waterings; less in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "slow",
+   "size_indoor_cm": "15-30",
+   "toxic_to_pets": true,
+   "problems": [
+    "Root rot: overwatering",
+    "Lanky growth, leaves turning green: too little light",
+    "Fungal disease and leaf spot"
+   ],
+   "pests": [
+    "mealybugs",
+    "whiteflies",
+    "spider mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/tradescantia-spathacea/",
+   "propagation": [
+    "division",
+    "seed",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Viel helles, indirektes Licht",
+    "water_rule": "Die oberen 2,5–5 cm zwischen dem Gießen abtrocknen lassen; im Winter weniger",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Wurzelfäule: zu viel Wasser",
+     "Lange Triebe, Blätter werden grün: zu wenig Licht",
+     "Pilzkrankheiten und Blattflecken"
+    ],
+    "size": "15–30 cm",
+    "note": "Hautkontakt kann reizen.",
+    "about": "Staude aus Südmexiko und Guatemala mit steifen, schwertförmigen Blättern, die unten purpurn sind. Spathacea bezieht sich auf die bootförmigen Hochblätter um die Blüten."
+   },
+   "toxicity_ch": {
+    "grade": "toxic",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0592_bot.htm"
+   }
+  },
+  {
+   "id": "schamblume",
+   "name_de": "Aeschynanthus radicans",
+   "names_de_alt": [
+    "Schamblume"
+   ],
+   "name_latin": "Aeschynanthus radicans",
+   "synonyms": [],
+   "cultivars": [
+    "'Curly'",
+    "'Mona Lisa'",
+    "'Rasta'",
+    "'Tangerine'",
+    "'Variegata'"
+   ],
+   "light": "bright, indirect light; no full sun",
+   "water_rule": "Water often, with good drainage; a little drier and cooler in winter",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": 18,
+   "humidity": "high",
+   "growth_rate": "medium",
+   "size_indoor_cm": null,
+   "toxic_to_pets": null,
+   "problems": [
+    "Leaf drop: below 10 °C",
+    "Grey mould and leaf spot: keep leaves dry"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "mites"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/aeschynanthus-radicans/",
+   "propagation": [
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, indirekt; keine volle Sonne",
+    "water_rule": "Oft gießen, gut durchlässige Erde; im Winter etwas trockener und kühler",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Blattfall: unter 10 °C",
+     "Grauschimmel und Blattflecken: Blätter trocken halten"
+    ],
+    "note": "Mag feuchte Luft, aber mit Luftbewegung. Erde in der Wachstumszeit 18–21 °C.",
+    "about": "Aufsitzerpflanze aus Thailand, Malaysia, Sumatra und Borneo mit hängenden Trieben und roten, röhrenförmigen Blüten. Radicans heißt „wurzelnd“.",
+    "propagation_note": "Ein weicher Steckling mit drei Knoten, in Perlit und Vermiculit feucht gehalten."
+   },
+   "toxicity_ch": {
+    "grade": "none",
+    "url": "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0340_bot.htm"
+   }
+  },
+  {
+   "id": "punktblume",
+   "name_de": "Hypoestes phyllostachya",
+   "names_de_alt": [],
+   "name_latin": "Hypoestes phyllostachya",
+   "synonyms": [
+    "Hypoestes sanguinolenta"
+   ],
+   "cultivars": [
+    "'Carmina'",
+    "'Confetti'",
+    "'Pink Brocade'",
+    "'Pink Dot'",
+    "'Purpuriana'",
+    "'Splash'",
+    "'Wit'"
+   ],
+   "light": "bright, filtered light; some direct sun",
+   "water_rule": "No watering rule; finger test",
+   "dryness_check": "top_2cm",
+   "start_interval_days": {
+    "summer": 7,
+    "winter": 12,
+    "note": "app estimate, adjusted per plant"
+   },
+   "fertilize": "general rule: every 1-2 months spring to autumn, none in winter",
+   "temp_min_c": null,
+   "humidity": null,
+   "growth_rate": "rapid",
+   "size_indoor_cm": "30-60",
+   "toxic_to_pets": false,
+   "problems": [
+    "Curled, crinkled leaves: too much direct sun",
+    "Faded colour, leggy growth: too little light",
+    "Root rot and powdery mildew"
+   ],
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "whiteflies"
+   ],
+   "source": "https://plants.ces.ncsu.edu/plants/hypoestes-phyllostachya/",
+   "propagation": [
+    "seed",
+    "stem_cutting"
+   ],
+   "de": {
+    "light": "Hell, gefiltert; etwas direkte Sonne geht",
+    "water_rule": "Gießen, wenn die oberen 2–3 cm trocken sind",
+    "fertilize": "Alle 1–2 Monate von Frühling bis Herbst, im Winter nicht",
+    "problems": [
+     "Gewellte, gekräuselte Blätter: zu viel direkte Sonne",
+     "Verblasste Farbe, lange Triebe: zu wenig Licht",
+     "Wurzelfäule und Mehltau"
+    ],
+    "size": "30–60 cm",
+    "note": "Blüten abschneiden: Dann steckt sie mehr Kraft in die Blätter. Triebe einkürzen hält sie kompakt.",
+    "about": "Staude aus Madagaskar, deren Blätter mit Punkten übersät sind, je nach Sorte rosa, rot oder weiß. Die kleinen lila Blüten sind Nebensache."
+   },
+   "toxicity_ch": null
   }
  ]
 }

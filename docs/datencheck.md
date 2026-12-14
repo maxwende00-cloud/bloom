@@ -151,3 +151,20 @@ Hinweise:
 - *Calathea crocata* ist bei Clinitox als ungiftig verzeichnet (stimmt mit NC State überein); die anderen 13 sind dort nicht verzeichnet.
 - Neue Düngeregel „alle 1–2 Monate im Frühling und Sommer“ ('Calidora', steht so auf der Seite).
 - Nicht aufgenommen: *Alocasia macrorrhizos* (4–5 m, keine Zimmerpflanze); *A. × amazonica* 'Polly' ist bereits Sorte des Pfeilblatts. Für *Alocasia zebrina*, *A. cucullata* und Monstera 'Albo Variegata' gab es keine geeignete Quellseite.
+
+
+## 36 weitere Pflanzen: 100 im Lexikon (Dez. 2026)
+
+Gleiches Vorgehen: NC-State-Seite heruntergeladen und gelesen (kompakter Auszug der Pflegesätze und Felder je Pflanze), Namen, Synonyme und Sorten per Skript von der Seite, Artnamen im Catalogue of Life geprüft, Giftigkeit zusätzlich bei Clinitox, deutsche Namen über Weiterleitungen der deutschen Wikipedia, Texte in eigenen Worten.
+
+Neu: Philodendron erubescens, Philodendron 'Birkin', Baum-Philodendron (P. bipinnatifidum, auch Thaumatophyllum), Epipremnum pinnatum, Scindapsus treubii, Herz-Hoya (H. kerrii), Hoya pubicalyx, Glücksbambus (Dracaena sanderiana), Kletterfeige (Ficus pumila), Efeu (Hedera helix), Peperomia caperata, Wassermelonen-Peperomie (P. argyraea), Pilea cadierei, Oxalis triangularis, Stromanthe thalia, Ctenanthe oppenheimiana, Lanzenrosette (Aechmea fasciata), Guzmanie (Guzmania lingulata), Klivie (Clivia miniata), Sedum morganianum, Opuntia microdasys, Christusdorn (Euphorbia milii), Frauenhaarfarn (Adiantum raddianum), Geweihfarn (Platycerium bifurcatum), Feder-Spargel (Asparagus setaceus), Rhapis excelsa, Japanischer Sagopalmfarn (Cycas revoluta), Cissus alata, Bubikopf, Curio radicans, Kolbenfaden (Aglaonema, Gattung), Kalanchoe tomentosa, Dracaena angolensis, Purpurblättrige Dreimasterblume (Tradescantia spathacea), Aeschynanthus radicans, Hypoestes phyllostachya.
+
+Hinweise:
+- Bubikopf: Der Catalogue of Life führt Soleirolia soleirolii inzwischen als Synonym von *Parietaria soleirolii*; übernommen, alter Name als Synonym.
+- Deutsche Namen: wo die deutsche Wikipedia einen deutschen Artikel hat (Gemeiner Efeu, Lanzenrosette, Klivie, Christusdorn, Feder-Spargel, Japanischer Sagopalmfarn, Bubikopf, Kolbenfaden, Purpurblättrige Dreimasterblume), dieser; sonst gängige Handelsnamen oder der lateinische Name. Bewusst nicht verwendet: „Glücksklee“ für Oxalis triangularis (das ist O. tetraphylla), „Kanonierblume“ für Pilea cadierei (das ist P. microphylla).
+- Clinitox: 57 von 100 Pflanzen verzeichnet. Uneins mit NC State: Cissus alata (NC State ungiftig, Clinitox schwach giftig): Bloom warnt vorsichtshalber. Der Clinitox-Treffer für Epipremnum pinnatum ist der Eintrag der Goldenen Efeutute ('Aureum') und wurde nicht übernommen.
+- Ohne Tierangabe auf der Seite (toxic_to_pets null): Pilea cadierei (widersprüchliche Tags), Stromanthe, Ctenanthe, Frauenhaarfarn, Kolbenfaden, Aeschynanthus.
+- Japanischer Sagopalmfarn: Mindesttemperatur −9 °C ist die genannte Überlebensgrenze (15 °F), keine Wohlfühltemperatur.
+- Neue Düngeregeln: „ein- bis zweimal in der Wachstumszeit“ (Sedum), „Langzeitdünger in der Wachstumszeit“ (Rhapis), „viermal in der Wachstumszeit“ (Cissus).
+- Sortenlisten von Begleittext bereinigt (z. B. „'Minima' or Miniature Creeping Fig“ → 'Minima'); 'Aglaonema pictum' aus den Kolbenfaden-Sorten entfernt (eigene Art).
+- Nicht aufgenommen, weil keine Quellseite: Philodendron gloriosum und melanochrysum, Hoya linearis, Begonia maculata und rex, Aglaonema commutatum (als Art), Anthurium clarinervium, Aloe aristata, Pteris cretica.
