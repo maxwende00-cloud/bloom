@@ -67,46 +67,46 @@ export default function SproutBuddy() {
         <g filter="url(#buddy-ink)" stroke="#3E6A46" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
           {/* Sprout (droops a little at night) */}
           <g className="buddy-sprout">
-            <path d="M112 62c-1-12 0-22 3-31" fill="none" />
-            <path d="M114 38c-5-13-20-19-33-14 3 13 18 20 33 14z" fill="#8DB07C" strokeWidth="4.5" />
-            <path d="M115 34c6-12 21-16 32-10-5 12-19 16-32 10z" fill="#8DB07C" strokeWidth="4.5" />
+            <path d="M110 74c-1-12 0-21 3-30" fill="none" />
+            <path d="M112 50c-5-13-20-19-33-14 3 13 18 20 33 14z" fill="#8DB07C" strokeWidth="4.5" />
+            <path d="M113 46c6-12 21-16 32-10-5 12-19 16-32 10z" fill="#8DB07C" strokeWidth="4.5" />
           </g>
-          {/* Head, cut off by the bottom edge */}
-          <path d="M30 204c-6-30-2-62 18-94 19-30 50-46 80-42 32 4 60 26 70 58 9 28 8 56 2 78" fill="#DCE5A6" />
+          {/* Round head peeking over the edge (a circle cut off by the bar) */}
+          <path d="M50 200A78 78 0 1 1 170 200" fill="#DCE5A6" />
           {/* Face */}
           {face === 'happy' && (
             <>
-              <path d="M83 133c5-7 13-7 18 0" fill="none" strokeWidth="5" />
-              <path d="M133 129c5-7 13-7 18 0" fill="none" strokeWidth="5" />
-              <path d="M104 150c7 10 21 11 29 0" fill="none" strokeWidth="5" />
+              <path d="M79 142c5-7 13-7 18 0" fill="none" strokeWidth="5" />
+              <path d="M123 142c5-7 13-7 18 0" fill="none" strokeWidth="5" />
+              <path d="M95 158c7 10 23 10 30 0" fill="none" strokeWidth="5" />
             </>
           )}
           {face === 'sleepy' && (
             <>
               {/* Closed, drowsy eyes and a small, soft mouth */}
-              <path d="M84 133c5 4 12 4 17 0" fill="none" strokeWidth="5" />
-              <path d="M134 129c5 4 12 4 17 0" fill="none" strokeWidth="5" />
-              <ellipse cx="118" cy="154" rx="4.5" ry="3.5" fill="#3E6A46" stroke="none" />
+              <path d="M80 140c5 4 12 4 17 0" fill="none" strokeWidth="5" />
+              <path d="M123 140c5 4 12 4 17 0" fill="none" strokeWidth="5" />
+              <ellipse cx="110" cy="162" rx="4.5" ry="3.5" fill="#3E6A46" stroke="none" />
             </>
           )}
           {face === 'awake' && (
             <>
-              <circle cx="92" cy="132" r="7" fill="#3E6A46" stroke="none" />
-              <circle cx="142" cy="128" r="7" fill="#3E6A46" stroke="none" />
-              <path d="M106 152c6 7 18 8 25 0" fill="none" strokeWidth="5" />
+              <circle cx="88" cy="140" r="7" fill="#3E6A46" stroke="none" />
+              <circle cx="132" cy="140" r="7" fill="#3E6A46" stroke="none" />
+              <path d="M99 157c6 7 16 7 22 0" fill="none" strokeWidth="5" />
             </>
           )}
-          <ellipse cx="75" cy="152" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity={happy ? 0.9 : 0.6} />
-          <ellipse cx="160" cy="147" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity={happy ? 0.9 : 0.6} />
+          <ellipse cx="70" cy="158" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity={happy ? 0.9 : 0.6} />
+          <ellipse cx="150" cy="158" rx="10" ry="6" fill="#E9B79E" stroke="none" opacity={happy ? 0.9 : 0.6} />
           {/* Hands: the left one rests on the edge; the right one waves when the app opens */}
-          <path d="M22 200c-4-14 4-26 18-27 13-1 22 10 19 27" fill="#DCE5A6" />
+          <path d="M34 200c-4-14 4-26 18-27 13-1 22 10 19 27" fill="#DCE5A6" />
           {waving ? (
             <g className="buddy-wave">
-              <path d="M188 126c-6-12 0-25 12-27 12-2 21 8 19 20-2 11-11 17-20 16" fill="#DCE5A6" />
-              <path d="M199 135c-3 4-6 8-9 12" fill="none" strokeWidth="5" />
+              <path d="M180 124c-6-12 0-25 12-27 12-2 21 8 19 20-2 11-11 17-20 16" fill="#DCE5A6" />
+              <path d="M191 133c-3 4-6 8-9 12" fill="none" strokeWidth="5" />
             </g>
           ) : (
-            <path d="M160 200c-3-15 6-27 20-27 14 0 22 12 18 27" fill="#DCE5A6" />
+            <path d="M150 200c-3-15 6-27 20-27 14 0 22 12 18 27" fill="#DCE5A6" />
           )}
         </g>
       </svg>
