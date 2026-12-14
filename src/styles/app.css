@@ -831,3 +831,5 @@ a.tox-list__value { text-decoration: underline; text-underline-offset: 3px; }
   .backdrop-buddy--talk .buddy-art, .backdrop-buddy--think .buddy-art { transform: none; }
   .buddy-mouth, .backdrop-buddy--talk .buddy-sprout { animation: none; }
 }
+.check-card__explains { margin: 0 0 4px; font-size: 13px; font-weight: 600; }
+.chat-answers .chip--toggle:disabled { opacity: .45; cursor: default; }

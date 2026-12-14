@@ -10,7 +10,7 @@ import Latin from '../components/Latin'
 import { db, type Plant } from '../db/db'
 import { addEntry } from '../db/diary'
 import { getSpecies, searchSpecies, type Species } from '../data/species'
-import { diagnose, SYMPTOMS, type Change, type CheckResult, type Light, type Soil, type SymptomId } from '../lib/diagnose'
+import { diagnose, MAX_SYMPTOMS, SYMPTOMS, type Change, type CheckResult, type Light, type Soil, type SymptomId } from '../lib/diagnose'
 import { isHeatingSeason } from '../lib/heating'
 import { useToday } from '../lib/useToday'
 
@@ -41,7 +41,7 @@ export default function Check() {
   const [species, setSpecies] = useState<Species | undefined>()
   const [step, setStep] = useState<Step>('plant')
   const [chat, setChat] = useState<Bubble[]>([])
-  const [symptom, setSymptom] = useState<SymptomId>()
+  const [symptoms, setSymptoms] = useState<SymptomId[]>([])
   const [soil, setSoil] = useState<Soil>('unknown')
   const [light, setLight] = useState<Light>('unknown')
   const [changes, setChanges] = useState<Change[]>([])
@@ -120,16 +120,22 @@ export default function Check() {
     const who = p?.nickname ?? s.nameDe
     say([
       ...(p || chat.length ? [{ from: 'me' as const, text: who }] : []),
-      { from: 'buddy', text: `Oh je, was ist mit ${who} los? Was fällt dir auf?` },
+      { from: 'buddy', text: `Oh je, was ist mit ${who} los? Was fällt dir auf? Du kannst bis zu ${MAX_SYMPTOMS} Dinge antippen.` },
     ])
     setStep('symptom')
   }
 
-  function pickSymptom(id: SymptomId) {
-    setSymptom(id)
+  function toggleSymptom(id: SymptomId) {
+    setSymptoms((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : cur.length < MAX_SYMPTOMS ? [...cur, id] : cur))
+  }
+
+  const symptomText = (ids: SymptomId[]) => ids.map((id) => SYMPTOMS.find((x) => x.id === id)!.label).join(', ')
+
+  function confirmSymptoms() {
+    if (!symptoms.length) return
     say([
-      { from: 'me', text: SYMPTOMS.find((x) => x.id === id)!.label },
-      id === 'pests'
+      { from: 'me', text: symptomText(symptoms) },
+      symptoms.includes('pests')
         ? { from: 'buddy', text: 'Igitt, ungebetene Gäste! Wie fühlt sich die Erde etwa 2–3 cm tief an? Steck kurz einen Finger rein.' }
         : { from: 'buddy', text: 'Verstehe. Steck mal einen Finger etwa 2–3 cm tief in die Erde: Wie fühlt sie sich an?' },
     ])
@@ -152,7 +158,7 @@ export default function Check() {
     const picked = changes.length ? changes.map((c) => CHANGES.find((x) => x.v === c)!.label).join(', ') : 'Nichts davon'
     say([{ from: 'me', text: picked }, { from: 'buddy', text: 'Hmm, lass mich kurz überlegen …' }])
     setStep('thinking')
-    const r = diagnose(species!, { symptom: symptom!, soil, light, changes }, {
+    const r = diagnose(species!, { symptoms, soil, light, changes }, {
       noDrainage: plant ? !plant.pot.drainage : undefined,
       onWindowsill: plant?.onWindowsill,
       nearRadiator: plant?.nearRadiator,
@@ -173,7 +179,7 @@ export default function Check() {
   function restart() {
     shown.current = 0
     setChat([])
-    setSymptom(undefined)
+    setSymptoms([])
     setSoil('unknown')
     setLight('unknown')
     setChanges([])
@@ -191,8 +197,7 @@ export default function Check() {
 
   async function saveToDiary() {
     if (!plant || !result?.findings.length) return
-    const sym = SYMPTOMS.find((x) => x.id === symptom)!.label
-    await addEntry({ plantId: plant.id, day: today, type: 'problem', text: `${sym}. Vermutlich: ${result.findings.map((f) => f.title).join(', ')}.` })
+    await addEntry({ plantId: plant.id, day: today, type: 'problem', text: `${symptomText(symptoms)}. Vermutlich: ${result.findings.map((f) => f.title).join(', ')}.` })
     setSaved(true)
     toast('Im Tagebuch notiert')
   }
@@ -227,6 +232,7 @@ export default function Check() {
               <section key={f.cause} className={`check-card${i === 0 ? ' check-card--top' : ''}`}>
                 <div className="check-card__kicker">{i === 0 ? 'Am wahrscheinlichsten' : 'Auch möglich'}</div>
                 <h2 className="check-card__title">{f.title}</h2>
+                {f.explains.length > 1 && <p className="check-card__explains">Passt zu: {f.explains.join(', ')}</p>}
                 {f.reasons.length > 0 && (
                   <ul className="check-card__reasons">{f.reasons.slice(0, 3).map((r) => <li key={r}>{r}</li>)}</ul>
                 )}
@@ -284,9 +290,22 @@ export default function Check() {
           </>
         )}
         {step === 'symptom' && (
-          <div className="chip-row">
-            {SYMPTOMS.map((x) => <button key={x.id} type="button" className="chip chip--toggle" onClick={() => pickSymptom(x.id)}>{x.label}</button>)}
-          </div>
+          <>
+            <div className="chip-row">
+              {SYMPTOMS.map((x) => {
+                const on = symptoms.includes(x.id)
+                const full = !on && symptoms.length >= MAX_SYMPTOMS
+                return (
+                  <button key={x.id} type="button" className={`chip chip--toggle${on ? ' chip--on' : ''}`} aria-pressed={on} disabled={full} onClick={() => toggleSymptom(x.id)}>
+                    {x.label}
+                  </button>
+                )
+              })}
+            </div>
+            <button type="button" className="button button--primary" disabled={!symptoms.length} onClick={confirmSymptoms}>
+              {symptoms.length ? `Weiter (${symptoms.length} von ${MAX_SYMPTOMS})` : 'Tipp an, was dir auffällt'}
+            </button>
+          </>
         )}
         {step === 'soil' && (
           <div className="chip-row">{SOILS.map((x) => <button key={x.v} type="button" className="chip chip--toggle" onClick={() => pickSoil(x.v)}>{x.label}</button>)}</div>

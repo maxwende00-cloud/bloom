@@ -155,8 +155,12 @@ const CAUSE_WORDS: [RegExp, CauseId][] = [
   [/normal/i, 'normal'],
 ]
 
+/** How many symptoms you can pick at once. */
+export const MAX_SYMPTOMS = 3
+
 export interface CheckAnswers {
-  symptom: SymptomId
+  /** One to three symptoms. */
+  symptoms: SymptomId[]
   soil: Soil
   light: Light
   changes: Change[]
@@ -178,6 +182,8 @@ export interface Finding {
   reasons: string[]
   tips: string[]
   score: number
+  /** Labels of the chosen symptoms this cause explains (only filled when several were chosen). */
+  explains: string[]
 }
 
 export interface CheckResult {
@@ -197,23 +203,38 @@ export function diagnose(s: Species, a: CheckAnswers, ctx: PlantContext = {}): C
     score.set(c, (score.get(c) ?? 0) + n)
     if (why && n > 0) reasons.set(c, [...(reasons.get(c) ?? []), why])
   }
-  const symptom = SYMPTOMS.find((x) => x.id === a.symptom)!
-
-  // 1. The plant's own problem list.
-  const typical = s.problems.filter((p) => symptom.match.test(p.split(':')[0]) || (a.symptom === 'mushy' && /fäule/i.test(p)))
+  const picked = [...new Set(a.symptoms)].slice(0, MAX_SYMPTOMS)
+  /** Which chosen symptoms each cause can explain. */
+  const explained = new Map<CauseId, Set<SymptomId>>()
+  const explain = (c: CauseId, sym: SymptomId) => explained.set(c, (explained.get(c) ?? new Set()).add(sym))
+  const typical: string[] = []
   const normalNotes: string[] = []
-  for (const line of typical) {
-    const cause = line.includes(':') ? line.split(':').slice(1).join(':') : line
-    for (const [re, id] of CAUSE_WORDS) {
-      if (re.test(cause)) {
-        add(id, 3, `Typisch für ${s.nameDe}: ${line}`)
-        if (id === 'normal') normalNotes.push(line)
+
+  for (const id of picked) {
+    const symptom = SYMPTOMS.find((x) => x.id === id)!
+    // 1. The plant's own problem list.
+    const lines = s.problems.filter((p) => symptom.match.test(p.split(':')[0]) || (id === 'mushy' && /fäule/i.test(p)))
+    for (const line of lines) {
+      const fresh = !typical.includes(line)
+      if (fresh) typical.push(line)
+      const cause = line.includes(':') ? line.split(':').slice(1).join(':') : line
+      for (const [re, c] of CAUSE_WORDS) {
+        if (!re.test(cause)) continue
+        explain(c, id)
+        if (!fresh) continue
+        add(c, 3, `Typisch für ${s.nameDe}: ${line}`)
+        if (c === 'normal') normalNotes.push(line)
       }
+    }
+    // 2. General rules for the symptom.
+    for (const [c, n] of Object.entries(PRIOR[id]) as [CauseId, number][]) {
+      add(c, n)
+      explain(c, id)
     }
   }
 
-  // 2. General rules for the symptom.
-  for (const [c, n] of Object.entries(PRIOR[a.symptom]) as [CauseId, number][]) add(c, n)
+  // A cause that explains several of the chosen symptoms at once is much more likely.
+  for (const [c, syms] of explained) if (syms.size > 1) add(c, 2 * (syms.size - 1))
 
   // 3. Answers.
   if (a.soil === 'wet') { add('overwater', 3, SOIL_TEXT.wet); add('underwater', -3) }
@@ -251,7 +272,10 @@ export function diagnose(s: Species, a: CheckAnswers, ctx: PlantContext = {}): C
       reasons: reasons.get(cause) ?? [],
       tips: cause === 'normal' ? normalNotes : CAUSES[cause].tips,
       score: n,
+      explains: picked.length > 1
+        ? picked.filter((id) => explained.get(cause)?.has(id)).map((id) => SYMPTOMS.find((x) => x.id === id)!.label)
+        : [],
     }))
 
-  return { findings, typical, pests: a.symptom === 'pests' ? s.pests : [] }
+  return { findings, typical, pests: picked.includes('pests') ? s.pests : [] }
 }
