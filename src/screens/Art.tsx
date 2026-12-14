@@ -84,25 +84,30 @@ export default function Art() {
       </div>
 
       <div className="chip-row">
-        <span className={`chip ${s.toxicToPets ? 'chip--warn' : s.toxicToPets === false ? 'chip--ok' : ''}`}>
+        <span className={`chip ${s.toxicToPets === false ? 'chip--ok' : s.toxicToPets ? 'chip--warn' : 'chip--unknown'}`}>
           <PawPrint size={14} aria-hidden="true" />
-          {s.petToxicity.disputed ? 'Vorsicht bei Haustieren' : s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Haustiere: noch keine Infos'}
+          {s.petToxicity.disputed ? 'Vorsicht bei Haustieren' : s.toxicToPets ? 'Giftig für Haustiere' : s.toxicToPets === false ? 'Ungiftig für Haustiere' : 'Giftigkeit unbekannt'}
         </span>
         {s.growthRate && <span className="chip">Wachstum {s.growthRate}</span>}
         {s.humidity && <span className="chip">Luftfeuchte {s.humidity}</span>}
       </div>
 
-      {s.toxicToPets !== null && (
-        <section className="card tox-card">
-          <div className="card__kicker">Giftigkeit für Haustiere</div>
+      <section className="card tox-card">
+        <div className="card__kicker">Giftigkeit für Haustiere</div>
+        {s.toxicToPets === null ? (
+          <>
+            <p className="tox-verdict tox-verdict--unknown">Noch keine Infos</p>
+            <p className="small">Ob sie für Haustiere giftig ist, wissen wir noch nicht. Das heißt nicht, dass sie ungiftig ist: Stell sie vorsichtshalber außer Reichweite von Tieren.</p>
+          </>
+        ) : (
           <p className={`tox-verdict${s.toxicToPets ? ' tox-verdict--warn' : ' tox-verdict--ok'}`}>
             {petVerdict(s)}
           </p>
+        )}
           {s.petToxicity.disputed && (
             <p className="small">Die Angaben dazu gehen auseinander. Bloom behandelt sie deshalb vorsichtshalber als giftig, wenn Tiere bei dir leben.</p>
           )}
-        </section>
-      )}
+      </section>
 
       <section className="card">
         <div className="card__kicker">Gießen</div>

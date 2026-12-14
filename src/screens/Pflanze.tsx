@@ -130,6 +130,9 @@ export default function Pflanze() {
         {s?.toxicToPets && (
           <span className="chip chip--warn"><PawPrint size={14} aria-hidden="true" /> Giftig für Haustiere</span>
         )}
+        {s && s.toxicToPets === null && (
+          <span className="chip chip--unknown"><PawPrint size={14} aria-hidden="true" /> Giftigkeit unbekannt</span>
+        )}
       </div>
 
       {s && heatingNotes(plant, s, today).map((n) => (

@@ -771,3 +771,9 @@ a.tox-list__value { text-decoration: underline; text-underline-offset: 3px; }
 .tox-verdict { margin: 0; font-weight: 700; font-size: 16px; }
 .tox-verdict--warn { color: var(--warn-text, var(--rost)); }
 .tox-verdict--ok { color: var(--moos); }
+
+/* Unknown pet toxicity: never looks like "safe" */
+.chip--unknown { background: color-mix(in srgb, var(--senf) 28%, var(--karte)); color: var(--tinte); border: 1px dashed var(--senf); }
+.tag--unknown { background: transparent; color: var(--moos-2); border: 1px dashed var(--moos-2); }
+.tox-verdict--unknown { color: var(--moos-2); }
+:root[data-theme="dark"] .chip--unknown { background: transparent; color: var(--senf); }

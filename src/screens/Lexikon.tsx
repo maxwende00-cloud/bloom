@@ -61,6 +61,7 @@ export default function Lexikon() {
                   <div className="species-row__meta">
                     {s.drynessShort}
                     {s.toxicToPets && <span className="tag tag--warn">Giftig</span>}
+                    {s.toxicToPets === null && <span className="tag tag--unknown">Giftigkeit?</span>}
                   </div>
                 </div>
                 <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
