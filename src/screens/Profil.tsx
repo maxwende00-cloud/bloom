@@ -91,19 +91,19 @@ export default function Profil() {
           </span>
           <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
         </Link>
-        <Link to="/check" className="menu__item">
-          <span className="menu__icon menu__icon--check"><DoodleProblem size={20} strokeWidth={1.75} aria-hidden="true" /></span>
-          <span className="menu__text">
-            <span className="menu__title">Was fehlt ihr?</span>
-            <span className="menu__sub">Pflanzen-Check mit dem kleinen Spross</span>
-          </span>
-          <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
-        </Link>
         <Link to="/urlaub" className="menu__item">
           <span className="menu__icon menu__icon--trip"><DoodleSuitcase size={20} strokeWidth={1.75} aria-hidden="true" /></span>
           <span className="menu__text">
             <span className="menu__title">Urlaubsmodus</span>
             <span className="menu__sub">{trip ? `Weg vom ${tripDate(trip.from)} bis ${tripDate(trip.to)}` : 'Wer gießt, wenn du weg bist?'}</span>
+          </span>
+          <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
+        </Link>
+        <Link to="/check" className="menu__item">
+          <span className="menu__icon menu__icon--check"><DoodleProblem size={20} strokeWidth={1.75} aria-hidden="true" /></span>
+          <span className="menu__text">
+            <span className="menu__title">Was fehlt ihr?</span>
+            <span className="menu__sub">Pflanzen-Check mit dem kleinen Sprössling</span>
           </span>
           <ChevronRight size={20} strokeWidth={1.75} className="muted" aria-hidden="true" />
         </Link>

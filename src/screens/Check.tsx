@@ -63,7 +63,7 @@ export default function Check() {
     if (preset) {
       startWith(preset, getSpecies(preset.speciesId))
     } else {
-      say([{ from: 'buddy', text: 'Hallo! Ich bin der kleine Spross. Welche Pflanze macht dir Sorgen?' }])
+      say([{ from: 'buddy', text: 'Hallo! Ich bin der kleine Sprössling. Welche Pflanze macht dir Sorgen?' }])
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [plants])
@@ -241,7 +241,7 @@ export default function Check() {
             {result.pests.length > 0 && (
               <p className="small">Bei {species?.nameDe} kommen besonders vor: {result.pests.join(', ')}.</p>
             )}
-            <p className="small muted">Ich bin nur ein kleiner Spross und kann mich irren. Beobachte deine Pflanze ein paar Tage: Wird es nicht besser, frag noch einmal.</p>
+            <p className="small muted">Ich bin nur ein kleiner Sprössling und kann mich irren. Beobachte deine Pflanze ein paar Tage: Wird es nicht besser, frag noch einmal.</p>
             <div className="action-row">
               {plant && result.findings.length > 0 && (
                 <button type="button" className="button button--primary" disabled={saved} onClick={saveToDiary}>

@@ -140,7 +140,7 @@ export default function SproutBuddy() {
         </g>
       </svg>
       {/* Only the top of the head (and the sprout) reacts to taps. */}
-      <button type="button" className="buddy-pat" aria-label="Den kleinen Spross streicheln" onClick={pat} />
+      <button type="button" className="buddy-pat" aria-label="Den kleinen Sprössling streicheln" onClick={pat} />
     </div>
   )
 }

@@ -1,8 +1,9 @@
 import { useCallback, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Heater, Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
-import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus, DoodleProblem } from '../components/Doodle'
+import { Heater, Pencil, PawPrint, Snowflake, Trash2, TriangleAlert, ChevronRight } from 'lucide-react'
+import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus } from '../components/Doodle'
+import BuddyAvatar from '../components/BuddyAvatar'
 import HangingPlant from '../components/HangingPlant'
 import PhotoViewer from '../components/PhotoViewer'
 import BackButton from '../components/BackButton'
@@ -142,6 +143,15 @@ export default function Pflanze() {
         </p>
       ))}
 
+      <Link to={`/check?pflanze=${plant.id}`} className="check-cta">
+        <BuddyAvatar size={52} />
+        <span className="check-cta__text">
+          <span className="check-cta__title">Was fehlt {plant.nickname}?</span>
+          <span className="check-cta__sub">Gelbe Blätter, braune Spitzen, Schädlinge? Frag den kleinen Sprössling.</span>
+        </span>
+        <ChevronRight size={20} strokeWidth={1.75} aria-hidden="true" />
+      </Link>
+
       {(parent || plant.cutting?.from || children.length > 0) && !isRooting(plant) && (
         <p className="family-line small">
           {parent && <>Ableger von <Link to={`/pflanze/${parent.id}`} className="link">{parent.nickname}</Link>. </>}
@@ -212,9 +222,6 @@ export default function Pflanze() {
           <DoodlePlus size={16} aria-hidden="true" /> Tagebuch
         </Link>
       </div>
-      <Link to={`/check?pflanze=${plant.id}`} className="button button--ghost check-link">
-        <DoodleProblem size={16} aria-hidden="true" /> Was fehlt ihr? Pflanzen-Check
-      </Link>
 
       <section>
         <div className="section-head">
