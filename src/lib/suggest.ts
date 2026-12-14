@@ -68,6 +68,7 @@ function bestMatch(c: Species, owned: OwnedForSuggest[]): Match | null {
       options.push({ score: 3, buddy: n, kind: 'humid', variants: [
         `Liebt feuchte Luft genau wie ${n}. Stell sie zusammen, dann machen sie sich ihr eigenes kleines Dschungelklima.`,
         `Noch ein Fan von feuchter Luft: Neben ${n} entsteht eine kleine Regenwald-WG.`,
+        `${c.nameDe} hat es so gern feucht wie ${n}. Zusammen gestellt, halten die beiden die Luft um sich herum feuchter.`,
       ] })
     }
     const lc = lightClass(c)
@@ -77,7 +78,12 @@ function bestMatch(c: Species, owned: OwnedForSuggest[]): Match | null {
         : lc === 'shady'
           ? `Kommt wie ${n} auch mit einer schattigeren Ecke klar. Die zwei teilen sich gern den ruhigen Platz.`
           : `Teilt sich gern einen hellen Platz ohne pralle Sonne mit ${n}.`
-      options.push({ score: 2, buddy: n, kind: 'light', variants: [text] })
+      const text2 = lc === 'sunny'
+        ? `${c.nameDe} und ${n} sind beide Sonnenkinder: Ein heller Platz mit etwas Sonne macht beide glücklich.`
+        : lc === 'shady'
+          ? `Auch ${c.nameDe} braucht keinen Logenplatz am Fenster, genau wie ${n}.`
+          : `${c.nameDe} und ${n} mögen beide helles Licht, aber keine pralle Sonne.`
+      options.push({ score: 2, buddy: n, kind: 'light', variants: [text, text2] })
     }
     const score = options.reduce((sum, m) => sum + m.score, 0)
     if (options.length && (!best || score > best.score)) best = { ...options[0], score }
@@ -102,38 +108,50 @@ export function suggestPlants(
     !(s.cultivarOf && ownedIds.has(s.cultivarOf)) && !owned.some((o) => o.species.cultivarOf === s.id)
   const tagsOf = (s: Species) => (s.toxicToPets === false ? ['ungiftig für Haustiere'] : [])
 
-  const result: Suggestion[] = []
-  const usedBuddies = new Set<string>()
+  // Candidate pool: plants matched to yours (best first), then popular easy picks.
+  type Candidate = { s: Species; m?: Match; popular?: string }
+  const pool: Candidate[] = []
   if (owned.length >= 2) {
     const scored = all
       .filter(allowed)
       .map((s) => ({ s, m: bestMatch(s, owned) }))
       .filter((x): x is { s: Species; m: Match } => x.m !== null)
       .sort((a, b) => b.m.score - a.m.score || a.s.nameDe.localeCompare(b.s.nameDe, 'de'))
-    // Rotate within the best candidates so the ideas change now and then.
-    const top = scored.slice(0, Math.max(count * 3, 6))
-    const start = top.length ? rotate % top.length : 0
-    const ring = [...top.slice(start), ...top.slice(0, start)]
-    // Prefer pairing with different plants of yours; repeated kinds of match get the next phrasing.
-    const kindCount: Record<string, number> = {}
-    for (const pass of [true, false]) {
-      for (const { s, m } of ring) {
-        if (result.length >= count) break
-        if (result.some((r) => r.species.id === s.id)) continue
-        if (pass && usedBuddies.has(m.buddy)) continue
-        usedBuddies.add(m.buddy)
-        const n = kindCount[m.kind] ?? 0
-        kindCount[m.kind] = n + 1
-        result.push({ species: s, reason: m.variants[n % m.variants.length], buddy: m.buddy, tags: tagsOf(s) })
-      }
+    // Take turns between your plants (best match first for each), so neighbouring ideas pair
+    // with different plants of yours and any window of three is varied.
+    const byBuddy = new Map<string, Candidate[]>()
+    for (const c of scored.slice(0, Math.max(count * 4, 12))) {
+      const list = byBuddy.get(c.m.buddy) ?? []
+      list.push(c)
+      byBuddy.set(c.m.buddy, list)
+    }
+    const queues = [...byBuddy.values()]
+    while (queues.some((q) => q.length)) for (const q of queues) if (q.length) pool.push(q.shift()!)
+  }
+  // Popular picks fill a small pool, so every refresh still has something new to show.
+  if (pool.length < count * 3) {
+    for (const p of POPULAR) {
+      const s = all.find((x) => x.id === p.id)
+      if (s && allowed(s) && !pool.some((c) => c.s.id === s.id)) pool.push({ s, popular: p.reason })
     }
   }
-  // Fill up with popular, easy picks.
-  for (const p of POPULAR) {
-    if (result.length >= count) break
-    const s = all.find((x) => x.id === p.id)
-    if (!s || !allowed(s) || result.some((r) => r.species.id === s.id)) continue
-    result.push({ species: s, reason: p.reason, tags: tagsOf(s) })
+  if (!pool.length) return []
+
+  // Each step (a new day or a tap on refresh) moves on by a whole set of ideas.
+  const start = ((rotate * count) % pool.length + pool.length) % pool.length
+  const ring = [...pool.slice(start), ...pool.slice(0, start)]
+
+  const result: Suggestion[] = []
+  const kindCount: Record<string, number> = {}
+  for (const { s: sp, m, popular } of ring.slice(0, count)) {
+    if (m) {
+      // Repeated kinds of match get the next phrasing.
+      const n = kindCount[m.kind] ?? 0
+      kindCount[m.kind] = n + 1
+      result.push({ species: sp, reason: m.variants[n % m.variants.length], buddy: m.buddy, tags: tagsOf(sp) })
+    } else {
+      result.push({ species: sp, reason: popular!, tags: tagsOf(sp) })
+    }
   }
   return result
 }

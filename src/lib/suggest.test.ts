@@ -52,4 +52,16 @@ describe('Vorschläge', () => {
       expect(new Set(reasons).size, reasons.join(' | ')).toBe(reasons.length)
     }
   })
+  it('shows a fresh set on every refresh, with an empty or a full shelf', () => {
+    const ids = (owned: OwnedForSuggest[], r: number) => suggestPlants(species, owned, new Set(), undefined, r).map((x) => x.species.id)
+    // Empty shelf: popular picks rotate instead of staying the same.
+    expect(ids([], 0)).not.toEqual(ids([], 1))
+    expect(ids([], 1)).toHaveLength(3)
+    // Full shelf: the next set shares no plant with the previous one.
+    const owned = [own('Fern', 'schwertfarn'), own('Mia', 'gebetspflanze'), own('Didem', 'efeutute')]
+    const a = ids(owned, 0)
+    const b = ids(owned, 1)
+    expect(b).toHaveLength(3)
+    expect(a.filter((x) => b.includes(x))).toEqual([])
+  })
 })
