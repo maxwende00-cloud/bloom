@@ -2,7 +2,7 @@ import { useCallback, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Heater, Pencil, PawPrint, Snowflake, Trash2, TriangleAlert } from 'lucide-react'
-import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus } from '../components/Doodle'
+import { DoodleBook, DoodleCamera, DoodleDrop, DoodlePlus, DoodleProblem } from '../components/Doodle'
 import HangingPlant from '../components/HangingPlant'
 import PhotoViewer from '../components/PhotoViewer'
 import BackButton from '../components/BackButton'
@@ -212,6 +212,9 @@ export default function Pflanze() {
           <DoodlePlus size={16} aria-hidden="true" /> Tagebuch
         </Link>
       </div>
+      <Link to={`/check?pflanze=${plant.id}`} className="button button--ghost check-link">
+        <DoodleProblem size={16} aria-hidden="true" /> Was fehlt ihr? Pflanzen-Check
+      </Link>
 
       <section>
         <div className="section-head">
