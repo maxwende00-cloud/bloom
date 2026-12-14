@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { RotateCcw, Search } from 'lucide-react'
 import BackButton from '../components/BackButton'
-import BuddyAvatar, { type BuddyMood } from '../components/BuddyAvatar'
+import { buddyCue, buddyMouth, talkTime } from '../lib/buddyTalk'
 import PlantImage from '../components/PlantImage'
 import { useToast } from '../components/Toast'
 import Latin from '../components/Latin'
@@ -27,7 +27,9 @@ const CHANGES: { v: Change; label: string }[] = [
   { v: 'fertilized', label: 'Gerade gedüngt' }, { v: 'roots_out', label: 'Wurzeln wachsen raus / Erde trocknet sehr schnell' },
 ]
 
-interface Bubble { from: 'buddy' | 'me'; text: string; mood?: BuddyMood }
+interface Bubble { from: 'buddy' | 'me'; text: string }
+
+const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** "Was fehlt ihr?": a short chat with the sprout buddy that narrows down what a plant is missing. */
 export default function Check() {
@@ -47,6 +49,9 @@ export default function Check() {
   const [query, setQuery] = useState('')
   const [saved, setSaved] = useState(false)
   const endRef = useRef<HTMLDivElement>(null)
+  const chatRef = useRef<HTMLDivElement>(null)
+  /** How many bubbles have already flown in, so history is never animated again. */
+  const shown = useRef(0)
 
   const say = (b: Bubble[]) => setChat((c) => [...c, ...b])
   const name = plant?.nickname ?? species?.nameDe ?? 'deiner Pflanze'
@@ -64,8 +69,49 @@ export default function Check() {
   }, [plants])
 
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' })
+    endRef.current?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'end' })
   }, [chat, step])
+
+  // New buddy lines fly out of the sprout buddy's mouth on the bottom bar while he talks.
+  useLayoutEffect(() => {
+    const rows = chatRef.current?.querySelectorAll<HTMLElement>('.chat__row')
+    if (!rows) return
+    let delay = 0
+    for (let i = shown.current; i < chat.length; i++) {
+      const b = chat[i]
+      const el = rows[i]?.querySelector<HTMLElement>('.chat__bubble')
+      if (!el) continue
+      if (b.from === 'me') {
+        el.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'ease-out', fill: 'backwards' })
+        continue
+      }
+      const start = delay
+      window.setTimeout(() => buddyCue({ kind: 'talk', ms: talkTime(b.text) }), start)
+      const mouth = buddyMouth()
+      if (mouth && !reduceMotion()) {
+        const r = el.getBoundingClientRect()
+        const dx = mouth.x - r.left
+        const dy = mouth.y - r.bottom
+        el.style.transformOrigin = 'bottom left'
+        el.animate(
+          [
+            { opacity: 0, transform: `translate(${dx}px, ${dy}px) scale(0.08)` },
+            { opacity: 1, offset: 0.35 },
+            { opacity: 1, transform: 'none' },
+          ],
+          { duration: 520, delay: start, easing: 'cubic-bezier(.2,.9,.3,1.15)', fill: 'backwards' },
+        )
+      } else {
+        el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: start, fill: 'backwards' })
+      }
+      delay += Math.min(900, talkTime(b.text) * 0.6)
+    }
+    shown.current = chat.length
+  }, [chat])
+
+  // Let the buddy think while the answer is worked out, and stop talking when leaving.
+  useEffect(() => { if (step === 'thinking') buddyCue({ kind: 'think', ms: 1300 }) }, [step])
+  useEffect(() => () => buddyCue({ kind: 'stop' }), [])
 
   function startWith(p: Plant | undefined, s: Species | undefined) {
     if (!s) return
@@ -104,7 +150,7 @@ export default function Check() {
 
   function finish() {
     const picked = changes.length ? changes.map((c) => CHANGES.find((x) => x.v === c)!.label).join(', ') : 'Nichts davon'
-    say([{ from: 'me', text: picked }, { from: 'buddy', text: 'Hmm, lass mich kurz überlegen …', mood: 'thinking' }])
+    say([{ from: 'me', text: picked }, { from: 'buddy', text: 'Hmm, lass mich kurz überlegen …' }])
     setStep('thinking')
     const r = diagnose(species!, { symptom: symptom!, soil, light, changes }, {
       noDrainage: plant ? !plant.pot.drainage : undefined,
@@ -116,7 +162,6 @@ export default function Check() {
       setResult(r)
       say([{
         from: 'buddy',
-        mood: 'happy',
         text: r.findings.length
           ? `Ich glaube, es liegt am ehesten an: ${r.findings[0].title}.`
           : 'Dazu finde ich leider nichts Eindeutiges. Beobachte sie ein paar Tage und mach regelmäßig die Fingerprobe.',
@@ -126,6 +171,7 @@ export default function Check() {
   }
 
   function restart() {
+    shown.current = 0
     setChat([])
     setSymptom(undefined)
     setSoil('unknown')
@@ -163,16 +209,14 @@ export default function Check() {
         </div>
       </header>
 
-      <div className="chat" aria-live="polite">
+      <div className="chat" aria-live="polite" ref={chatRef}>
         {chat.map((b, i) => (
           <div key={i} className={`chat__row chat__row--${b.from}`}>
-            {b.from === 'buddy' && <BuddyAvatar mood={b.mood ?? 'awake'} />}
             <p className="chat__bubble">{b.text}</p>
           </div>
         ))}
         {step === 'thinking' && (
-          <div className="chat__row chat__row--buddy">
-            <BuddyAvatar mood="thinking" />
+          <div className="chat__row chat__row--buddy chat__row--typing">
             <p className="chat__bubble chat__typing" aria-label="denkt nach"><span /><span /><span /></p>
           </div>
         )}

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { onBuddyCue } from '../lib/buddyTalk'
 
 /** 22:00 to 6:00: the buddy is sleepy. */
 const isNight = (d = new Date()) =>
@@ -9,13 +10,23 @@ const isNight = (d = new Date()) =>
  * through him, except for the top of his head. Moments:
  * - he waves once when the app opens (not at night),
  * - at night he is sleepy: eyes closed, a few little "z" float up,
- * - easter egg: pat his head and he closes his eyes happily while a heart floats up.
+ * - easter egg: pat his head and he closes his eyes happily while a heart floats up,
+ * - in the plant check he talks (mouth opens and closes, head leans) and thinks (looks up, leans the other way).
  */
 export default function SproutBuddy() {
   const [happy, setHappy] = useState(0)
   const [night, setNight] = useState(isNight)
   const [waving, setWaving] = useState(false)
   const timer = useRef<number>(undefined)
+  const [cue, setCue] = useState<'talk' | 'think' | null>(null)
+  const cueTimer = useRef<number>(undefined)
+
+  useEffect(() => onBuddyCue((c) => {
+    window.clearTimeout(cueTimer.current)
+    if (c.kind === 'stop') return setCue(null)
+    setCue(c.kind)
+    cueTimer.current = window.setTimeout(() => setCue(null), c.ms)
+  }), [])
 
   useEffect(() => {
     // Wave once the startup screen (shown for the first ~2 s, see lib/splash.ts) has faded.
@@ -33,6 +44,7 @@ export default function SproutBuddy() {
       window.clearTimeout(wave)
       window.clearTimeout(stopWave)
       window.clearTimeout(timer.current)
+      window.clearTimeout(cueTimer.current)
       window.clearInterval(interval)
       document.removeEventListener('visibilitychange', tick)
     }
@@ -44,8 +56,9 @@ export default function SproutBuddy() {
     timer.current = window.setTimeout(() => setHappy(0), 1800)
   }
 
-  const face = happy ? 'happy' : night ? 'sleepy' : 'awake'
-  const classes = ['backdrop-buddy', happy && 'backdrop-buddy--happy', face === 'sleepy' && 'backdrop-buddy--sleepy'].filter(Boolean).join(' ')
+  // Talking and thinking wake him up, even at night; a pat still wins.
+  const face = happy ? 'happy' : cue ?? (night ? 'sleepy' : 'awake')
+  const classes = ['backdrop-buddy', happy && 'backdrop-buddy--happy', face === 'sleepy' && 'backdrop-buddy--sleepy', face === 'talk' && 'backdrop-buddy--talk', face === 'think' && 'backdrop-buddy--think'].filter(Boolean).join(' ')
 
   return (
     <div className={classes}>
@@ -87,6 +100,22 @@ export default function SproutBuddy() {
               <path d="M80 140c5 4 12 4 17 0" fill="none" strokeWidth="5" />
               <path d="M123 140c5 4 12 4 17 0" fill="none" strokeWidth="5" />
               <ellipse cx="110" cy="162" rx="4.5" ry="3.5" fill="#3E6A46" stroke="none" />
+            </>
+          )}
+          {face === 'talk' && (
+            <>
+              <circle cx="88" cy="138" r="7" fill="#3E6A46" stroke="none" />
+              <circle cx="132" cy="138" r="7" fill="#3E6A46" stroke="none" />
+              {/* Open mouth that opens and closes while he speaks */}
+              <ellipse className="buddy-mouth" cx="110" cy="160" rx="10" ry="8" fill="#3E6A46" strokeWidth="3" />
+            </>
+          )}
+          {face === 'think' && (
+            <>
+              {/* Eyes glance up, mouth a small sideways line */}
+              <circle cx="92" cy="133" r="7" fill="#3E6A46" stroke="none" />
+              <circle cx="136" cy="133" r="7" fill="#3E6A46" stroke="none" />
+              <path d="M102 160c6-2 12-2 18 1" fill="none" strokeWidth="5" />
             </>
           )}
           {face === 'awake' && (
